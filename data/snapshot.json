@@ -58,7 +58,7 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 16,
+  "gp": 17,
   "g": 1,
   "a": 4,
   "pts": 5,
@@ -102,12 +102,12 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 26,
+  "gp": 27,
   "g": 2,
   "a": 4,
   "pts": 6,
-  "pim": 16,
-  "pm": -1
+  "pim": 20,
+  "pm": -2
  },
  "8483717|20262027|NCAA|Ferris State Univ.": {
   "season": 20262027,
@@ -260,11 +260,11 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 26,
+  "gp": 27,
   "g": 4,
   "a": 8,
   "pts": 12,
-  "pim": 14,
+  "pim": 16,
   "pm": 12
  },
  "8484799|20262027|NCAA|Univ. of Michigan": {

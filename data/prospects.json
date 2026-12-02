@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "season": 20262027,
  "players": [
   {
@@ -266,14 +266,14 @@
     "round": 3,
     "overallPick": 70
    },
-   "nhl_gp": 25,
+   "nhl_gp": 26,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 16,
+     "gp": 17,
      "g": 1,
      "a": 4,
      "pts": 5,
@@ -478,19 +478,19 @@
     "round": 4,
     "overallPick": 105
    },
-   "nhl_gp": 26,
+   "nhl_gp": 27,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 26,
+     "gp": 27,
      "g": 2,
      "a": 4,
      "pts": 6,
-     "pim": 16,
-     "pm": -1
+     "pim": 20,
+     "pm": -2
     }
    ],
    "previous": [
@@ -1173,18 +1173,18 @@
     "round": 1,
     "overallPick": 15
    },
-   "nhl_gp": 40,
+   "nhl_gp": 41,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 26,
+     "gp": 27,
      "g": 4,
      "a": 8,
      "pts": 12,
-     "pim": 14,
+     "pim": 16,
      "pm": 12
     }
    ],
