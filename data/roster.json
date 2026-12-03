@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89155,
-   "shots_against": 24112,
-   "goals_against": 2615
+   "save_pct": 0.89153,
+   "shots_against": 24275,
+   "goals_against": 2633
   }
  },
  "players": [
@@ -557,10 +557,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 21,
+      "gamesPlayed": 22,
       "goals": 4,
       "pim": 60,
-      "plusMinus": 3,
+      "plusMinus": 4,
       "points": 5
      }
     }
@@ -589,10 +589,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 16,
-      "gamesPlayed": 22,
+      "gamesPlayed": 23,
       "goals": 7,
       "pim": 16,
-      "plusMinus": 8,
+      "plusMinus": 7,
       "points": 23
      }
     }
@@ -711,11 +711,11 @@
      "team": "Almtuna IS",
      "stats": {
       "assists": 8,
-      "gamesPlayed": 24,
-      "goals": 4,
+      "gamesPlayed": 25,
+      "goals": 5,
       "pim": 10,
       "plusMinus": -13,
-      "points": 12
+      "points": 13
      }
     }
    ],
@@ -810,10 +810,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 16,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 11,
-      "pim": 16,
-      "plusMinus": 6,
+      "pim": 18,
+      "plusMinus": 5,
       "points": 27
      }
     }
@@ -842,10 +842,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 8,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 6,
       "pim": 15,
-      "plusMinus": 3,
+      "plusMinus": 4,
       "points": 14
      }
     }
@@ -1172,11 +1172,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 0,
-      "gamesPlayed": 4,
-      "goals": 0,
+      "gamesPlayed": 5,
+      "goals": 1,
       "pim": 4,
-      "plusMinus": 0,
-      "points": 0
+      "plusMinus": 1,
+      "points": 1
      }
     }
    ],
@@ -1236,10 +1236,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 11,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 10,
       "pim": 11,
-      "plusMinus": 4,
+      "plusMinus": 3,
       "points": 21
      }
     }
@@ -1330,10 +1330,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 7,
-      "gamesPlayed": 16,
+      "gamesPlayed": 17,
       "goals": 19,
       "pim": 4,
-      "plusMinus": 3,
+      "plusMinus": 1,
       "points": 26
      }
     }
@@ -1953,15 +1953,15 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "gamesPlayed": 10,
-      "goalsAgainst": 19,
-      "goalsAgainstAvg": 1.9,
-      "losses": 1,
+      "gamesPlayed": 11,
+      "goalsAgainst": 22,
+      "goalsAgainstAvg": 2.01,
+      "losses": 2,
       "otLosses": 0,
-      "savePctg": 0.93,
-      "shotsAgainst": 273,
+      "savePctg": 0.929,
+      "shotsAgainst": 308,
       "shutouts": 1,
-      "timeOnIce": "601:03",
+      "timeOnIce": "658:21",
       "wins": 9
      }
     }
@@ -2154,10 +2154,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 10,
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "goals": 3,
       "pim": 6,
-      "plusMinus": 0,
+      "plusMinus": -2,
       "points": 13
      }
     }
@@ -2230,7 +2230,7 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 4,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 4,
       "pim": 6,
       "plusMinus": -7,
@@ -2261,12 +2261,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 11,
-      "gamesPlayed": 24,
+      "assists": 12,
+      "gamesPlayed": 25,
       "goals": 3,
       "pim": 10,
-      "plusMinus": 1,
-      "points": 14
+      "plusMinus": 0,
+      "points": 15
      }
     }
    ],
@@ -2416,12 +2416,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 10,
-      "gamesPlayed": 24,
+      "assists": 12,
+      "gamesPlayed": 25,
       "goals": 1,
-      "pim": 4,
-      "plusMinus": 2,
-      "points": 11
+      "pim": 6,
+      "plusMinus": 3,
+      "points": 13
      }
     }
    ],
@@ -2466,10 +2466,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 7,
+      "gamesPlayed": 8,
       "goals": 7,
       "pim": 8,
-      "plusMinus": 4,
+      "plusMinus": 3,
       "points": 10
      }
     }
@@ -2520,12 +2520,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 2,
-      "gamesPlayed": 15,
+      "assists": 3,
+      "gamesPlayed": 16,
       "goals": 3,
-      "pim": 2,
-      "plusMinus": -1,
-      "points": 5
+      "pim": 4,
+      "plusMinus": 0,
+      "points": 6
      }
     }
    ],
@@ -2722,10 +2722,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 7,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 5,
-      "pim": 10,
-      "plusMinus": 11,
+      "pim": 12,
+      "plusMinus": 10,
       "points": 12
      }
     }
@@ -2791,11 +2791,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 8,
-      "gamesPlayed": 24,
-      "goals": 3,
+      "gamesPlayed": 25,
+      "goals": 4,
       "pim": 39,
       "plusMinus": 4,
-      "points": 11
+      "points": 12
      }
     }
    ],

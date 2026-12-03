@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "season": 20262027,
  "players": [
   {
@@ -227,12 +227,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 1,
-     "a": 10,
-     "pts": 11,
-     "pim": 4,
-     "pm": 2
+     "a": 12,
+     "pts": 13,
+     "pim": 6,
+     "pm": 3
     }
    ],
    "previous": [
@@ -325,12 +325,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 21,
+     "gp": 22,
      "g": 4,
      "a": 1,
      "pts": 5,
      "pim": 60,
-     "pm": 3
+     "pm": 4
     }
    ],
    "previous": [
@@ -428,12 +428,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 6,
      "a": 8,
      "pts": 14,
      "pim": 15,
-     "pm": 3
+     "pm": 4
     }
    ],
    "previous": [
@@ -708,12 +708,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 10,
+     "gp": 11,
      "g": 3,
      "a": 10,
      "pts": 13,
      "pim": 6,
-     "pm": 0
+     "pm": -2
     }
    ],
    "previous": [
@@ -765,7 +765,7 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 4,
      "a": 4,
      "pts": 8,
@@ -868,12 +868,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 10,
      "a": 11,
      "pts": 21,
      "pim": 11,
-     "pm": 4
+     "pm": 3
     }
    ],
    "previous": [
@@ -993,12 +993,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 15,
+     "gp": 16,
      "g": 3,
-     "a": 2,
-     "pts": 5,
-     "pim": 2,
-     "pm": -1
+     "a": 3,
+     "pts": 6,
+     "pim": 4,
+     "pm": 0
     }
    ],
    "previous": [
@@ -1294,12 +1294,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 3,
-     "a": 11,
-     "pts": 14,
+     "a": 12,
+     "pts": 15,
      "pim": 10,
-     "pm": 1
+     "pm": 0
     }
    ],
    "previous": [
@@ -1443,10 +1443,10 @@
      "season": 20262027,
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
-     "gp": 24,
-     "g": 4,
+     "gp": 25,
+     "g": 5,
      "a": 8,
-     "pts": 12,
+     "pts": 13,
      "pim": 10,
      "pm": -13
     }
@@ -1592,12 +1592,12 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 22,
+     "gp": 23,
      "g": 7,
      "a": 16,
      "pts": 23,
      "pim": 16,
-     "pm": 8
+     "pm": 7
     }
    ],
    "previous": [
@@ -1725,13 +1725,13 @@
      "season": 20262027,
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 10,
+     "gp": 11,
      "w": 9,
-     "l": 1,
-     "ga": 19,
-     "sa": 273,
-     "svp": 0.93,
-     "gaa": 1.9,
+     "l": 2,
+     "ga": 22,
+     "sa": 308,
+     "svp": 0.929,
+     "gaa": 2.01,
      "so": 1
     }
    ],
