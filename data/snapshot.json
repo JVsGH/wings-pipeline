@@ -3,7 +3,7 @@
   "season": 20262027,
   "league": "SHL",
   "team": "Malmö Redhawks",
-  "gp": 20,
+  "gp": 21,
   "g": 1,
   "a": 2,
   "pts": 3,
@@ -58,7 +58,7 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 17,
+  "gp": 18,
   "g": 1,
   "a": 4,
   "pts": 5,
@@ -102,7 +102,7 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 27,
+  "gp": 28,
   "g": 2,
   "a": 4,
   "pts": 6,
@@ -260,12 +260,12 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 27,
+  "gp": 28,
   "g": 4,
   "a": 8,
   "pts": 12,
   "pim": 16,
-  "pm": 12
+  "pm": 11
  },
  "8484799|20262027|NCAA|Univ. of Michigan": {
   "season": 20262027,
@@ -370,12 +370,12 @@
   "season": 20262027,
   "league": "SHL",
   "team": "Timrå IK",
-  "gp": 20,
+  "gp": 21,
   "g": 8,
   "a": 9,
   "pts": 17,
   "pim": 16,
-  "pm": 3
+  "pm": 2
  },
  "8485545|20262027|NHL|Detroit Red Wings": {
   "season": 20262027,
@@ -532,23 +532,23 @@
   "season": 20262027,
   "league": "OHL",
   "team": "Peterborough Petes",
-  "gp": 23,
+  "gp": 24,
   "g": 12,
   "a": 16,
   "pts": 28,
-  "pim": 24,
-  "pm": 7
+  "pim": 26,
+  "pm": 6
  },
  "8486305|20262027|OHL|Erie Otters": {
   "season": 20262027,
   "league": "OHL",
   "team": "Erie Otters",
-  "gp": 22,
-  "g": 8,
+  "gp": 23,
+  "g": 9,
   "a": 5,
-  "pts": 13,
+  "pts": 14,
   "pim": 4,
-  "pm": -6
+  "pm": -5
  },
  "8486324|20262027|QMJHL|Moncton Wildcats": {
   "season": 20262027,

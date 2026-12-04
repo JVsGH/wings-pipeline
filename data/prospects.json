@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "season": 20262027,
  "players": [
   {
@@ -26,7 +26,7 @@
      "season": 20262027,
      "league": "SHL",
      "team": "Malmö Redhawks",
-     "gp": 20,
+     "gp": 21,
      "g": 1,
      "a": 2,
      "pts": 3,
@@ -266,14 +266,14 @@
     "round": 3,
     "overallPick": 70
    },
-   "nhl_gp": 26,
+   "nhl_gp": 27,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 17,
+     "gp": 18,
      "g": 1,
      "a": 4,
      "pts": 5,
@@ -478,14 +478,14 @@
     "round": 4,
     "overallPick": 105
    },
-   "nhl_gp": 27,
+   "nhl_gp": 28,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 27,
+     "gp": 28,
      "g": 2,
      "a": 4,
      "pts": 6,
@@ -1173,19 +1173,19 @@
     "round": 1,
     "overallPick": 15
    },
-   "nhl_gp": 41,
+   "nhl_gp": 42,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 27,
+     "gp": 28,
      "g": 4,
      "a": 8,
      "pts": 12,
      "pim": 16,
-     "pm": 12
+     "pm": 11
     }
    ],
    "previous": [
@@ -1649,12 +1649,12 @@
      "season": 20262027,
      "league": "SHL",
      "team": "Timrå IK",
-     "gp": 20,
+     "gp": 21,
      "g": 8,
      "a": 9,
      "pts": 17,
      "pim": 16,
-     "pm": 3
+     "pm": 2
     }
    ],
    "previous": [
@@ -2399,12 +2399,12 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 23,
+     "gp": 24,
      "g": 12,
      "a": 16,
      "pts": 28,
-     "pim": 24,
-     "pm": 7
+     "pim": 26,
+     "pm": 6
     }
    ],
    "previous": [
@@ -2445,12 +2445,12 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 22,
-     "g": 8,
+     "gp": 23,
+     "g": 9,
      "a": 5,
-     "pts": 13,
+     "pts": 14,
      "pim": 4,
-     "pm": -6
+     "pm": -5
     }
    ],
    "previous": [
