@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89159,
-   "shots_against": 24934,
-   "goals_against": 2703
+   "save_pct": 0.89137,
+   "shots_against": 25132,
+   "goals_against": 2730
   }
  },
  "players": [
@@ -31,12 +31,12 @@
      "league": "OHL",
      "team": "Peterborough Petes",
      "stats": {
-      "assists": 16,
-      "gamesPlayed": 24,
+      "assists": 19,
+      "gamesPlayed": 25,
       "goals": 12,
       "pim": 26,
-      "plusMinus": 6,
-      "points": 28
+      "plusMinus": 8,
+      "points": 31
      }
     }
    ],
@@ -305,12 +305,12 @@
      "league": "NCAA",
      "team": "Miami Univ. (Ohio)",
      "stats": {
-      "assists": 1,
-      "gamesPlayed": 16,
+      "assists": 2,
+      "gamesPlayed": 17,
       "goals": 2,
-      "pim": 2,
+      "pim": 4,
       "plusMinus": -1,
-      "points": 3
+      "points": 4
      }
     }
    ],
@@ -391,12 +391,12 @@
      "league": "NCAA",
      "team": "Univ. of Notre Dame",
      "stats": {
-      "assists": 2,
-      "gamesPlayed": 16,
+      "assists": 3,
+      "gamesPlayed": 17,
       "goals": 1,
       "pim": 2,
       "plusMinus": -2,
-      "points": 3
+      "points": 4
      }
     }
    ],
@@ -497,12 +497,12 @@
      "league": "NCAA",
      "team": "Univ. of Notre Dame",
      "stats": {
-      "assists": 5,
-      "gamesPlayed": 12,
+      "assists": 6,
+      "gamesPlayed": 13,
       "goals": 3,
-      "pim": 33,
-      "plusMinus": 6,
-      "points": 8
+      "pim": 35,
+      "plusMinus": 8,
+      "points": 9
      }
     }
    ],
@@ -530,10 +530,10 @@
      "team": "Univ. of Wisconsin",
      "stats": {
       "assists": 0,
-      "gamesPlayed": 13,
+      "gamesPlayed": 14,
       "goals": 4,
       "pim": 19,
-      "plusMinus": 6,
+      "plusMinus": 7,
       "points": 4
      }
     }
@@ -711,10 +711,10 @@
      "team": "Almtuna IS",
      "stats": {
       "assists": 8,
-      "gamesPlayed": 25,
+      "gamesPlayed": 26,
       "goals": 5,
       "pim": 10,
-      "plusMinus": -13,
+      "plusMinus": -15,
       "points": 13
      }
     }
@@ -783,8 +783,8 @@
       "losses": 6,
       "otLosses": 2,
       "pim": 0,
-      "savePctg": 0.920382,
-      "shotsAgainst": 314,
+      "savePctg": 0.920635,
+      "shotsAgainst": 315,
       "shutouts": 2,
       "timeOnIce": "723:23",
       "wins": 4
@@ -979,12 +979,12 @@
      "league": "NCAA",
      "team": "Colorado College",
      "stats": {
-      "assists": 7,
-      "gamesPlayed": 16,
+      "assists": 8,
+      "gamesPlayed": 17,
       "goals": 0,
       "pim": 4,
       "plusMinus": 5,
-      "points": 7
+      "points": 8
      }
     }
    ],
@@ -1012,11 +1012,11 @@
      "team": "Dartmouth College",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 8,
-      "goals": 0,
+      "gamesPlayed": 9,
+      "goals": 1,
       "pim": 0,
       "plusMinus": 1,
-      "points": 1
+      "points": 2
      }
     }
    ],
@@ -1086,10 +1086,10 @@
      "team": "Univ. of Michigan",
      "stats": {
       "assists": 5,
-      "gamesPlayed": 15,
+      "gamesPlayed": 16,
       "goals": 7,
       "pim": 8,
-      "plusMinus": 7,
+      "plusMinus": 6,
       "points": 12
      }
     }
@@ -1118,7 +1118,7 @@
      "team": "Univ. of Wisconsin",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "goals": 2,
       "pim": 6,
       "plusMinus": 17,
@@ -1197,7 +1197,7 @@
     "round": 4,
     "overallPick": 99
    },
-   "on_nhl_roster": true,
+   "on_nhl_roster": false,
    "lines": [
     {
      "league": "AHL",
@@ -1362,10 +1362,10 @@
      "team": "Univ. of Minnesota",
      "stats": {
       "assists": 2,
-      "gamesPlayed": 11,
+      "gamesPlayed": 12,
       "goals": 0,
       "pim": 6,
-      "plusMinus": 8,
+      "plusMinus": 7,
       "points": 2
      }
     }
@@ -1565,10 +1565,10 @@
      "team": "Univ. of Massachusetts",
      "stats": {
       "assists": 0,
-      "gamesPlayed": 15,
+      "gamesPlayed": 16,
       "goals": 3,
       "pim": 12,
-      "plusMinus": 0,
+      "plusMinus": -2,
       "points": 3
      }
     }
@@ -1639,10 +1639,10 @@
      "team": "Erie Otters",
      "stats": {
       "assists": 5,
-      "gamesPlayed": 23,
+      "gamesPlayed": 24,
       "goals": 9,
       "pim": 4,
-      "plusMinus": -5,
+      "plusMinus": -7,
       "points": 14
      }
     }
@@ -1828,12 +1828,12 @@
      "league": "NCAA",
      "team": "Univ. of Michigan",
      "stats": {
-      "assists": 22,
-      "gamesPlayed": 15,
+      "assists": 23,
+      "gamesPlayed": 16,
       "goals": 6,
       "pim": 15,
-      "plusMinus": 17,
-      "points": 28
+      "plusMinus": 16,
+      "points": 29
      }
     }
    ],
@@ -2099,12 +2099,12 @@
      "league": "QMJHL",
      "team": "Moncton Wildcats",
      "stats": {
-      "assists": 8,
-      "gamesPlayed": 26,
+      "assists": 9,
+      "gamesPlayed": 27,
       "goals": 5,
       "pim": 12,
       "plusMinus": -9,
-      "points": 13
+      "points": 14
      }
     }
    ],
@@ -2125,7 +2125,7 @@
     "round": 1,
     "overallPick": 9
    },
-   "on_nhl_roster": false,
+   "on_nhl_roster": true,
    "lines": [
     {
      "league": "NHL",
@@ -2294,11 +2294,11 @@
      "team": "Ferris State Univ.",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 14,
-      "goals": 3,
+      "gamesPlayed": 15,
+      "goals": 5,
       "pim": 6,
-      "plusMinus": -6,
-      "points": 6
+      "plusMinus": -4,
+      "points": 8
      }
     }
    ],
