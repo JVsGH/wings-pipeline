@@ -36,23 +36,23 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 10,
+  "gp": 11,
   "g": 1,
   "a": 2,
   "pts": 3,
-  "pim": 14,
+  "pim": 16,
   "pm": 3
  },
  "8482777|20262027|AHL|Grand Rapids Griffins": {
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 26,
+  "gp": 27,
   "g": 1,
-  "a": 13,
-  "pts": 14,
+  "a": 14,
+  "pts": 15,
   "pim": 6,
-  "pm": 3
+  "pm": 4
  },
  "8482802|20262027|NHL|Detroit Red Wings": {
   "season": 20262027,
@@ -69,11 +69,11 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 23,
+  "gp": 24,
   "g": 4,
   "a": 1,
   "pts": 5,
-  "pim": 60,
+  "pim": 62,
   "pm": 4
  },
  "8483421|20262027|NCAA|Univ. of Notre Dame": {
@@ -91,12 +91,12 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 26,
-  "g": 6,
+  "gp": 27,
+  "g": 7,
   "a": 8,
-  "pts": 14,
+  "pts": 15,
   "pim": 15,
-  "pm": 4
+  "pm": 5
  },
  "8483679|20262027|NHL|Detroit Red Wings": {
   "season": 20262027,
@@ -170,12 +170,12 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 25,
+  "gp": 26,
   "g": 4,
   "a": 4,
   "pts": 8,
   "pim": 6,
-  "pm": -7
+  "pm": -6
  },
  "8484182|20262027|NCAA|Univ. of Massachusetts": {
   "season": 20262027,
@@ -192,12 +192,12 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 26,
+  "gp": 27,
   "g": 10,
   "a": 12,
   "pts": 22,
   "pim": 13,
-  "pm": 2
+  "pm": 1
  },
  "8484223|20262027|NHL|Detroit Red Wings": {
   "season": 20262027,
@@ -225,12 +225,12 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 17,
-  "g": 3,
+  "gp": 18,
+  "g": 4,
   "a": 3,
-  "pts": 6,
-  "pim": 6,
-  "pm": -1
+  "pts": 7,
+  "pim": 11,
+  "pm": 1
  },
  "8484426|20262027|NCAA|Univ. of Wisconsin": {
   "season": 20262027,
@@ -326,12 +326,12 @@
   "season": 20262027,
   "league": "HockeyAllsvenskan",
   "team": "Almtuna IS",
-  "gp": 26,
+  "gp": 27,
   "g": 5,
-  "a": 8,
-  "pts": 13,
+  "a": 9,
+  "pts": 14,
   "pim": 10,
-  "pm": -15
+  "pm": -14
  },
  "8485098|20262027|NCAA|Miami Univ. (Ohio)": {
   "season": 20262027,
@@ -359,12 +359,12 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 24,
-  "g": 7,
+  "gp": 25,
+  "g": 8,
   "a": 16,
-  "pts": 23,
+  "pts": 24,
   "pim": 18,
-  "pm": 5
+  "pm": 7
  },
  "8485394|20262027|SHL|Timrå IK": {
   "season": 20262027,
@@ -394,13 +394,13 @@
   "season": 20262027,
   "league": "AHL",
   "team": "Grand Rapids Griffins",
-  "gp": 11,
-  "w": 9,
+  "gp": 12,
+  "w": 10,
   "l": 2,
-  "ga": 22,
-  "sa": 308,
+  "ga": 24,
+  "sa": 339,
   "svp": 0.929,
-  "gaa": 2.01,
+  "gaa": 2.0,
   "so": 1
  },
  "8485568|20262027|NCAA|Colorado College": {
@@ -420,12 +420,12 @@
   "season": 20262027,
   "league": "OHL",
   "team": "Windsor Spitfires",
-  "gp": 29,
+  "gp": 30,
   "g": 8,
-  "a": 9,
-  "pts": 17,
+  "a": 10,
+  "pts": 18,
   "pim": 10,
-  "pm": -4
+  "pm": -3
  },
  "8485604|20262027|NCAA|Univ. of Wisconsin": {
   "season": 20262027,
@@ -464,12 +464,12 @@
   "season": 20262027,
   "league": "QMJHL",
   "team": "Cape Breton Eagles",
-  "gp": 14,
+  "gp": 15,
   "g": 0,
   "a": 3,
   "pts": 3,
-  "pim": 18,
-  "pm": 4
+  "pim": 20,
+  "pm": 6
  },
  "8485666|20262027|NCAA|Dartmouth College": {
   "season": 20262027,
@@ -543,12 +543,12 @@
   "season": 20262027,
   "league": "OHL",
   "team": "Erie Otters",
-  "gp": 24,
-  "g": 9,
+  "gp": 25,
+  "g": 10,
   "a": 5,
-  "pts": 14,
+  "pts": 15,
   "pim": 4,
-  "pm": -7
+  "pm": -8
  },
  "8486324|20262027|QMJHL|Moncton Wildcats": {
   "season": 20262027,

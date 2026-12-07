@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89111,
-   "shots_against": 25760,
-   "goals_against": 2805
+   "save_pct": 0.89139,
+   "shots_against": 26177,
+   "goals_against": 2843
   }
  },
  "players": [
@@ -153,48 +153,6 @@
       "pim": 12,
       "plusMinus": -1,
       "points": 17
-     }
-    }
-   ],
-   "last_team": null
-  },
-  {
-   "id": 8477971,
-   "name": "Andreas Englund",
-   "number": 24,
-   "pos": "D",
-   "shoots": "L",
-   "age": 30,
-   "country": "SWE",
-   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477971.png",
-   "draft": {
-    "year": 2014,
-    "teamAbbrev": "OTT",
-    "round": 2,
-    "overallPick": 40
-   },
-   "on_nhl_roster": true,
-   "lines": [
-    {
-     "league": "NHL",
-     "team": "Detroit Red Wings",
-     "stats": {
-      "assists": 1,
-      "avgToi": "14:05",
-      "faceoffWinningPctg": 0.0,
-      "gameWinningGoals": 0,
-      "gamesPlayed": 24,
-      "goals": 1,
-      "otGoals": 0,
-      "pim": 11,
-      "plusMinus": 1,
-      "points": 2,
-      "powerPlayGoals": 0,
-      "powerPlayPoints": 0,
-      "shootingPctg": 0.1,
-      "shorthandedGoals": 0,
-      "shorthandedPoints": 0,
-      "shots": 10
      }
     }
    ],
@@ -557,9 +515,9 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 23,
+      "gamesPlayed": 24,
       "goals": 4,
-      "pim": 60,
+      "pim": 62,
       "plusMinus": 4,
       "points": 5
      }
@@ -589,11 +547,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 16,
-      "gamesPlayed": 24,
-      "goals": 7,
+      "gamesPlayed": 25,
+      "goals": 8,
       "pim": 18,
-      "plusMinus": 5,
-      "points": 23
+      "plusMinus": 7,
+      "points": 24
      }
     }
    ],
@@ -710,12 +668,12 @@
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
      "stats": {
-      "assists": 8,
-      "gamesPlayed": 26,
+      "assists": 9,
+      "gamesPlayed": 27,
       "goals": 5,
       "pim": 10,
-      "plusMinus": -15,
-      "points": 13
+      "plusMinus": -14,
+      "points": 14
      }
     }
    ],
@@ -743,9 +701,9 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 2,
-      "gamesPlayed": 10,
+      "gamesPlayed": 11,
       "goals": 1,
-      "pim": 14,
+      "pim": 16,
       "plusMinus": 3,
       "points": 3
      }
@@ -809,12 +767,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 16,
-      "gamesPlayed": 26,
+      "assists": 18,
+      "gamesPlayed": 27,
       "goals": 11,
       "pim": 18,
-      "plusMinus": 4,
-      "points": 27
+      "plusMinus": 7,
+      "points": 29
      }
     }
    ],
@@ -842,11 +800,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 8,
-      "gamesPlayed": 26,
-      "goals": 6,
+      "gamesPlayed": 27,
+      "goals": 7,
       "pim": 15,
-      "plusMinus": 4,
-      "points": 14
+      "plusMinus": 5,
+      "points": 15
      }
     }
    ],
@@ -1172,7 +1130,7 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 6,
+      "gamesPlayed": 7,
       "goals": 1,
       "pim": 4,
       "plusMinus": -1,
@@ -1204,10 +1162,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 11,
-      "gamesPlayed": 24,
+      "gamesPlayed": 25,
       "goals": 2,
-      "pim": 16,
-      "plusMinus": -4,
+      "pim": 18,
+      "plusMinus": -5,
       "points": 13
      }
     }
@@ -1236,10 +1194,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 12,
-      "gamesPlayed": 26,
+      "gamesPlayed": 27,
       "goals": 10,
       "pim": 13,
-      "plusMinus": 2,
+      "plusMinus": 1,
       "points": 22
      }
     }
@@ -1330,10 +1288,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 7,
-      "gamesPlayed": 18,
+      "gamesPlayed": 19,
       "goals": 19,
-      "pim": 4,
-      "plusMinus": 1,
+      "pim": 8,
+      "plusMinus": 0,
       "points": 26
      }
     }
@@ -1639,11 +1597,11 @@
      "team": "Erie Otters",
      "stats": {
       "assists": 5,
-      "gamesPlayed": 24,
-      "goals": 9,
+      "gamesPlayed": 25,
+      "goals": 10,
       "pim": 4,
-      "plusMinus": -7,
-      "points": 14
+      "plusMinus": -8,
+      "points": 15
      }
     }
    ],
@@ -1953,16 +1911,16 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "gamesPlayed": 11,
-      "goalsAgainst": 22,
-      "goalsAgainstAvg": 2.01,
+      "gamesPlayed": 12,
+      "goalsAgainst": 24,
+      "goalsAgainstAvg": 2.0,
       "losses": 2,
       "otLosses": 0,
       "savePctg": 0.929,
-      "shotsAgainst": 308,
+      "shotsAgainst": 339,
       "shutouts": 1,
-      "timeOnIce": "658:21",
-      "wins": 9
+      "timeOnIce": "718:21",
+      "wins": 10
      }
     }
    ],
@@ -2025,12 +1983,12 @@
      "league": "OHL",
      "team": "Windsor Spitfires",
      "stats": {
-      "assists": 9,
-      "gamesPlayed": 29,
+      "assists": 10,
+      "gamesPlayed": 30,
       "goals": 8,
       "pim": 10,
-      "plusMinus": -4,
-      "points": 17
+      "plusMinus": -3,
+      "points": 18
      }
     }
    ],
@@ -2230,10 +2188,10 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 4,
-      "gamesPlayed": 25,
+      "gamesPlayed": 26,
       "goals": 4,
       "pim": 6,
-      "plusMinus": -7,
+      "plusMinus": -6,
       "points": 8
      }
     }
@@ -2416,12 +2374,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 13,
-      "gamesPlayed": 26,
+      "assists": 14,
+      "gamesPlayed": 27,
       "goals": 1,
       "pim": 6,
-      "plusMinus": 3,
-      "points": 14
+      "plusMinus": 4,
+      "points": 15
      }
     }
    ],
@@ -2466,11 +2424,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 9,
-      "goals": 8,
+      "gamesPlayed": 10,
+      "goals": 10,
       "pim": 8,
       "plusMinus": 3,
-      "points": 11
+      "points": 13
      }
     }
    ],
@@ -2491,7 +2449,7 @@
     "round": 1,
     "overallPick": 6
    },
-   "on_nhl_roster": false,
+   "on_nhl_roster": true,
    "lines": [],
    "last_team": {
     "league": "NHL",
@@ -2521,11 +2479,11 @@
      "team": "Grand Rapids Griffins",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 17,
-      "goals": 3,
-      "pim": 6,
-      "plusMinus": -1,
-      "points": 6
+      "gamesPlayed": 18,
+      "goals": 4,
+      "pim": 11,
+      "plusMinus": 1,
+      "points": 7
      }
     }
    ],
@@ -2690,10 +2648,10 @@
      "team": "Cape Breton Eagles",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "goals": 0,
-      "pim": 18,
-      "plusMinus": 4,
+      "pim": 20,
+      "plusMinus": 6,
       "points": 3
      }
     }
@@ -2721,12 +2679,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 7,
-      "gamesPlayed": 26,
+      "assists": 8,
+      "gamesPlayed": 27,
       "goals": 5,
-      "pim": 12,
-      "plusMinus": 9,
-      "points": 12
+      "pim": 14,
+      "plusMinus": 11,
+      "points": 13
      }
     }
    ],
@@ -2790,12 +2748,12 @@
      "league": "AHL",
      "team": "Grand Rapids Griffins",
      "stats": {
-      "assists": 8,
-      "gamesPlayed": 26,
+      "assists": 9,
+      "gamesPlayed": 27,
       "goals": 4,
       "pim": 39,
-      "plusMinus": 4,
-      "points": 12
+      "plusMinus": 5,
+      "points": 13
      }
     }
    ],
