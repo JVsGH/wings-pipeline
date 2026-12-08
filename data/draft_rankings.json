@@ -1,6 +1,6 @@
 {
  "draft_year": 2027,
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "method": "Median rank across every list (a list that leaves a player out counts as its length + 10); average breaks ties.",
  "sources": [
   {
@@ -9,7 +9,7 @@
    "title": "2027 NHL Draft Rankings: Pre-World Juniors Top 50",
    "url": "https://www.dailyfaceoff.com/news/2027-nhl-draft-rankings-top-50-dupont-zhilkin-privalov-skvortsov-meyer-steven-ellis",
    "published": "2026-11-28",
-   "fetched": "2026-12-06",
+   "fetched": "2026-12-08",
    "count": 50,
    "players": [
     {
@@ -320,7 +320,7 @@
    "title": "2027 NHL Draft Ranking: Pre-Season Tier List Sees Landon Dupont Alone Atop",
    "url": "https://thehockeynews.com/news/latest-news/2027-nhl-draft-ranking-pre-season-tier-list-sees-landon-dupont-alone-atop",
    "published": "2026-09-18",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-08",
    "count": 17,
    "players": [
     {
@@ -433,7 +433,7 @@
    "title": "2027 NHL Draft Rankings (Top 128)",
    "url": "https://www.upsidehockey.com/nhl-draft-rankings/2027-nhl-draft-rankings",
    "published": null,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-08",
    "count": 128,
    "players": [
     {
@@ -1852,7 +1852,7 @@
    "title": "2027 NHL Draft Rankings, top 92",
    "url": "https://draftprospectshockey.com/rankings",
    "published": "2026-11-16",
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-08",
    "count": 92,
    "players": [
     {
@@ -2415,7 +2415,7 @@
    "title": "2027 NHL Mock Draft",
    "url": "https://www.lines.com/nhl/drafts/2027",
    "published": null,
-   "fetched": "2026-12-07",
+   "fetched": "2026-12-08",
    "count": 32,
    "players": [
     {

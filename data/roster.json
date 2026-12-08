@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89139,
-   "shots_against": 26177,
-   "goals_against": 2843
+   "save_pct": 0.89129,
+   "shots_against": 26337,
+   "goals_against": 2863
   }
  },
  "players": [
