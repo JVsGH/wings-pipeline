@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "season": 20262027,
  "players": [
   {
@@ -1443,12 +1443,12 @@
      "season": 20262027,
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
-     "gp": 27,
+     "gp": 28,
      "g": 5,
-     "a": 9,
-     "pts": 14,
+     "a": 10,
+     "pts": 15,
      "pim": 10,
-     "pm": -14
+     "pm": -13
     }
    ],
    "previous": [

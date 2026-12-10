@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89129,
-   "shots_against": 26337,
-   "goals_against": 2863
+   "save_pct": 0.89078,
+   "shots_against": 26910,
+   "goals_against": 2939
   }
  },
  "players": [
@@ -668,12 +668,12 @@
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
      "stats": {
-      "assists": 9,
-      "gamesPlayed": 27,
+      "assists": 10,
+      "gamesPlayed": 28,
       "goals": 5,
       "pim": 10,
-      "plusMinus": -14,
-      "points": 14
+      "plusMinus": -13,
+      "points": 15
      }
     }
    ],
