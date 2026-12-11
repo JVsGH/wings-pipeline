@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "season": 20262027,
  "players": [
   {
@@ -65,19 +65,19 @@
     "round": 2,
     "overallPick": 32
    },
-   "nhl_gp": 16,
+   "nhl_gp": 17,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 16,
+     "gp": 17,
      "g": 2,
      "a": 4,
      "pts": 6,
      "pim": 2,
-     "pm": 0
+     "pm": -1
     }
    ],
    "previous": [
@@ -478,19 +478,19 @@
     "round": 4,
     "overallPick": 105
    },
-   "nhl_gp": 29,
+   "nhl_gp": 30,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 29,
+     "gp": 30,
      "g": 2,
      "a": 4,
      "pts": 6,
      "pim": 20,
-     "pm": -2
+     "pm": -4
     }
    ],
    "previous": [
@@ -690,19 +690,19 @@
     "round": 1,
     "overallPick": 9
    },
-   "nhl_gp": 42,
+   "nhl_gp": 43,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 14,
+     "gp": 15,
      "g": 0,
      "a": 2,
      "pts": 2,
      "pim": 2,
-     "pm": -7
+     "pm": -9
     },
     {
      "season": 20262027,
@@ -1173,17 +1173,17 @@
     "round": 1,
     "overallPick": 15
    },
-   "nhl_gp": 43,
+   "nhl_gp": 44,
    "on_nhl_roster": true,
    "current": [
     {
      "season": 20262027,
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 29,
+     "gp": 30,
      "g": 4,
-     "a": 8,
-     "pts": 12,
+     "a": 9,
+     "pts": 13,
      "pim": 18,
      "pm": 10
     }
@@ -2257,13 +2257,13 @@
      "season": 20262027,
      "league": "WHL",
      "team": "Prince Albert Raiders",
-     "gp": 18,
-     "w": 8,
+     "gp": 19,
+     "w": 9,
      "l": 8,
-     "ga": 52,
-     "sa": 519,
-     "svp": 0.9,
-     "gaa": 2.92,
+     "ga": 54,
+     "sa": 546,
+     "svp": 0.901,
+     "gaa": 2.87,
      "so": 1
     }
    ],

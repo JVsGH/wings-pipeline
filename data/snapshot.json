@@ -14,12 +14,12 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 16,
+  "gp": 17,
   "g": 2,
   "a": 4,
   "pts": 6,
   "pim": 2,
-  "pm": 0
+  "pm": -1
  },
  "8482184|20262027|AHL|Grand Rapids Griffins": {
   "season": 20262027,
@@ -102,12 +102,12 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 29,
+  "gp": 30,
   "g": 2,
   "a": 4,
   "pts": 6,
   "pim": 20,
-  "pm": -2
+  "pm": -4
  },
  "8483717|20262027|NCAA|Ferris State Univ.": {
   "season": 20262027,
@@ -148,12 +148,12 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 14,
+  "gp": 15,
   "g": 0,
   "a": 2,
   "pts": 2,
   "pim": 2,
-  "pm": -7
+  "pm": -9
  },
  "8484160|20262027|AHL|Grand Rapids Griffins": {
   "season": 20262027,
@@ -260,10 +260,10 @@
   "season": 20262027,
   "league": "NHL",
   "team": "Detroit Red Wings",
-  "gp": 29,
+  "gp": 30,
   "g": 4,
-  "a": 8,
-  "pts": 12,
+  "a": 9,
+  "pts": 13,
   "pim": 18,
   "pm": 10
  },
@@ -508,13 +508,13 @@
   "season": 20262027,
   "league": "WHL",
   "team": "Prince Albert Raiders",
-  "gp": 18,
-  "w": 8,
+  "gp": 19,
+  "w": 9,
   "l": 8,
-  "ga": 52,
-  "sa": 519,
-  "svp": 0.9,
-  "gaa": 2.92,
+  "ga": 54,
+  "sa": 546,
+  "svp": 0.901,
+  "gaa": 2.87,
   "so": 1
  },
  "8486084|20262027|NCAA|Univ. of Minnesota-Duluth": {
