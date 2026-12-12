@@ -1,6 +1,6 @@
 {
  "draft_year": 2027,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "method": "Median rank across every list (a list that leaves a player out counts as its length + 10); average breaks ties.",
  "sources": [
   {
@@ -9,7 +9,7 @@
    "title": "2027 NHL Draft Rankings: Pre-World Juniors Top 50",
    "url": "https://www.dailyfaceoff.com/news/2027-nhl-draft-rankings-top-50-dupont-zhilkin-privalov-skvortsov-meyer-steven-ellis",
    "published": "2026-11-28",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "count": 50,
    "players": [
     {
@@ -691,7 +691,7 @@
    "title": "2027 NHL Draft Rankings (Top 128)",
    "url": "https://www.upsidehockey.com/nhl-draft-rankings/2027-nhl-draft-rankings",
    "published": null,
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "count": 128,
    "players": [
     {
@@ -2110,7 +2110,7 @@
    "title": "2027 NHL Draft Rankings, top 92",
    "url": "https://draftprospectshockey.com/rankings",
    "published": "2026-11-16",
-   "fetched": "2026-12-11",
+   "fetched": "2026-12-12",
    "count": 92,
    "players": [
     {
@@ -2673,8 +2673,8 @@
    "title": "2027 NHL Mock Draft",
    "url": "https://www.lines.com/nhl/drafts/2027",
    "published": null,
-   "fetched": "2026-12-11",
-   "count": 26,
+   "fetched": "2026-12-12",
+   "count": 32,
    "players": [
     {
      "name": "Landon Dupont",
@@ -2741,19 +2741,23 @@
      "pos": "LD"
     },
     {
-     "name": "Brock England",
-     "pos": "LHC"
-    },
-    {
-     "name": "Benjamin Geiger",
+     "name": "Levi Harper",
      "pos": "RD"
     },
     {
-     "name": "Ryerson Edgar",
-     "pos": "RHC"
+     "name": "Vladimir Shtyrkhunov",
+     "pos": "RD"
     },
     {
-     "name": "Aleks Kulemin",
+     "name": "Jamie Glance",
+     "pos": "LW"
+    },
+    {
+     "name": "Tomas Selic",
+     "pos": "LHRW"
+    },
+    {
+     "name": "Max Calce aka Penkin",
      "pos": "LHC"
     },
     {
@@ -2761,23 +2765,43 @@
      "pos": "RHC"
     },
     {
-     "name": "Jamie Glance",
-     "pos": "LW"
-    },
-    {
-     "name": "Timothy Kazda",
+     "name": "Hampus Zirath",
      "pos": "RW"
     },
     {
-     "name": "Vladimir Shtyrkhunov",
-     "pos": "RD"
+     "name": "Tyler Hinde",
+     "pos": "LHC"
     },
     {
-     "name": "Levi Harper",
-     "pos": "RD"
+     "name": "Aleks Kulemin",
+     "pos": "LHC"
     },
     {
-     "name": "Max Calce aka Penkin",
+     "name": "Rhett Sather",
+     "pos": "LD"
+    },
+    {
+     "name": "Maxmilian Mareš",
+     "pos": "LW"
+    },
+    {
+     "name": "Brock England",
+     "pos": "LHC"
+    },
+    {
+     "name": "Artem Katsuro",
+     "pos": "LHRW"
+    },
+    {
+     "name": "Odin Vauhkonen",
+     "pos": "LD"
+    },
+    {
+     "name": "Dorian Ecklund Aspe",
+     "pos": "RHC"
+    },
+    {
+     "name": "Jaxxon Jacobson",
      "pos": "LHC"
     }
    ]
@@ -3047,13 +3071,13 @@
    "weight": "174",
    "birth": "22-Aug-08",
    "median_rank": 14,
-   "avg_rank": 29.2,
+   "avg_rank": 31.4,
    "lists": 4,
    "ranks": {
     "Daily Faceoff": 14,
     "The Hockey News": 3,
     "Upside Hockey": 10,
-    "Lines.com mock draft": 17
+    "Lines.com mock draft": 28
    }
   },
   {
@@ -3120,6 +3144,27 @@
   },
   {
    "rank": 17,
+   "name": "Jamie Glance",
+   "pos": "RW",
+   "team": "Saint John Sea Dogs",
+   "league": "QMJHL",
+   "shoots": "R",
+   "country": "USA",
+   "height": "5'11",
+   "weight": "185",
+   "birth": "23-Sep-08",
+   "median_rank": 19,
+   "avg_rank": 33.4,
+   "lists": 4,
+   "ranks": {
+    "Daily Faceoff": 13,
+    "The Hockey News": 10,
+    "Upside Hockey": 23,
+    "Lines.com mock draft": 19
+   }
+  },
+  {
+   "rank": 18,
    "name": "Yevgeni Yakunin",
    "pos": "C",
    "team": "MHK Spartak Moskva",
@@ -3140,27 +3185,6 @@
    }
   },
   {
-   "rank": 18,
-   "name": "Jamie Glance",
-   "pos": "RW",
-   "team": "Saint John Sea Dogs",
-   "league": "QMJHL",
-   "shoots": "R",
-   "country": "USA",
-   "height": "5'11",
-   "weight": "185",
-   "birth": "23-Sep-08",
-   "median_rank": 22,
-   "avg_rank": 34.0,
-   "lists": 4,
-   "ranks": {
-    "Daily Faceoff": 13,
-    "The Hockey News": 10,
-    "Upside Hockey": 23,
-    "Lines.com mock draft": 22
-   }
-  },
-  {
    "rank": 19,
    "name": "Levi Harper",
    "pos": "RHD",
@@ -3171,39 +3195,18 @@
    "height": "5'11",
    "weight": "174",
    "birth": "3-Oct-08",
-   "median_rank": 25,
-   "avg_rank": 41.2,
+   "median_rank": 21,
+   "avg_rank": 39.6,
    "lists": 4,
    "ranks": {
     "Daily Faceoff": 21,
     "The Hockey News": 17,
     "Upside Hockey": 41,
-    "Lines.com mock draft": 25
+    "Lines.com mock draft": 17
    }
   },
   {
    "rank": 20,
-   "name": "Timothy Kazda",
-   "pos": "RW",
-   "team": "Guelph Storm",
-   "league": "OHL",
-   "shoots": "R",
-   "country": "SVK",
-   "height": "6'1",
-   "weight": "194",
-   "birth": "4-Oct-08",
-   "median_rank": 25,
-   "avg_rank": 43.8,
-   "lists": 4,
-   "ranks": {
-    "Daily Faceoff": 25,
-    "The Hockey News": 56,
-    "Upside Hockey": 13,
-    "Lines.com mock draft": 23
-   }
-  },
-  {
-   "rank": 21,
    "name": "Luca Santala",
    "pos": "C",
    "team": "Kitchener Rangers",
@@ -3214,17 +3217,17 @@
    "weight": "176",
    "birth": "28-Jul-09",
    "median_rank": 26,
-   "avg_rank": 40.0,
+   "avg_rank": 40.2,
    "lists": 4,
    "ranks": {
     "Daily Faceoff": 33,
     "The Hockey News": 26,
     "Upside Hockey": 18,
-    "Lines.com mock draft": 21
+    "Lines.com mock draft": 22
    }
   },
   {
-   "rank": 22,
+   "rank": 21,
    "name": "Nolan Fitzhenry",
    "pos": "C",
    "team": "USNTDP",
@@ -3235,7 +3238,7 @@
    "weight": "183",
    "birth": "10-Feb-09",
    "median_rank": 27,
-   "avg_rank": 42.2,
+   "avg_rank": 43.4,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 26,
@@ -3244,7 +3247,7 @@
    }
   },
   {
-   "rank": 23,
+   "rank": 22,
    "name": "Aleks Kulemin",
    "pos": "C",
    "team": "Kingston Frontenacs",
@@ -3255,17 +3258,17 @@
    "weight": "183",
    "birth": "20-Mar-09",
    "median_rank": 27,
-   "avg_rank": 45.6,
+   "avg_rank": 46.6,
    "lists": 4,
    "ranks": {
     "Daily Faceoff": 27,
     "The Hockey News": 22,
     "Upside Hockey": 57,
-    "Lines.com mock draft": 20
+    "Lines.com mock draft": 25
    }
   },
   {
-   "rank": 24,
+   "rank": 23,
    "name": "Vladimir Shtyrkhunov",
    "pos": "RHD",
    "team": "Shawinigan Cataractes",
@@ -3276,13 +3279,34 @@
    "weight": "157",
    "birth": "15-Jan-09",
    "median_rank": 28,
-   "avg_rank": 43.2,
+   "avg_rank": 42.0,
    "lists": 4,
    "ranks": {
     "Daily Faceoff": 37,
     "The Hockey News": 28,
     "Upside Hockey": 25,
-    "Lines.com mock draft": 24
+    "Lines.com mock draft": 18
+   }
+  },
+  {
+   "rank": 24,
+   "name": "Maxmilian Mareš",
+   "pos": "C",
+   "team": "Rimouski Océanic",
+   "league": "QMJHL",
+   "shoots": "L",
+   "country": "CZE",
+   "height": "6'6",
+   "weight": "225",
+   "birth": "3-Apr-09",
+   "median_rank": 28,
+   "avg_rank": 43.2,
+   "lists": 4,
+   "ranks": {
+    "Daily Faceoff": 28,
+    "The Hockey News": 37,
+    "Upside Hockey": 22,
+    "Lines.com mock draft": 27
    }
   },
   {
@@ -3297,7 +3321,7 @@
    "weight": "165",
    "birth": "23-Oct-08",
    "median_rank": 29,
-   "avg_rank": 42.0,
+   "avg_rank": 43.2,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 22,
@@ -3317,7 +3341,7 @@
    "weight": "181",
    "birth": "11-Jun-09",
    "median_rank": 30,
-   "avg_rank": 38.6,
+   "avg_rank": 39.8,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 30,
@@ -3336,33 +3360,29 @@
    "height": "5'10",
    "weight": "183",
    "birth": "11-Dec-08",
-   "median_rank": 36,
-   "avg_rank": 44.2,
-   "lists": 3,
+   "median_rank": 32,
+   "avg_rank": 43.4,
+   "lists": 4,
    "ranks": {
     "Daily Faceoff": 20,
     "The Hockey News": 49,
-    "Upside Hockey": 14
+    "Upside Hockey": 14,
+    "Lines.com mock draft": 32
    }
   },
   {
    "rank": 28,
-   "name": "Maxmilian Mareš",
+   "name": "Tyler Hinde",
    "pos": "C",
-   "team": "Rimouski Océanic",
-   "league": "QMJHL",
-   "shoots": "L",
-   "country": "CZE",
-   "height": "6'6",
-   "weight": "225",
-   "birth": "3-Apr-09",
-   "median_rank": 36,
-   "avg_rank": 45.0,
+   "team": "Oshawa Generals",
+   "league": "OHL",
+   "median_rank": 41,
+   "avg_rank": 68.6,
    "lists": 3,
    "ranks": {
-    "Daily Faceoff": 28,
-    "The Hockey News": 37,
-    "Upside Hockey": 22
+    "Daily Faceoff": 41,
+    "The Hockey News": 38,
+    "Lines.com mock draft": 24
    }
   },
   {
@@ -3376,8 +3396,8 @@
    "height": "5'10",
    "weight": "150",
    "birth": "1-May-09",
-   "median_rank": 36,
-   "avg_rank": 45.8,
+   "median_rank": 42,
+   "avg_rank": 47.0,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 17,
@@ -3387,6 +3407,26 @@
   },
   {
    "rank": 30,
+   "name": "Timothy Kazda",
+   "pos": "RW",
+   "team": "Guelph Storm",
+   "league": "OHL",
+   "shoots": "R",
+   "country": "SVK",
+   "height": "6'1",
+   "weight": "194",
+   "birth": "4-Oct-08",
+   "median_rank": 42,
+   "avg_rank": 47.6,
+   "lists": 3,
+   "ranks": {
+    "Daily Faceoff": 25,
+    "The Hockey News": 56,
+    "Upside Hockey": 13
+   }
+  },
+  {
+   "rank": 31,
    "name": "Cooper McAslan",
    "pos": "RHD",
    "team": "London Knights",
@@ -3396,8 +3436,8 @@
    "height": "6'1",
    "weight": "174",
    "birth": "16-Mar-09",
-   "median_rank": 36,
-   "avg_rank": 47.2,
+   "median_rank": 42,
+   "avg_rank": 48.4,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 31,
@@ -3406,7 +3446,7 @@
    }
   },
   {
-   "rank": 31,
+   "rank": 32,
    "name": "Shaeffer Gordon-Carroll",
    "pos": "C",
    "team": "Medicine Hat Tigers",
@@ -3416,8 +3456,8 @@
    "height": "6'0",
    "weight": "190",
    "birth": "26-Nov-08",
-   "median_rank": 36,
-   "avg_rank": 48.0,
+   "median_rank": 42,
+   "avg_rank": 49.2,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 24,
@@ -3426,7 +3466,7 @@
    }
   },
   {
-   "rank": 32,
+   "rank": 33,
    "name": "James Scantlebury",
    "pos": "C",
    "team": "Québec Remparts",
@@ -3436,8 +3476,8 @@
    "height": "5'10",
    "weight": "172",
    "birth": "15-Jan-09",
-   "median_rank": 36,
-   "avg_rank": 48.0,
+   "median_rank": 42,
+   "avg_rank": 49.2,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 32,
@@ -3446,7 +3486,7 @@
    }
   },
   {
-   "rank": 33,
+   "rank": 34,
    "name": "Lenni Kokkonen",
    "pos": "RHD",
    "team": "Kärpät",
@@ -3456,8 +3496,8 @@
    "height": "6'2",
    "weight": "190",
    "birth": "25-May-09",
-   "median_rank": 36,
-   "avg_rank": 48.4,
+   "median_rank": 42,
+   "avg_rank": 49.6,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 43,
@@ -3466,79 +3506,7 @@
    }
   },
   {
-   "rank": 34,
-   "name": "Vilmer Salén Forsberg",
-   "pos": "G",
-   "team": "Brantford Bulldogs",
-   "league": "OHL",
-   "median_rank": 36,
-   "avg_rank": 65.8,
-   "lists": 2,
-   "ranks": {
-    "Daily Faceoff": 29,
-    "The Hockey News": 24
-   }
-  },
-  {
    "rank": 35,
-   "name": "Diego Gutiérrez",
-   "pos": "RHD",
-   "team": "USNTDP",
-   "shoots": "R",
-   "league": "NTDP",
-   "country": "USA",
-   "height": "6'2",
-   "weight": "187",
-   "birth": "13-May-09",
-   "median_rank": 37,
-   "avg_rank": 53.6,
-   "lists": 2,
-   "ranks": {
-    "Daily Faceoff": 23,
-    "Upside Hockey": 37
-   }
-  },
-  {
-   "rank": 36,
-   "name": "Gunnar Conboy",
-   "pos": "C",
-   "team": "Green Bay Gamblers",
-   "league": "USHL",
-   "shoots": "L",
-   "country": "USA",
-   "height": "6'4",
-   "weight": "201",
-   "birth": "2-Apr-09",
-   "median_rank": 38,
-   "avg_rank": 54.4,
-   "lists": 3,
-   "ranks": {
-    "Daily Faceoff": 36,
-    "The Hockey News": 60,
-    "Upside Hockey": 38
-   }
-  },
-  {
-   "rank": 37,
-   "name": "Roberts Naudiņš",
-   "pos": "C",
-   "team": "Penticton Vees",
-   "league": "WHL",
-   "shoots": "L",
-   "country": "LAT",
-   "height": "6'6",
-   "weight": "205",
-   "birth": "18-Nov-08",
-   "median_rank": 38,
-   "avg_rank": 55.2,
-   "lists": 2,
-   "ranks": {
-    "Daily Faceoff": 38,
-    "Upside Hockey": 30
-   }
-  },
-  {
-   "rank": 38,
    "name": "Ryerson Edgar",
    "pos": "C",
    "team": "Niagara IceDogs",
@@ -3548,32 +3516,56 @@
    "height": "5'10",
    "weight": "161",
    "birth": "30-Jul-09",
-   "median_rank": 39,
-   "avg_rank": 46.6,
-   "lists": 4,
+   "median_rank": 42,
+   "avg_rank": 51.2,
+   "lists": 3,
    "ranks": {
     "Daily Faceoff": 39,
     "The Hockey News": 42,
-    "Upside Hockey": 31,
-    "Lines.com mock draft": 19
+    "Upside Hockey": 31
    }
   },
   {
-   "rank": 39,
-   "name": "Ben Geiger",
+   "rank": 36,
+   "name": "Diego Gutiérrez",
    "pos": "RHD",
    "team": "USNTDP",
-   "median_rank": 40,
-   "avg_rank": 66.6,
-   "lists": 3,
+   "shoots": "R",
+   "league": "NTDP",
+   "country": "USA",
+   "height": "6'2",
+   "weight": "187",
+   "birth": "13-May-09",
+   "median_rank": 42,
+   "avg_rank": 54.8,
+   "lists": 2,
    "ranks": {
-    "Daily Faceoff": 35,
-    "The Hockey News": 40,
-    "Lines.com mock draft": 18
+    "Daily Faceoff": 23,
+    "Upside Hockey": 37
    }
   },
   {
-   "rank": 40,
+   "rank": 37,
+   "name": "Gunnar Conboy",
+   "pos": "C",
+   "team": "Green Bay Gamblers",
+   "league": "USHL",
+   "shoots": "L",
+   "country": "USA",
+   "height": "6'4",
+   "weight": "201",
+   "birth": "2-Apr-09",
+   "median_rank": 42,
+   "avg_rank": 55.6,
+   "lists": 3,
+   "ranks": {
+    "Daily Faceoff": 36,
+    "The Hockey News": 60,
+    "Upside Hockey": 38
+   }
+  },
+  {
+   "rank": 38,
    "name": "Daniil Yermolov",
    "pos": "C",
    "team": "Krasnaya Armiya Moskva (Rus.-Jr), 6-foot-2, 183 lbs",
@@ -3583,8 +3575,8 @@
    "height": "6'2",
    "weight": "183",
    "birth": "15-Feb-09",
-   "median_rank": 41,
-   "avg_rank": 54.8,
+   "median_rank": 42,
+   "avg_rank": 56.0,
    "lists": 2,
    "ranks": {
     "The Hockey News": 41,
@@ -3592,31 +3584,63 @@
    }
   },
   {
-   "rank": 41,
-   "name": "Tyler Hinde",
+   "rank": 39,
+   "name": "Roberts Naudiņš",
    "pos": "C",
-   "team": "Oshawa Generals",
-   "league": "OHL",
-   "median_rank": 41,
-   "avg_rank": 71.0,
+   "team": "Penticton Vees",
+   "league": "WHL",
+   "shoots": "L",
+   "country": "LAT",
+   "height": "6'6",
+   "weight": "205",
+   "birth": "18-Nov-08",
+   "median_rank": 42,
+   "avg_rank": 56.4,
    "lists": 2,
    "ranks": {
-    "Daily Faceoff": 41,
-    "The Hockey News": 38
+    "Daily Faceoff": 38,
+    "Upside Hockey": 30
    }
   },
   {
-   "rank": 42,
+   "rank": 40,
+   "name": "Vilmer Salén Forsberg",
+   "pos": "G",
+   "team": "Brantford Bulldogs",
+   "league": "OHL",
+   "median_rank": 42,
+   "avg_rank": 67.0,
+   "lists": 2,
+   "ranks": {
+    "Daily Faceoff": 29,
+    "The Hockey News": 24
+   }
+  },
+  {
+   "rank": 41,
    "name": "Bogdan Yakushevsky",
    "pos": "RW",
    "team": "Windsor Spitfires",
    "league": "OHL",
    "median_rank": 42,
-   "avg_rank": 69.8,
+   "avg_rank": 71.0,
    "lists": 2,
    "ranks": {
     "Daily Faceoff": 42,
     "The Hockey News": 31
+   }
+  },
+  {
+   "rank": 42,
+   "name": "Ben Geiger",
+   "pos": "RHD",
+   "team": "USNTDP",
+   "median_rank": 42,
+   "avg_rank": 71.4,
+   "lists": 2,
+   "ranks": {
+    "Daily Faceoff": 35,
+    "The Hockey News": 40
    }
   },
   {
@@ -3631,7 +3655,7 @@
    "weight": "183",
    "birth": "13-Apr-09",
    "median_rank": 44,
-   "avg_rank": 56.8,
+   "avg_rank": 58.0,
    "lists": 2,
    "ranks": {
     "Daily Faceoff": 44,
@@ -3650,7 +3674,7 @@
    "weight": "159",
    "birth": "7-May-09",
    "median_rank": 45,
-   "avg_rank": 54.0,
+   "avg_rank": 55.2,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 48,
@@ -3665,11 +3689,12 @@
    "team": "Djurgårdens IF",
    "league": "Sweden U-20",
    "median_rank": 45,
-   "avg_rank": 70.6,
-   "lists": 2,
+   "avg_rank": 69.6,
+   "lists": 3,
    "ranks": {
     "Daily Faceoff": 45,
-    "The Hockey News": 32
+    "The Hockey News": 32,
+    "Lines.com mock draft": 31
    }
   },
   {
@@ -3684,7 +3709,7 @@
    "weight": "172",
    "birth": "1-Jul-09",
    "median_rank": 46,
-   "avg_rank": 56.0,
+   "avg_rank": 57.2,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 46,
@@ -3704,7 +3729,7 @@
    "weight": "176",
    "birth": "10-Jan-09",
    "median_rank": 47,
-   "avg_rank": 54.6,
+   "avg_rank": 55.8,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 40,
@@ -3724,7 +3749,7 @@
    "weight": "170",
    "birth": "2-Apr-09",
    "median_rank": 48,
-   "avg_rank": 50.4,
+   "avg_rank": 51.6,
    "lists": 3,
    "ranks": {
     "Daily Faceoff": 50,
@@ -3739,11 +3764,12 @@
    "team": "Victoria Royals",
    "league": "WHL",
    "median_rank": 49,
-   "avg_rank": 69.6,
-   "lists": 2,
+   "avg_rank": 68.4,
+   "lists": 3,
    "ranks": {
     "Daily Faceoff": 49,
-    "The Hockey News": 23
+    "The Hockey News": 23,
+    "Lines.com mock draft": 30
    }
   },
   {
@@ -3758,7 +3784,7 @@
    "weight": "174",
    "birth": "8-Jan-09",
    "median_rank": 59,
-   "avg_rank": 59.4,
+   "avg_rank": 60.6,
    "lists": 2,
    "ranks": {
     "The Hockey News": 59,
@@ -3767,24 +3793,6 @@
   },
   {
    "rank": 51,
-   "name": "Aspe, Dorian Eklund",
-   "pos": "C",
-   "shoots": "R",
-   "team": "Djurgårdens IF U20",
-   "league": "SWE U20",
-   "country": "SWE",
-   "height": "6'4",
-   "weight": "209",
-   "birth": "4-Feb-09",
-   "median_rank": 60,
-   "avg_rank": 59.2,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 28
-   }
-  },
-  {
-   "rank": 52,
    "name": "Tomas Selic",
    "pos": "RW",
    "shoots": "L",
@@ -3795,78 +3803,15 @@
    "weight": "187",
    "birth": "8-May-09",
    "median_rank": 60,
-   "avg_rank": 60.2,
-   "lists": 1,
+   "avg_rank": 57.0,
+   "lists": 2,
    "ranks": {
-    "Upside Hockey": 33
+    "Upside Hockey": 33,
+    "Lines.com mock draft": 20
    }
   },
   {
-   "rank": 53,
-   "name": "Johnny McLaughlin",
-   "pos": "LW",
-   "shoots": "L",
-   "team": "Windsor",
-   "league": "OHL",
-   "country": "CDN",
-   "height": "6'0",
-   "weight": "172",
-   "birth": "14-Aug-09",
-   "median_rank": 60,
-   "avg_rank": 60.4,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 34
-   }
-  },
-  {
-   "rank": 54,
-   "name": "Daniil Savin",
-   "pos": "C",
-   "shoots": "L",
-   "team": "SKA-1946 St. Petersburg",
-   "league": "MHL",
-   "country": "RUS",
-   "height": "6'2",
-   "weight": "194",
-   "birth": "18-Feb-09",
-   "median_rank": 60,
-   "avg_rank": 60.8,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 36
-   }
-  },
-  {
-   "rank": 55,
-   "name": "",
-   "median_rank": 60,
-   "avg_rank": 61.0,
-   "lists": 1,
-   "ranks": {
-    "Draft Prospects Hockey": 1
-   }
-  },
-  {
-   "rank": 56,
-   "name": "Kohyn Eshkawkogan",
-   "pos": "D",
-   "shoots": "R",
-   "team": "Ottawa",
-   "league": "OHL",
-   "country": "CDN",
-   "height": "5'11",
-   "weight": "183",
-   "birth": "11-Nov-08",
-   "median_rank": 60,
-   "avg_rank": 61.4,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 39
-   }
-  },
-  {
-   "rank": 57,
+   "rank": 52,
    "name": "Artyom Katsuro",
    "pos": "RW",
    "team": "Calgary Hitmen, 6-foot",
@@ -3877,11 +3822,94 @@
    "weight": "163",
    "birth": "2-Jan-09",
    "median_rank": 60,
-   "avg_rank": 61.6,
-   "lists": 2,
+   "avg_rank": 60.2,
+   "lists": 3,
    "ranks": {
     "The Hockey News": 45,
-    "Upside Hockey": 65
+    "Upside Hockey": 65,
+    "Lines.com mock draft": 29
+   }
+  },
+  {
+   "rank": 53,
+   "name": "Aspe, Dorian Eklund",
+   "pos": "C",
+   "shoots": "R",
+   "team": "Djurgårdens IF U20",
+   "league": "SWE U20",
+   "country": "SWE",
+   "height": "6'4",
+   "weight": "209",
+   "birth": "4-Feb-09",
+   "median_rank": 60,
+   "avg_rank": 60.4,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 28
+   }
+  },
+  {
+   "rank": 54,
+   "name": "Johnny McLaughlin",
+   "pos": "LW",
+   "shoots": "L",
+   "team": "Windsor",
+   "league": "OHL",
+   "country": "CDN",
+   "height": "6'0",
+   "weight": "172",
+   "birth": "14-Aug-09",
+   "median_rank": 60,
+   "avg_rank": 61.6,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 34
+   }
+  },
+  {
+   "rank": 55,
+   "name": "Daniil Savin",
+   "pos": "C",
+   "shoots": "L",
+   "team": "SKA-1946 St. Petersburg",
+   "league": "MHL",
+   "country": "RUS",
+   "height": "6'2",
+   "weight": "194",
+   "birth": "18-Feb-09",
+   "median_rank": 60,
+   "avg_rank": 62.0,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 36
+   }
+  },
+  {
+   "rank": 56,
+   "name": "",
+   "median_rank": 60,
+   "avg_rank": 62.2,
+   "lists": 1,
+   "ranks": {
+    "Draft Prospects Hockey": 1
+   }
+  },
+  {
+   "rank": 57,
+   "name": "Kohyn Eshkawkogan",
+   "pos": "D",
+   "shoots": "R",
+   "team": "Ottawa",
+   "league": "OHL",
+   "country": "CDN",
+   "height": "5'11",
+   "weight": "183",
+   "birth": "11-Nov-08",
+   "median_rank": 60,
+   "avg_rank": 62.6,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 39
    }
   },
   {
@@ -3896,7 +3924,7 @@
    "weight": "201",
    "birth": "1-Mar-09",
    "median_rank": 60,
-   "avg_rank": 62.0,
+   "avg_rank": 63.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 42
@@ -3914,7 +3942,7 @@
    "weight": "198",
    "birth": "25-Sep-08",
    "median_rank": 60,
-   "avg_rank": 62.2,
+   "avg_rank": 63.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 43
@@ -3932,7 +3960,7 @@
    "weight": "190",
    "birth": "15-Aug-09",
    "median_rank": 60,
-   "avg_rank": 62.4,
+   "avg_rank": 63.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 44
@@ -3950,7 +3978,7 @@
    "weight": "172",
    "birth": "10-Apr-09",
    "median_rank": 60,
-   "avg_rank": 62.8,
+   "avg_rank": 64.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 46
@@ -3968,7 +3996,7 @@
    "weight": "190",
    "birth": "11-Jun-09",
    "median_rank": 60,
-   "avg_rank": 63.4,
+   "avg_rank": 64.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 49
@@ -3986,7 +4014,7 @@
    "weight": "165",
    "birth": "31-Oct-08",
    "median_rank": 60,
-   "avg_rank": 63.6,
+   "avg_rank": 64.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 50
@@ -4004,7 +4032,7 @@
    "weight": "183",
    "birth": "15-Feb-09",
    "median_rank": 60,
-   "avg_rank": 63.8,
+   "avg_rank": 65.0,
    "lists": 2,
    "ranks": {
     "The Hockey News": 44,
@@ -4023,7 +4051,7 @@
    "weight": "196",
    "birth": "31-Jan-09",
    "median_rank": 60,
-   "avg_rank": 64.0,
+   "avg_rank": 65.2,
    "lists": 2,
    "ranks": {
     "The Hockey News": 58,
@@ -4042,7 +4070,7 @@
    "weight": "198",
    "birth": "26-Oct-08",
    "median_rank": 60,
-   "avg_rank": 64.4,
+   "avg_rank": 65.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 54
@@ -4060,7 +4088,7 @@
    "weight": "209",
    "birth": "12-Oct-08",
    "median_rank": 60,
-   "avg_rank": 64.6,
+   "avg_rank": 65.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 55
@@ -4078,7 +4106,7 @@
    "weight": "174",
    "birth": "10-Oct-08",
    "median_rank": 60,
-   "avg_rank": 64.8,
+   "avg_rank": 66.0,
    "lists": 2,
    "ranks": {
     "The Hockey News": 35,
@@ -4097,7 +4125,7 @@
    "weight": "170",
    "birth": "17-Dec-08",
    "median_rank": 60,
-   "avg_rank": 65.2,
+   "avg_rank": 66.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 58
@@ -4115,7 +4143,7 @@
    "weight": "176",
    "birth": "28-Jan-09",
    "median_rank": 60,
-   "avg_rank": 65.4,
+   "avg_rank": 66.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 59
@@ -4133,7 +4161,7 @@
    "weight": "170",
    "birth": "11-Jun-09",
    "median_rank": 60,
-   "avg_rank": 65.6,
+   "avg_rank": 66.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 60
@@ -4151,7 +4179,7 @@
    "weight": "154",
    "birth": "4-Mar-09",
    "median_rank": 60,
-   "avg_rank": 67.0,
+   "avg_rank": 68.2,
    "lists": 2,
    "ranks": {
     "The Hockey News": 53,
@@ -4170,7 +4198,7 @@
    "weight": "183",
    "birth": "6-Jul-09",
    "median_rank": 60,
-   "avg_rank": 71.0,
+   "avg_rank": 72.2,
    "lists": 2,
    "ranks": {
     "The Hockey News": 55,
@@ -4189,7 +4217,7 @@
    "weight": "170",
    "birth": "6-Mar-09",
    "median_rank": 60,
-   "avg_rank": 71.6,
+   "avg_rank": 72.8,
    "lists": 2,
    "ranks": {
     "The Hockey News": 47,
@@ -4202,7 +4230,7 @@
    "pos": "RW",
    "team": "USA U-18 (NTDP), 5-foot-11, 168 lbs",
    "median_rank": 60,
-   "avg_rank": 72.2,
+   "avg_rank": 73.4,
    "lists": 1,
    "ranks": {
     "The Hockey News": 25
@@ -4220,7 +4248,7 @@
    "weight": "190",
    "birth": "20-Feb-09",
    "median_rank": 60,
-   "avg_rank": 73.0,
+   "avg_rank": 74.2,
    "lists": 2,
    "ranks": {
     "The Hockey News": 52,
@@ -4233,7 +4261,7 @@
    "pos": "D",
    "team": "Bili Tygri Liberec (Cze.), 5-foot-9, 160 lbs",
    "median_rank": 60,
-   "avg_rank": 73.0,
+   "avg_rank": 74.2,
    "lists": 1,
    "ranks": {
     "The Hockey News": 29
@@ -4245,7 +4273,7 @@
    "pos": "D",
    "team": "Leksands IF (Swe. 2), 5-foot-11, 192 lbs",
    "median_rank": 60,
-   "avg_rank": 73.2,
+   "avg_rank": 74.4,
    "lists": 1,
    "ranks": {
     "The Hockey News": 30
@@ -4253,26 +4281,27 @@
   },
   {
    "rank": 79,
-   "name": "Genc Ula",
-   "pos": "D",
-   "team": "Sudbury Wolves (OHL), 6-foot-2, 205 lbs",
-   "median_rank": 60,
-   "avg_rank": 76.4,
-   "lists": 1,
-   "ranks": {
-    "The Hockey News": 46
-   }
-  },
-  {
-   "rank": 80,
    "name": "Hampus Zirath",
    "pos": "C/W",
    "team": "Djurgardens IF U-20",
    "median_rank": 60,
-   "avg_rank": 77.2,
+   "avg_rank": 74.6,
+   "lists": 2,
+   "ranks": {
+    "The Hockey News": 50,
+    "Lines.com mock draft": 23
+   }
+  },
+  {
+   "rank": 80,
+   "name": "Genc Ula",
+   "pos": "D",
+   "team": "Sudbury Wolves (OHL), 6-foot-2, 205 lbs",
+   "median_rank": 60,
+   "avg_rank": 77.6,
    "lists": 1,
    "ranks": {
-    "The Hockey News": 50
+    "The Hockey News": 46
    }
   },
   {
@@ -4281,7 +4310,7 @@
    "pos": "C",
    "team": "Farjestad BK U-20",
    "median_rank": 60,
-   "avg_rank": 77.4,
+   "avg_rank": 78.6,
    "lists": 1,
    "ranks": {
     "The Hockey News": 51
@@ -4293,7 +4322,7 @@
    "pos": "C/W",
    "team": "Saginaw Spirit",
    "median_rank": 60,
-   "avg_rank": 78.6,
+   "avg_rank": 79.8,
    "lists": 1,
    "ranks": {
     "The Hockey News": 57
@@ -4311,7 +4340,7 @@
    "weight": "174",
    "birth": "8-Apr-09",
    "median_rank": 62,
-   "avg_rank": 66.0,
+   "avg_rank": 67.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 62
@@ -4329,7 +4358,7 @@
    "weight": "190",
    "birth": "2-Oct-08",
    "median_rank": 63,
-   "avg_rank": 66.2,
+   "avg_rank": 67.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 63
@@ -4347,7 +4376,7 @@
    "weight": "176",
    "birth": "10-Sep-09",
    "median_rank": 66,
-   "avg_rank": 66.8,
+   "avg_rank": 68.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 66
@@ -4365,7 +4394,7 @@
    "weight": "190",
    "birth": "24-May-09",
    "median_rank": 67,
-   "avg_rank": 67.0,
+   "avg_rank": 68.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 67
@@ -4383,7 +4412,7 @@
    "weight": "201",
    "birth": "14-Jun-09",
    "median_rank": 68,
-   "avg_rank": 67.2,
+   "avg_rank": 68.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 68
@@ -4401,7 +4430,7 @@
    "weight": "201",
    "birth": "14-May-09",
    "median_rank": 69,
-   "avg_rank": 67.4,
+   "avg_rank": 68.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 69
@@ -4419,7 +4448,7 @@
    "weight": "174",
    "birth": "28-Dec-08",
    "median_rank": 70,
-   "avg_rank": 64.4,
+   "avg_rank": 65.6,
    "lists": 2,
    "ranks": {
     "Daily Faceoff": 34,
@@ -4438,7 +4467,7 @@
    "weight": "190",
    "birth": "10-Feb-09",
    "median_rank": 70,
-   "avg_rank": 65.8,
+   "avg_rank": 67.0,
    "lists": 2,
    "ranks": {
     "Daily Faceoff": 47,
@@ -4457,7 +4486,7 @@
    "weight": "192",
    "birth": "28-Dec-08",
    "median_rank": 70,
-   "avg_rank": 67.6,
+   "avg_rank": 68.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 70
@@ -4475,7 +4504,7 @@
    "weight": "183",
    "birth": "11-Feb-09",
    "median_rank": 70,
-   "avg_rank": 67.8,
+   "avg_rank": 69.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 71
@@ -4493,7 +4522,7 @@
    "weight": "187",
    "birth": "4-May-09",
    "median_rank": 70,
-   "avg_rank": 68.0,
+   "avg_rank": 69.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 72
@@ -4511,7 +4540,7 @@
    "weight": "172",
    "birth": "7-Nov-08",
    "median_rank": 70,
-   "avg_rank": 68.2,
+   "avg_rank": 69.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 73
@@ -4529,7 +4558,7 @@
    "weight": "190",
    "birth": "6-Apr-09",
    "median_rank": 70,
-   "avg_rank": 68.6,
+   "avg_rank": 69.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 75
@@ -4547,7 +4576,7 @@
    "weight": "183",
    "birth": "11-May-09",
    "median_rank": 70,
-   "avg_rank": 68.8,
+   "avg_rank": 70.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 76
@@ -4565,7 +4594,7 @@
    "weight": "165",
    "birth": "11-Jun-09",
    "median_rank": 70,
-   "avg_rank": 69.2,
+   "avg_rank": 70.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 78
@@ -4583,7 +4612,7 @@
    "weight": "187",
    "birth": "30-Apr-09",
    "median_rank": 70,
-   "avg_rank": 69.4,
+   "avg_rank": 70.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 79
@@ -4601,7 +4630,7 @@
    "weight": "181",
    "birth": "30-Jan-09",
    "median_rank": 70,
-   "avg_rank": 69.8,
+   "avg_rank": 71.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 81
@@ -4619,7 +4648,7 @@
    "weight": "190",
    "birth": "19-Jun-09",
    "median_rank": 70,
-   "avg_rank": 70.0,
+   "avg_rank": 71.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 82
@@ -4637,7 +4666,7 @@
    "weight": "218",
    "birth": "9-Dec-08",
    "median_rank": 70,
-   "avg_rank": 70.2,
+   "avg_rank": 71.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 83
@@ -4655,7 +4684,7 @@
    "weight": "198",
    "birth": "26-May-09",
    "median_rank": 70,
-   "avg_rank": 70.6,
+   "avg_rank": 71.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 85
@@ -4673,7 +4702,7 @@
    "weight": "190",
    "birth": "13-Sep-09",
    "median_rank": 70,
-   "avg_rank": 70.8,
+   "avg_rank": 72.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 86
@@ -4691,7 +4720,7 @@
    "weight": "185",
    "birth": "11-Jul-09",
    "median_rank": 70,
-   "avg_rank": 71.0,
+   "avg_rank": 72.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 87
@@ -4709,7 +4738,7 @@
    "weight": "165",
    "birth": "28-Jul-09",
    "median_rank": 70,
-   "avg_rank": 71.2,
+   "avg_rank": 72.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 88
@@ -4727,7 +4756,7 @@
    "weight": "176",
    "birth": "27-Jan-09",
    "median_rank": 70,
-   "avg_rank": 71.4,
+   "avg_rank": 72.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 89
@@ -4745,7 +4774,7 @@
    "weight": "176",
    "birth": "19-Jan-09",
    "median_rank": 70,
-   "avg_rank": 71.6,
+   "avg_rank": 72.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 90
@@ -4763,7 +4792,7 @@
    "weight": "183",
    "birth": "6-Aug-09",
    "median_rank": 70,
-   "avg_rank": 72.0,
+   "avg_rank": 73.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 92
@@ -4781,7 +4810,7 @@
    "weight": "201",
    "birth": "9-Nov-08",
    "median_rank": 70,
-   "avg_rank": 72.2,
+   "avg_rank": 73.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 93
@@ -4799,7 +4828,7 @@
    "weight": "196",
    "birth": "13-Mar-09",
    "median_rank": 70,
-   "avg_rank": 72.4,
+   "avg_rank": 73.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 94
@@ -4817,7 +4846,7 @@
    "weight": "190",
    "birth": "22-May-09",
    "median_rank": 70,
-   "avg_rank": 72.6,
+   "avg_rank": 73.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 95
@@ -4835,7 +4864,7 @@
    "weight": "179",
    "birth": "13-Apr-09",
    "median_rank": 70,
-   "avg_rank": 72.8,
+   "avg_rank": 74.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 96
@@ -4853,7 +4882,7 @@
    "weight": "163",
    "birth": "8-Jul-09",
    "median_rank": 70,
-   "avg_rank": 73.0,
+   "avg_rank": 74.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 97
@@ -4871,7 +4900,7 @@
    "weight": "190",
    "birth": "10-Jun-08",
    "median_rank": 70,
-   "avg_rank": 73.2,
+   "avg_rank": 74.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 98
@@ -4889,7 +4918,7 @@
    "weight": "174",
    "birth": "27-Nov-08",
    "median_rank": 70,
-   "avg_rank": 73.4,
+   "avg_rank": 74.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 99
@@ -4907,7 +4936,7 @@
    "weight": "185",
    "birth": "2-Apr-09",
    "median_rank": 70,
-   "avg_rank": 73.6,
+   "avg_rank": 74.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 100
@@ -4925,7 +4954,7 @@
    "weight": "181",
    "birth": "3-Dec-08",
    "median_rank": 70,
-   "avg_rank": 73.8,
+   "avg_rank": 75.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 101
@@ -4943,7 +4972,7 @@
    "weight": "170",
    "birth": "13-Jun-09",
    "median_rank": 70,
-   "avg_rank": 74.2,
+   "avg_rank": 75.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 103
@@ -4961,7 +4990,7 @@
    "weight": "185",
    "birth": "21-Jul-09",
    "median_rank": 70,
-   "avg_rank": 74.4,
+   "avg_rank": 75.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 104
@@ -4979,7 +5008,7 @@
    "weight": "203",
    "birth": "20-Apr-09",
    "median_rank": 70,
-   "avg_rank": 74.6,
+   "avg_rank": 75.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 105
@@ -4987,258 +5016,6 @@
   },
   {
    "rank": 121,
-   "name": "Matthew Henderson",
-   "pos": "D",
-   "shoots": "L",
-   "team": "Kingston",
-   "league": "OHL",
-   "country": "CDN",
-   "height": "6'0",
-   "weight": "168",
-   "birth": "20-Mar-09",
-   "median_rank": 70,
-   "avg_rank": 74.8,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 106
-   }
-  },
-  {
-   "rank": 122,
-   "name": "Braden Horton",
-   "pos": "RW",
-   "shoots": "R",
-   "team": "USA NTDP U18",
-   "league": "NTDP",
-   "country": "USA",
-   "height": "6'2",
-   "weight": "183",
-   "birth": "17-Apr-08",
-   "median_rank": 70,
-   "avg_rank": 75.0,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 107
-   }
-  },
-  {
-   "rank": 123,
-   "name": "Otto Joutsen",
-   "pos": "D",
-   "shoots": "L",
-   "team": "Kiekko-Espoo U20",
-   "league": "FIN U20",
-   "country": "FIN",
-   "height": "6'2",
-   "weight": "187",
-   "birth": "18-Feb-09",
-   "median_rank": 70,
-   "avg_rank": 75.2,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 108
-   }
-  },
-  {
-   "rank": 124,
-   "name": "Ferenc Karsai",
-   "pos": "D",
-   "shoots": "L",
-   "team": "Jokerit U20",
-   "league": "FIN U20",
-   "country": "HUN",
-   "height": "6'5",
-   "weight": "214",
-   "birth": "16-Aug-09",
-   "median_rank": 70,
-   "avg_rank": 75.4,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 109
-   }
-  },
-  {
-   "rank": 125,
-   "name": "Jon Kavcic",
-   "pos": "G",
-   "shoots": "L",
-   "team": "Des Moines",
-   "league": "USHL",
-   "country": "SLO",
-   "height": "6'3",
-   "weight": "179",
-   "birth": "27-Jul-09",
-   "median_rank": 70,
-   "avg_rank": 75.6,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 110
-   }
-  },
-  {
-   "rank": 126,
-   "name": "Melichar Kovar",
-   "pos": "RW",
-   "shoots": "R",
-   "team": "HC Dynamo Pardubice U20",
-   "league": "CZE U20",
-   "country": "CZE",
-   "height": "6'4",
-   "weight": "205",
-   "birth": "7-Apr-09",
-   "median_rank": 70,
-   "avg_rank": 75.8,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 111
-   }
-  },
-  {
-   "rank": 127,
-   "name": "Ilya Kuzminykh",
-   "pos": "LW",
-   "shoots": "L",
-   "team": "Avto Yekaterinburg",
-   "league": "MHL",
-   "country": "RUS",
-   "height": "6'0",
-   "weight": "176",
-   "birth": "23-Jan-09",
-   "median_rank": 70,
-   "avg_rank": 76.0,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 112
-   }
-  },
-  {
-   "rank": 128,
-   "name": "Michel Lazovsky",
-   "pos": "C",
-   "shoots": "L",
-   "team": "HC Oceláři Třinec U20",
-   "league": "CZE U20",
-   "country": "SVK",
-   "height": "6'1",
-   "weight": "172",
-   "birth": "4-May-09",
-   "median_rank": 70,
-   "avg_rank": 76.4,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 114
-   }
-  },
-  {
-   "rank": 129,
-   "name": "Artyom Mate",
-   "pos": "D",
-   "shoots": "L",
-   "team": "Spartak Moskva U18",
-   "league": "RUS U18",
-   "country": "RUS",
-   "height": "6'3",
-   "weight": "196",
-   "birth": "9-Apr-09",
-   "median_rank": 70,
-   "avg_rank": 76.8,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 116
-   }
-  },
-  {
-   "rank": 130,
-   "name": "Oliver Ozogany",
-   "pos": "LW",
-   "shoots": "L",
-   "team": "Saint John",
-   "league": "QMJHL",
-   "country": "SVK",
-   "height": "6'2",
-   "weight": "203",
-   "birth": "16-Jan-09",
-   "median_rank": 70,
-   "avg_rank": 77.0,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 117
-   }
-  },
-  {
-   "rank": 131,
-   "name": "Andrei Nikolayev",
-   "pos": "G",
-   "shoots": "L",
-   "team": "Victoriaville",
-   "league": "QMJHL",
-   "country": "RUS",
-   "height": "6'4",
-   "weight": "168",
-   "birth": "3-Jun-09",
-   "median_rank": 70,
-   "avg_rank": 77.2,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 118
-   }
-  },
-  {
-   "rank": 132,
-   "name": "Noel Nord",
-   "pos": "C",
-   "shoots": "L",
-   "team": "Leksands IF U20",
-   "league": "SWE U20",
-   "country": "SWE",
-   "height": "6'0",
-   "weight": "181",
-   "birth": "22-Jan-09",
-   "median_rank": 70,
-   "avg_rank": 77.4,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 119
-   }
-  },
-  {
-   "rank": 133,
-   "name": "Max Poikela",
-   "pos": "C",
-   "shoots": "L",
-   "team": "Ilves U20",
-   "league": "FIN U20",
-   "country": "FIN",
-   "height": "6'2",
-   "weight": "172",
-   "birth": "9-Sep-09",
-   "median_rank": 70,
-   "avg_rank": 77.6,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 120
-   }
-  },
-  {
-   "rank": 134,
-   "name": "Patrik Polacek",
-   "pos": "LW",
-   "shoots": "L",
-   "team": "HC Sparta Praha U20",
-   "league": "CZE U20",
-   "country": "CZE",
-   "height": "6'5",
-   "weight": "194",
-   "birth": "13-May-09",
-   "median_rank": 70,
-   "avg_rank": 77.8,
-   "lists": 1,
-   "ranks": {
-    "Upside Hockey": 121
-   }
-  },
-  {
-   "rank": 135,
    "name": "Rhett Sather",
    "pos": "D",
    "shoots": "L",
@@ -5249,14 +5026,278 @@
    "weight": "179",
    "birth": "25-Sep-08",
    "median_rank": 70,
+   "avg_rank": 76.0,
+   "lists": 2,
+   "ranks": {
+    "Upside Hockey": 122,
+    "Lines.com mock draft": 26
+   }
+  },
+  {
+   "rank": 122,
+   "name": "Matthew Henderson",
+   "pos": "D",
+   "shoots": "L",
+   "team": "Kingston",
+   "league": "OHL",
+   "country": "CDN",
+   "height": "6'0",
+   "weight": "168",
+   "birth": "20-Mar-09",
+   "median_rank": 70,
+   "avg_rank": 76.0,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 106
+   }
+  },
+  {
+   "rank": 123,
+   "name": "Braden Horton",
+   "pos": "RW",
+   "shoots": "R",
+   "team": "USA NTDP U18",
+   "league": "NTDP",
+   "country": "USA",
+   "height": "6'2",
+   "weight": "183",
+   "birth": "17-Apr-08",
+   "median_rank": 70,
+   "avg_rank": 76.2,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 107
+   }
+  },
+  {
+   "rank": 124,
+   "name": "Otto Joutsen",
+   "pos": "D",
+   "shoots": "L",
+   "team": "Kiekko-Espoo U20",
+   "league": "FIN U20",
+   "country": "FIN",
+   "height": "6'2",
+   "weight": "187",
+   "birth": "18-Feb-09",
+   "median_rank": 70,
+   "avg_rank": 76.4,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 108
+   }
+  },
+  {
+   "rank": 125,
+   "name": "Ferenc Karsai",
+   "pos": "D",
+   "shoots": "L",
+   "team": "Jokerit U20",
+   "league": "FIN U20",
+   "country": "HUN",
+   "height": "6'5",
+   "weight": "214",
+   "birth": "16-Aug-09",
+   "median_rank": 70,
+   "avg_rank": 76.6,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 109
+   }
+  },
+  {
+   "rank": 126,
+   "name": "Jon Kavcic",
+   "pos": "G",
+   "shoots": "L",
+   "team": "Des Moines",
+   "league": "USHL",
+   "country": "SLO",
+   "height": "6'3",
+   "weight": "179",
+   "birth": "27-Jul-09",
+   "median_rank": 70,
+   "avg_rank": 76.8,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 110
+   }
+  },
+  {
+   "rank": 127,
+   "name": "Melichar Kovar",
+   "pos": "RW",
+   "shoots": "R",
+   "team": "HC Dynamo Pardubice U20",
+   "league": "CZE U20",
+   "country": "CZE",
+   "height": "6'4",
+   "weight": "205",
+   "birth": "7-Apr-09",
+   "median_rank": 70,
+   "avg_rank": 77.0,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 111
+   }
+  },
+  {
+   "rank": 128,
+   "name": "Ilya Kuzminykh",
+   "pos": "LW",
+   "shoots": "L",
+   "team": "Avto Yekaterinburg",
+   "league": "MHL",
+   "country": "RUS",
+   "height": "6'0",
+   "weight": "176",
+   "birth": "23-Jan-09",
+   "median_rank": 70,
+   "avg_rank": 77.2,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 112
+   }
+  },
+  {
+   "rank": 129,
+   "name": "Michel Lazovsky",
+   "pos": "C",
+   "shoots": "L",
+   "team": "HC Oceláři Třinec U20",
+   "league": "CZE U20",
+   "country": "SVK",
+   "height": "6'1",
+   "weight": "172",
+   "birth": "4-May-09",
+   "median_rank": 70,
+   "avg_rank": 77.6,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 114
+   }
+  },
+  {
+   "rank": 130,
+   "name": "Artyom Mate",
+   "pos": "D",
+   "shoots": "L",
+   "team": "Spartak Moskva U18",
+   "league": "RUS U18",
+   "country": "RUS",
+   "height": "6'3",
+   "weight": "196",
+   "birth": "9-Apr-09",
+   "median_rank": 70,
    "avg_rank": 78.0,
    "lists": 1,
    "ranks": {
-    "Upside Hockey": 122
+    "Upside Hockey": 116
+   }
+  },
+  {
+   "rank": 131,
+   "name": "Oliver Ozogany",
+   "pos": "LW",
+   "shoots": "L",
+   "team": "Saint John",
+   "league": "QMJHL",
+   "country": "SVK",
+   "height": "6'2",
+   "weight": "203",
+   "birth": "16-Jan-09",
+   "median_rank": 70,
+   "avg_rank": 78.2,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 117
+   }
+  },
+  {
+   "rank": 132,
+   "name": "Max Calce aka Penkin",
+   "pos": "LHC",
+   "median_rank": 70,
+   "avg_rank": 78.2,
+   "lists": 1,
+   "ranks": {
+    "Lines.com mock draft": 21
+   }
+  },
+  {
+   "rank": 133,
+   "name": "Andrei Nikolayev",
+   "pos": "G",
+   "shoots": "L",
+   "team": "Victoriaville",
+   "league": "QMJHL",
+   "country": "RUS",
+   "height": "6'4",
+   "weight": "168",
+   "birth": "3-Jun-09",
+   "median_rank": 70,
+   "avg_rank": 78.4,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 118
+   }
+  },
+  {
+   "rank": 134,
+   "name": "Noel Nord",
+   "pos": "C",
+   "shoots": "L",
+   "team": "Leksands IF U20",
+   "league": "SWE U20",
+   "country": "SWE",
+   "height": "6'0",
+   "weight": "181",
+   "birth": "22-Jan-09",
+   "median_rank": 70,
+   "avg_rank": 78.6,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 119
+   }
+  },
+  {
+   "rank": 135,
+   "name": "Max Poikela",
+   "pos": "C",
+   "shoots": "L",
+   "team": "Ilves U20",
+   "league": "FIN U20",
+   "country": "FIN",
+   "height": "6'2",
+   "weight": "172",
+   "birth": "9-Sep-09",
+   "median_rank": 70,
+   "avg_rank": 78.8,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 120
    }
   },
   {
    "rank": 136,
+   "name": "Patrik Polacek",
+   "pos": "LW",
+   "shoots": "L",
+   "team": "HC Sparta Praha U20",
+   "league": "CZE U20",
+   "country": "CZE",
+   "height": "6'5",
+   "weight": "194",
+   "birth": "13-May-09",
+   "median_rank": 70,
+   "avg_rank": 79.0,
+   "lists": 1,
+   "ranks": {
+    "Upside Hockey": 121
+   }
+  },
+  {
+   "rank": 137,
    "name": "Simon Sejc",
    "pos": "RW",
    "shoots": "R",
@@ -5267,14 +5308,14 @@
    "weight": "172",
    "birth": "29-May-09",
    "median_rank": 70,
-   "avg_rank": 78.2,
+   "avg_rank": 79.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 123
    }
   },
   {
-   "rank": 137,
+   "rank": 138,
    "name": "Max Syrjalainen",
    "pos": "D",
    "shoots": "L",
@@ -5285,14 +5326,14 @@
    "weight": "187",
    "birth": "30-Jan-09",
    "median_rank": 70,
-   "avg_rank": 78.4,
+   "avg_rank": 79.6,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 124
    }
   },
   {
-   "rank": 138,
+   "rank": 139,
    "name": "Matus Valek",
    "pos": "C",
    "shoots": "L",
@@ -5303,14 +5344,14 @@
    "weight": "168",
    "birth": "16-Feb-09",
    "median_rank": 70,
-   "avg_rank": 78.6,
+   "avg_rank": 79.8,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 125
    }
   },
   {
-   "rank": 139,
+   "rank": 140,
    "name": "Jonas Vanicek",
    "pos": "C",
    "shoots": "L",
@@ -5321,14 +5362,14 @@
    "weight": "176",
    "birth": "6-Apr-09",
    "median_rank": 70,
-   "avg_rank": 78.8,
+   "avg_rank": 80.0,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 126
    }
   },
   {
-   "rank": 140,
+   "rank": 141,
    "name": "Oliver Vanha",
    "pos": "C",
    "shoots": "L",
@@ -5339,14 +5380,14 @@
    "weight": "203",
    "birth": "22-Aug-09",
    "median_rank": 70,
-   "avg_rank": 79.0,
+   "avg_rank": 80.2,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 127
    }
   },
   {
-   "rank": 141,
+   "rank": 142,
    "name": "Felix Timraz Westin",
    "pos": "G",
    "shoots": "L",
@@ -5357,21 +5398,10 @@
    "weight": "209",
    "birth": "13-Nov-08",
    "median_rank": 70,
-   "avg_rank": 79.2,
+   "avg_rank": 80.4,
    "lists": 1,
    "ranks": {
     "Upside Hockey": 128
-   }
-  },
-  {
-   "rank": 142,
-   "name": "Max Calce aka Penkin",
-   "pos": "LHC",
-   "median_rank": 70,
-   "avg_rank": 79.2,
-   "lists": 1,
-   "ranks": {
-    "Lines.com mock draft": 26
    }
   }
  ]

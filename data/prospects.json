@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "season": 20262027,
  "players": [
   {
@@ -1039,12 +1039,12 @@
      "season": 20262027,
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 16,
-     "g": 2,
+     "gp": 17,
+     "g": 3,
      "a": 3,
-     "pts": 5,
-     "pim": 6,
-     "pm": 18
+     "pts": 6,
+     "pim": 8,
+     "pm": 19
     }
    ],
    "previous": [
@@ -1904,7 +1904,7 @@
      "season": 20262027,
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 14,
+     "gp": 15,
      "g": 4,
      "a": 0,
      "pts": 4,
@@ -2040,12 +2040,12 @@
      "season": 20262027,
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
-     "gp": 15,
-     "g": 0,
-     "a": 3,
-     "pts": 3,
+     "gp": 16,
+     "g": 1,
+     "a": 4,
+     "pts": 5,
      "pim": 20,
-     "pm": 6
+     "pm": 7
     }
    ],
    "previous": [
@@ -2086,12 +2086,12 @@
      "season": 20262027,
      "league": "NCAA",
      "team": "Dartmouth College",
-     "gp": 9,
-     "g": 1,
+     "gp": 10,
+     "g": 2,
      "a": 1,
-     "pts": 2,
+     "pts": 3,
      "pim": 0,
-     "pm": 1
+     "pm": 3
     }
    ],
    "previous": [
@@ -2399,11 +2399,11 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 25,
-     "g": 12,
+     "gp": 26,
+     "g": 13,
      "a": 19,
-     "pts": 31,
-     "pim": 26,
+     "pts": 32,
+     "pim": 28,
      "pm": 8
     }
    ],
@@ -2513,12 +2513,12 @@
      "season": 20262027,
      "league": "QMJHL",
      "team": "Moncton Wildcats",
-     "gp": 28,
+     "gp": 29,
      "g": 5,
-     "a": 11,
-     "pts": 16,
-     "pim": 12,
-     "pm": -10
+     "a": 12,
+     "pts": 17,
+     "pim": 14,
+     "pm": -9
     }
    ],
    "previous": [

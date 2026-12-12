@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.8907,
-   "shots_against": 27072,
-   "goals_against": 2959
+   "save_pct": 0.89078,
+   "shots_against": 27661,
+   "goals_against": 3021
   }
  },
  "players": [
@@ -32,11 +32,11 @@
      "team": "Peterborough Petes",
      "stats": {
       "assists": 19,
-      "gamesPlayed": 25,
-      "goals": 12,
-      "pim": 26,
+      "gamesPlayed": 26,
+      "goals": 13,
+      "pim": 28,
       "plusMinus": 8,
-      "points": 31
+      "points": 32
      }
     }
    ],
@@ -488,7 +488,7 @@
      "team": "Univ. of Wisconsin",
      "stats": {
       "assists": 0,
-      "gamesPlayed": 14,
+      "gamesPlayed": 15,
       "goals": 4,
       "pim": 19,
       "plusMinus": 7,
@@ -970,11 +970,11 @@
      "team": "Dartmouth College",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 9,
-      "goals": 1,
+      "gamesPlayed": 10,
+      "goals": 2,
       "pim": 0,
-      "plusMinus": 1,
-      "points": 2
+      "plusMinus": 3,
+      "points": 3
      }
     }
    ],
@@ -1076,11 +1076,11 @@
      "team": "Univ. of Wisconsin",
      "stats": {
       "assists": 3,
-      "gamesPlayed": 16,
-      "goals": 2,
-      "pim": 6,
-      "plusMinus": 18,
-      "points": 5
+      "gamesPlayed": 17,
+      "goals": 3,
+      "pim": 8,
+      "plusMinus": 19,
+      "points": 6
      }
     }
    ],
@@ -2057,12 +2057,12 @@
      "league": "QMJHL",
      "team": "Moncton Wildcats",
      "stats": {
-      "assists": 11,
-      "gamesPlayed": 28,
+      "assists": 12,
+      "gamesPlayed": 29,
       "goals": 5,
-      "pim": 12,
-      "plusMinus": -10,
-      "points": 16
+      "pim": 14,
+      "plusMinus": -9,
+      "points": 17
      }
     }
    ],
@@ -2666,12 +2666,12 @@
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
      "stats": {
-      "assists": 3,
-      "gamesPlayed": 15,
-      "goals": 0,
+      "assists": 4,
+      "gamesPlayed": 16,
+      "goals": 1,
       "pim": 20,
-      "plusMinus": 6,
-      "points": 3
+      "plusMinus": 7,
+      "points": 5
      }
     }
    ],
