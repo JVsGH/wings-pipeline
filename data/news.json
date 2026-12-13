@@ -1,7 +1,295 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "days": 60,
  "articles": [
+  {
+   "title": "Red Wings Recall Michal Postava",
+   "google_link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObjQ3V0VyRjZKdlNnaFdCMTgxTWFNMTQyWEFrSkVTQjJVZ1ZDaG11NWpPWjFmb0RjbmIxNEVnRkpxWmdMblByaDQ1MUx6SVYzNFF0ZmNpOFYydWZjUWlQQy00MkhGeVF3NzVHZm5rcEF1SmlJeDV5NkFfQk9MeThrazQtSWk?oc=5",
+   "source": "Pro Hockey Rumors",
+   "source_site": "https://www.prohockeyrumors.com",
+   "published": "2026-12-13",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.prohockeyrumors.com/2026/12/red-wings-recall-michal-postava-2.html"
+  },
+  {
+   "title": "Red Wings Recall Goalie from Grand Rapids on Emergency Basis",
+   "google_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM1R4WUE2b2ZzSVZvbUdjcERsWEFRV1puVlhaTjVXQnZhaXIxQTVveS1qR2o5YzhQWk1iRG1VQjkyU0VBTHBBaEFvTkpld3Z4N2wxYVBCZU5zbDN1YnhJVjRaNHExV2M4Ul9BdXJXMW55T0pxSG10YzIyR2tfOFVzcWxOR0M1YXd5VHFjR3J2V094NGpETWhyR3pjYlNIb2FZNWpDMkVn?oc=5",
+   "source": "Sports Illustrated",
+   "source_site": "https://www.si.com",
+   "published": "2026-12-13",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-recall-goalie-from-grand-rapids-on-emergency-basis"
+  },
+  {
+   "title": "Michael Brandsegg-Nygard scores goal for Red Wings",
+   "google_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHZsMmJJX0ZFZDJvemVHLWVVb1E3WEpjTjFXQ2hpVi1oclVoSktLdFJUeDVKTTdmSVlWLVYtYllGUjFhUXVYR083OFF5QmhUR29BN2JKdFRXQ1c3S3E2S2ZHVkdoNEVfbVBSWFBCUGRhdXg1Sjk0U1lZakJMTUFsLWg3czVGTDJYb1lqUWxkY2c0R1JpWmFmVEdB?oc=5",
+   "source": "ESPN",
+   "source_site": "https://www.espn.co.uk",
+   "published": "2026-12-13",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://www.espn.co.uk/video/clip/_/id/50765135/michael-brandsegg-nygard-scores-goal-red-wings"
+  },
+  {
+   "title": "Florida Panthers 0 - Detroit Red Wings 1: 1st 16:08",
+   "google_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFM3cDVjT3lPdEM1NlpyMlQ5QzlOTV9VOEptMEQ5QW1xTDBXZzNPbW5KaW1uLW8zckN2WmZobTd6ZVkzU3pGM3NKMzBST3p3ekpPX2xHdVpPd0FFenRpNE5sQ21XMW52NEpndU9wZkgtRFJtUW9QRnRGYkczMi1HRQ?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-13",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://sports.yahoo.com/nhl/florida-panthers-detroit-red-wings-2026121205/"
+  },
+  {
+   "title": "FLA@DET: Brandsegg-Nygård scores goal against Jacob Markstrom",
+   "google_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYTl5dmItUXhLSmRPdnFBMVZULWpoUUd6U0lYd1ZCcjB4VzZwd05xTmtGNkJsV0VVeG0zdXR0bEw5QnhZZWNsVUViUGRhY1VhOE5yc0pJTFpwMmFmbmQ3NjMzM0tWaElGM241WlV0T05jemY0WnNXdS1PTnc0V28zeUdEb0tnaUptcTAwZlBGT0IxTHdnc3E0S3hvenVwbUdCMGJVTVUzVFM2YmpQUEE?oc=5",
+   "source": "NHL.com",
+   "source_site": "https://www.nhl.com",
+   "published": "2026-12-13",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://www.nhl.com/redwings/video/fla-det-brandsegg-nygard-scores-goal-against-jacob-markstrom-6409634940112"
+  },
+  {
+   "title": "Red Wings' William Wallinder: Bags apple in overtime loss",
+   "google_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSDE4eUJCOEh3NVQ5TGlWYVNsWGZPNllWN0UtYmstSHBJQkM3Yzc4TkZzTi1CaDU3MWRKWGFnaXF3Y2lNOGhrZV9rQTdVeXlLcU5Od1dwUUpySmZyODJCdmticUxYcUFiS2pUcTc4SWpBRl81eThMTWkyYlZ6ZXBvb28zeHZNOVRDOG5scTB2XzZTcXhmRjBaM3U3S3lOVWxleXlWVA?oc=5",
+   "source": "CBS Sports",
+   "source_site": "https://www.cbssports.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8482171
+   ],
+   "url": "https://www.cbssports.com/fantasy/hockey/news/red-wings-william-wallinder-bags-apple-in-overtime-loss/"
+  },
+  {
+   "title": "Red Wings' Michal Postava: Summoned from AHL",
+   "google_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbU9GOVJhOVpaOVhjN0lfOFZDUE9oekpycHdrUjZhUFJkemZsZ255SnpEMGg3ZWVmUU5ObzdWZ0EtTFI3dEtpVTFBVUIxbG9WYU9yejhMOHR0SDNlSjFMUEpKbVhFS0VaVlNZMnBYdGpFeHdVY2VVNm1wMV96aTEyOEk5VnBvN25YRnZaUC1iYnAyVUk?oc=5",
+   "source": "CBS Sports",
+   "source_site": "https://www.cbssports.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.cbssports.com/fantasy/hockey/news/red-wings-michal-postava-summoned-from-ahl/"
+  },
+  {
+   "title": "Red Wings recall goalie Michal Postava under emergency conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWlJkZE9xdkFhOHZaaWg2TUdjTU1RMGE5cF9RcGlGbDdscHJvM3BmajQ3cklpNXBmblhZeFFWWFBmLVdzWklsaXRZb1E2d1o5VFp3YkZtczdmaWxRTS1IQnRxaDBvV0U5Z0pkdlVZRE1qUHRKYm5Vd1p4V3VCZ0ltaENfbFhubDFyVHFOeElUSmp4RVBYZFVIWkx5d2tsb0RKZE1FQUxZYy1yd0o1bVoyTVZweEtuTThEN3VxblM0c0VBV0lTWmFLZ3VOb3RDYld5NmVrSE5HTFZsVzdueDRsTEx4Sy1yeE9V?oc=5",
+   "source": "The Detroit News",
+   "source_site": "https://www.detroitnews.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/12/detroit-red-wings-recall-goalie-michal-postava-game-today-florida-panthers/93207259007/"
+  },
+  {
+   "title": "Red Wings recall Michal Postava under emergency conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaFBUU05YUUloSE8tSnhiSGJ1LV81VG45VkJyQ2o5dmdDZVUtY0YybE9ZbW1Xb18wd29tcDNBdGZBUE5McGZTMWdZZWEwUlRYQ0ctb1QtVldzRVFic2NMbHVvSkY0UTZCRmlJQlU0RnU5b196bGQ1R2N3amh1bkRwZmhENzVnbkpsZHJRTw?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://sports.yahoo.com/nhl/articles/red-wings-recall-michal-postava-165459571.html"
+  },
+  {
+   "title": "Red Wings recall Michal Postava from Grand Rapids under emergency conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWkN6MDZBQUZjb0h3dGpKcnZZZldsN3VSQndMRi1BQlFBNVNSc2VBdVRHY1hfVkJOYXMta0hmUVdFWlczRndqQTVobzJyYnpGWk1fR2loa1YzQnItSkVTRk05cTVkX1ozbVo2cU1BLXUwZGx2OVdabjg5Q1Nwcm9NelBWZEdkQUpWbWFqZ3Q1Tmp3cEc3emhNTmtZSUYwcHBiNjQ5R1kxdXVxQUZpUGtOMlgzUjdiQlk?oc=5",
+   "source": "NHL.com",
+   "source_site": "https://www.nhl.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.nhl.com/redwings/news/red-wings-recall-michal-postava-from-grand-rapids-under-emergency-conditions-x9841"
+  },
+  {
+   "title": "Red Wings recall Michal Postava from Grand Rapids under emergency conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTkx3ZUZzTGZ6dFFHQXlMMEMzV05Ga2lHS1FzamFYUTZtNFBIU1RZM3pad2MzaHFWejF2TkdfdDZLaDBqV0VZcm1jeEdYMHZ4a2U4cmxYc3VOQVVOSV8ySWpfNkoxbGRHWjBBMGV2dTFqcFNEdUVRQUJCSktTNzdyVUN1WFZrY3dPR0pWMDJ1elJrdUc4?oc=5",
+   "source": "CBS News",
+   "source_site": "https://www.cbsnews.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.cbsnews.com/detroit/news/red-wings-recall-michal-postava-emergency-conditions/"
+  },
+  {
+   "title": "Red Wings call up goalie Michal Postava under emergency conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1lUTTBzUFZ1U1phRmc5NF9Kb0FQTlk3aTVkbHdHYW9MOXJuM3owSnhobGViaG9SN09fNzVjeXNmc0E0Njg4bklFc1NHdzJrcjFrQjdEOWtSTWRrWkhOT2U3SnlUay1tTmd0QVoyazgtZWszM3pKN3pTVGUxekZwakUtRENfQ1ZHQ1d6UVZvNHAzSmlrWG9XM1RxUGQ1dXNCT2c1MUJXRHQ?oc=5",
+   "source": "Detroit Free Press",
+   "source_site": "https://www.freep.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.freep.com/story/sports/nhl/red-wings/2026/12/12/detroit-red-wings-michal-postava/93207107007/"
+  },
+  {
+   "title": "Red Wings Recall Postava on Emergency Basis",
+   "google_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWhleVF4cXBFc1NwcU1fNHZMSVU4d1RNX3RVOWNDT2Z6MGFtcjVJM1JKUktBaGtROGVtdmRXNXFVVGt2Nm93dTByT2ZHOVZ2QlEtNmJCcFNPU3B2aHNvSEtNUlc1RUVSUno3dm9PTHEwd2k4OURFSlBTOGtFRkNUaF9JczV2QUZPZzhYNVRFeUJnZGl0UmdGOTByWElYYlhkdWpjN1piOTZ1VVNKRlJJYWJmbEQ2Q0pE?oc=5",
+   "source": "Detroit Hockey Now",
+   "source_site": "https://detroithockeynow.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://detroithockeynow.com/michal-postava-emergency-recall-detroit-red-wings-grandrapids-griffins-florida-panthers/"
+  },
+  {
+   "title": "Red Wings Call Up Goaltender Michal Postava From Griffins Under Emergency Conditions",
+   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONXlzVEdHX0l0NzZhUjRVcmV4NXpKUTZWVVlRZEZUNDM4ZllRSUFTMUpFYzk2OFMxUUFhQkJpeGJQcnlnUGwyTklGQTRZOHdhWGV5cG1RQ19tZ1ZFTS1keDF2UHZYNG9peF9OVElFMUVsSUJwd25vTGk5NHpnNlk4V3NlNmN0REROa0w4ZzZB?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://sports.yahoo.com/nhl/articles/red-wings-call-goaltender-michal-164212196.html"
+  },
+  {
+   "title": "Rangers vann förlängningsrysare",
+   "google_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iTGRqZlFJMnRCUkVmZ2lQX1JfN0xYQTJFenhVaE5aMWRLeTFnamRiTVQ0czAtZjloQXpJVDUzVEt1Z0RUZlRSTzBzRzNhU09aTGpOT2pUSWdJSHdpVTlTN09KaThjQlNZ?oc=5",
+   "source": "Svenska Epoch Times",
+   "source_site": "https://www.epochtimes.se",
+   "published": "2026-12-12",
+   "lang": "sv",
+   "players": [
+    8482171
+   ],
+   "url": "https://www.epochtimes.se/rangers-vann-forlangningsrysare"
+  },
+  {
+   "title": "Orden om kärleken – bor i olika städer",
+   "google_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZG1jdDg0SHFnUGZpbnVEdmlXNzFRaUtDa1c0TzVBdE9XNzBDU1IyU1V6WTJESUVFVzBlWmM4OWJHSjlwaDJFVzZDWEJSRkloRFJrWlFtN19LUVFvRmFCVUc4c2hUb0VLZ1dKaGROTDFoRGt4cGtkaGFFQkJzcFMyNWJ2M1pna19mRXFKbEZqYmJhei1XdXdTYlg4TU9OTW5vZWhzMVRoUVdDdlAt?oc=5",
+   "source": "Expressen",
+   "source_site": "https://www.expressen.se",
+   "published": "2026-12-12",
+   "lang": "sv",
+   "players": [
+    8485394
+   ],
+   "url": "https://www.expressen.se/sport/hockey/shl/eddie-genborg-ska-leda-juniorkronorna-med-stodet-fran-flickvannen/"
+  },
+  {
+   "title": "NHL roster moves for Saturday, December 12",
+   "google_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVQwbkp1X2dfbjh5X1J5OExrODZEbTVoeTktdkw0Wkc0ekRENHRjOURxYTNReUdqRnpabWY4ak8zTjFOdzl3aHRpWE1YUzNxaEpDTnFMdW84Y1c5el9ka1ZpTGJRTFRuQXZVcDB0T1FUVlhRNHhKZFBUWl9Pc0g1SVJn?oc=5",
+   "source": "Hockey.com",
+   "source_site": "https://www.hockey.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.hockey.com/news/nhl-roster-moves-for-saturday-december-12-3l3lbm"
+  },
+  {
+   "title": "Michal Postava will join the Detroit Red Wings for their game against the Florida Panthers on Dec. 12 See link below ⬇️\n\n📸 Perry Nelson, IMAGN IMAGES via Reuters",
+   "google_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbWpaUHZQNEVCMnVTWFplYXhUMmsxVWtKdFQyMU9ZYlE3OEE2ZkNYbWxxWlVfWmxyaVZkRG12Njlnem1tVDdVd29QYnMzaVFfNURPM3NwVXRYV2VNWEtHRnJ6MnRRYmlZNHBqMUI4d2pSZnJpMFNDTVA2Sldkb2JPdnRTVkIyN2d5VlRvMVNtUk9qQk80QUdVcHRvWmVmQ2pEUVBuV2FYb3JCSUM0Y3BJdmF3eWpsOUtmckQtaS1ZU0I1VVFjT2VNcDBUbUF3bFdKOVdSTzlYVG9FcHJiblc0?oc=5",
+   "source": "Facebook",
+   "source_site": "https://www.facebook.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://www.facebook.com/detroitfreepress/posts/michal-postava-will-join-the-detroit-red-wings-for-their-game-against-the-florid/1649379740567505/"
+  },
+  {
+   "title": "Michal Postava Recalled by Detroit",
+   "google_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nbGh4TG02SGhtS25ob1NoOXo5U3FFOFR6ZTdnVVZWWm9aTjRmYWM4V0oxOU8xTUFFYXJVcU1wcXZiNlFVTGh5Y2FJTjRqMjBpOGIxZUhleWQ0Z3FHLUM2UmwwR1g1cDZ4UzJBd2JFQmFVVjAzc0lV?oc=5",
+   "source": "Grand Rapids Griffins",
+   "source_site": "https://griffinshockey.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://griffinshockey.com/news/michal-postava-recalled-by-detroit-4"
+  },
+  {
+   "title": "Griffins vs Stars: 3-1 Final (Dec 11, 2026)",
+   "google_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PbXV0SS1pOUZMLVBERWRadW5jQzlhUzJtUU9sU3JJMlhGa3FXU016WlRZeXl3aU5NX3VtZUdOWEktQkxta1RfSXVCUy00ay1JTTlJ?oc=5",
+   "source": "Hockey.com",
+   "source_site": "https://www.hockey.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8483045
+   ],
+   "url": "https://www.hockey.com/ahl/scores/1029482"
+  },
+  {
+   "title": "Grand Rapids Griffins record 1,000th AHL victory",
+   "google_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0x4enlQRE1UeWFZbkJVODRHcUVPT21hRmR3Tnlpc0NUNkNLSmM0NDMxT0t2NERrSUk2aHh1V0g0UE1VNk5seS1tbmJDbk1JSzViejBVZUR2Zmd5ZVhub1R5MWVYNWNXOV95U1pXVFVzdGNpZE4xVmY1ZllHS1pBYzRndUZ0Vmk3RkxyZHVJYWNfQ3hLX2c?oc=5",
+   "source": "MLive.com",
+   "source_site": "https://www.mlive.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8484141
+   ],
+   "url": "https://www.mlive.com/griffins/2026/12/grand-rapids-griffins-record-1000th-ahl-victory.html"
+  },
+  {
+   "title": "Detroit Red Wings return home for Original Six matchup with NY Rangers",
+   "google_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtSQnRwb09Jak1kdDJFLTh4NlhldDIwQUdla0NFUmFKTV9yaThnMURHUmNfQ2FJRFBRaFowTEFqcFpkZ08tUWNQeEJFeUd2Ujg1TnJVTXVsMG9RY2lqMTJIbDE3dThNNGFfcndfSVlSbUNwYWpobGZFMUdUcUpsUHotMHE3cTB5NzNESVF3dllTaW9wWlpNZC05ODhfWXdKZGM4QmxSYVlCdHFRdldnUl92WW9DX3JJR3hfeTlJb1Jrdw?oc=5",
+   "source": "Detroit Free Press",
+   "source_site": "https://www.freep.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://www.freep.com/picture-gallery/sports/nhl/red-wings/2026/12/11/detroit-red-wings-photos-new-york-rangers/93197101007/"
+  },
+  {
+   "title": "Detroit Red Wings NHL Line Combinations",
+   "google_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02Wkx3ZWhYUUY4c3F0Y3FWc1cxN1JRODRtaWhoWnJKZkkwR1d1YXg2bDREOEVSTGtHVjlIUGlpWDNDTEg0RDNuNXh6VG1PaWlhWk53Qm5Kcng3c0ZjUFRNR05JZkdqclYtS3N4YVVDek5TU21QWWtGcExKQQ?oc=5",
+   "source": "Daily Faceoff",
+   "source_site": "https://www.dailyfaceoff.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations/"
+  },
+  {
+   "title": "Detroit Red Wings Make Unexpected Roster Move Saturday Morning",
+   "google_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdWlZWDZ1elk5eGItMGtxRDRnZ3J4Y3lCVXU5WDB1cklmYm5pVk1WTU5qZ0FQZzRwc3JyYzB1emUzbzJEaXFxdkNNdWxJTHVsWXlmaE8xX0JtNE1HMFFFbzF0R1RERU4xeTViMXBzZ1ZHMDA5S0JFSmdMRHpxRXlFTmt2eDlobUJmbWxnM2Y2a1doUQ?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-12",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://sports.yahoo.com/nhl/articles/detroit-red-wings-unexpected-roster-164651475.html"
+  },
   {
    "title": "Why Michael Brandsegg-Nygard is due for a resurgence",
    "google_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOb09TOHVOQ0poSFQ0MHFDS2d2eERRa1Joc0phbW83NVNTcU5vdG43ZUEtTHFxUjdEM29jRDd4QTlqRjdNVlpReVlqRU5Cb28yclVZWGlsbXpucG9wOW4xc1luTEJRYTkwQjE2UWpFeUxyWlgxSjFNRVh5anVBc3duQ1Y0dEpNT3Q1cWZ5MU15SVBKN09IbWQ4?oc=5",
@@ -40,6 +328,18 @@
   },
   {
    "title": "Red Wings' Young Forwards Are Facing an Unforgiving Developmental Test",
+   "google_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd19ZNE5nY3FQb01jb2ZMSXVsQjN2V3hQM0MzZThheEhMRXVrdUNpWHVIdFp5a0ttR3pmX3gyekoxUGZxR3BUYVNxOERpX1JXRmw4Z3JQaFlhR2hVbTFEVWNCRnE3UFlIcGZaVnR5b2VEYUpxeVFyVXhNWHIyczA5Z3pleGc3eFpkZVBfWQ?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-11",
+   "lang": "en",
+   "players": [
+    8484160
+   ],
+   "url": "https://sports.yahoo.com/nhl/articles/red-wings-young-forwards-facing-130006625.html"
+  },
+  {
+   "title": "Red Wings' Young Forwards Are Facing an Unforgiving Developmental Test",
    "google_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnhVVXRYZ2tIY2JmT0xFMlNFRE1nUkFGSGYxclEzZkszYzVkWnJjaHZHSjl4X3VFRmE0SzI2a0psSDhSRVdya09lY2xLRF9KZTdmOGxKaUVuSjAzWW9Hb3dMeGl2OWFRUUNBLWQ1UkFNaDZnSWswLUJBR2kzNl9UT2h2a1VEVVg4TFJwN0FRTVJjcm42M2theHZlVjVGeXYycUl4RklHRHc?oc=5",
    "source": "Sports Illustrated",
    "source_site": "https://www.si.com",
@@ -64,6 +364,18 @@
   },
   {
    "title": "Red Wings Recent Draft Gem Continues Hot Streak, Still Leads All Detroit Prospects in Scoring",
+   "google_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wVExncHlOTjJRV1NUNThtVnYyaFNNN1lTLUlBc2VkRHBiblc5aGVfSzVWZUFyUS03bGhWUER5bE1Qc3o1Q1M5RGNsRVJLX2J5QXBfeWpkUWR1YmRxX2pjTjkwR194dDY0UUhfSEdKdVFDNklHUm5uN200ZGpfV0k?oc=5",
+   "source": "Yahoo",
+   "source_site": "https://ca.sports.yahoo.com",
+   "published": "2026-12-11",
+   "lang": "en",
+   "players": [
+    8486251
+   ],
+   "url": "https://ca.sports.yahoo.com/news/red-wings-recent-draft-gem-231521911.html"
+  },
+  {
+   "title": "Red Wings Recent Draft Gem Continues Hot Streak, Still Leads All Detroit Prospects in Scoring",
    "google_link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUGNzN0lNV0E5NVRjT0xXVXlTR3pxNkJNUVFFMHdVZ1Utb0JnaUJEWGlNQ1B5V0lYbzM3WDE2akhELVJDSnJJSGkzeHExZmhvUDVxS3Y4TTdOTDFDSkU2Rzg1QVhtRGpSOVk0TFFKR3R3dmZFd0JKWTI4U21CVlVDNk8zcFZWUFJKSXl1Vm5BeG5QRTdlVjhNNU8xR0ZWd19XWGZNczdDSjFkOWk0N1lYYVdycHNaNVp6YWxFdXdlbjQyZFUtMFI2QXEyWVVOaHVUcUhtRmluRjVkUUx1bm5Ob0tVZzMwbE0?oc=5",
    "source": "The Hockey News",
    "source_site": "https://thehockeynews.com",
@@ -73,6 +385,18 @@
     8486251
    ],
    "url": "https://thehockeynews.com/nhl/detroit-red-wings/players/red-wings-late-round-draft-gem-continues-hot-streak-still-leads-all-detroit-prospects-in-scoring"
+  },
+  {
+   "title": "Red Wings Looking to Snap Losing Streak Versus NY Rangers",
+   "google_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORWxLM0tpMW9jTmd6djJzbER3MU5meTVTWVN0ZnIwM2pHdnRfY1pWNGdoUng1VWVWNXJ2WmdFTUlZZmllUUVEdUZmQkFYZUE5SFlhYUVQNnpVbzRMWlBVcDFRVGpIZ2RYRVVNZjZqVDhxSENZSVpaVVNoU2szcFU4Y2VPZThmTElJOUE?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-11",
+   "lang": "en",
+   "players": [
+    8484794
+   ],
+   "url": "https://sports.yahoo.com/nhl/articles/red-wings-looking-snap-losing-234645338.html"
   },
   {
    "title": "Red Wings Looking to Snap Losing Streak Versus NY Rangers",
@@ -195,6 +519,18 @@
    "url": "https://www.flohockey.tv/video/16565564-canada-world-juniors-roster-analysis-will-they-end-the-gold-drought"
   },
   {
+   "title": "Bulldogs look to leave Grand Forks atop the NCHC at Christmas",
+   "google_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUpBYmRhMHBvWlUxYjN6QXB1QzhfNXpGV2VZMFQ4Y3R0bEF5UTJITElPZmdVTm1sQXhQamlTUUYyR2lzTEdWZ0FjbFZHU3dPV0c5ZXAtVzhWNmRKSkFUUGhwRzlOcU45MDI1ME9zR19Eb2hQZUJMcTQ0dlFyS0h3UmRLR0dKQU51TXJrYU9JM3Y5NVlfdXlkdG1tMUtPN1N2bElVYTlDV3FuTi1ES2xxRG1SMFVVU3hlZXc?oc=5",
+   "source": "Duluth News Tribune",
+   "source_site": "https://www.duluthnewstribune.com",
+   "published": "2026-12-11",
+   "lang": "en",
+   "players": [
+    8484157
+   ],
+   "url": "https://www.duluthnewstribune.com/sports/bulldogs-hockey/bulldogs-look-to-leave-grand-forks-atop-the-nchc-at-christmas"
+  },
+  {
    "title": "Adam Levac Teddy Bear Toss Goal (13) | 2026 Oshawa Generals vs Peterborough Petes | Dec 10",
    "google_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmg2Ym1pWVI2REo5WUIyWENLRWw5WVZSbVJpb21EcGlfSXVzUDI2ZC1KZ1paNm9COHZvWnZuVWdld3RQX18xVGM3WVlicFJzUmo3UlBWUF9MbHZGYU9UYTFzejVjcWNXajcxMDNOMDl0aGNlWFVxTXVyQ3k4eVhBMmVTNkRvYW13b0VHa3VhVG0wejZlRklWMEhnbUNXY0s1OEozLU1JM1BYd0hWYVBDeTB0d2Q1V2EzSTFWRlAyZUJNQQ?oc=5",
    "source": "FloHockey",
@@ -244,6 +580,18 @@
   },
   {
    "title": "Red Wings Late-Round Pick Quietly Having Breakout Senior Season in NCAA, Poised to Make Pro Jump This Season",
+   "google_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVm1lNTRPX0lsQjgxNFlRSFRFWmFYU2lWbUJPU3ZKUG4zdEk1MDBiT1JYTGpLWkZ4bFp2NnlkNG1SSDNfbDVlM2pRc1BGMERyU2l3MUhrVGkwZ3Q3bkR0VXZCU29OaWoxVDUya1piWFRIa2JnN2Fwa3pOdUEwd2QyTXo0aHFheEdnZEJ1U29tWVgyWkpzZjgxXzVCRTF4QzNsaHFsMWYwTzhxVjNzVFNsMktDeThLWHdxd1k4V1hrcmVzRUpYV1JHaHFXZEtXQVVHSkZCRGZHUzNPb2RjbU1fTnRzRXlJMXRrNEE1RFEzU1hTN0ZyRnc?oc=5",
+   "source": "The Hockey News",
+   "source_site": "https://thehockeynews.com",
+   "published": "2026-12-10",
+   "lang": "en",
+   "players": [
+    8483421
+   ],
+   "url": "https://thehockeynews.com/nhl/detroit-red-wings/players/red-wings-late-round-pick-quietly-having-breakout-senior-season-in-ncaa-poised-to-make-pro-jump-this-season"
+  },
+  {
+   "title": "Red Wings Late-Round Pick Quietly Having Breakout Senior Season in NCAA, Poised to Make Pro Jump This Season",
    "google_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWZSWHdVWlhIak1IV09OOUJ0SDNVLVdVdy1BSnVMaDE4TG9HcWxJRUNzQzFnRDJkc1M0OXFkREMwb2ZJWnNCbXlwSDZoWXk0NU5rSUluRWd2SVBJX1hfTkE0SldLQjJVWWwtdm91YVo4ejRyQVhGNk1uNlpFSFNaMlR3?oc=5",
    "source": "Yahoo",
    "source_site": "https://ca.sports.yahoo.com",
@@ -267,6 +615,18 @@
    "url": "https://www.iltalehti.fi/jaakiekko/a/ce6af198-13a5-4823-b30a-f2be2b54fbb9"
   },
   {
+   "title": "Hockey på tv i dag fredag 11 december: sex matcher i Hockeyallsvenskan",
+   "google_link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02MXFhS0lQeXNlRzdlb2VGR19jNUxVNXFFUGtlSV9vbDJXSERkTVRjVGJMQlAzQ3U3eGhKd1VhX2JhMWdxaHNsbXFyMW05Mlg5WnhHejVUX2hibFhtbjYxLTBBQVY0elhicmEyMGtB?oc=5",
+   "source": "Hockeyresultat.se",
+   "source_site": "https://hockeyresultat.se",
+   "published": "2026-12-10",
+   "lang": "sv",
+   "players": [
+    8482171
+   ],
+   "url": "https://hockeyresultat.se/hockey-pa-tv-idag-11-december-2026/"
+  },
+  {
    "title": "Devils 7, Red Wings 1",
    "google_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOW0xLTlsczVNU1BZOW96VUx1WTluV0RKTlM1VktzN08yNmlHdnRmTVZpSUtUUmJwN3ZraWxpTFRTX3pxVzNFal9hU0xYQXgwYTdQc2V5WHVDaUdtX1NvUjBYUUthdFdsMFBCeEhNNkE2ckIyY1JyRk12OGYtT3g3N2t3MUNNNUk5Q0V3R2haNEtTbzJOdVlwd3kzSGFOMThXd1N3NWRCZUdGem15WXc?oc=5",
    "source": "The Detroit News",
@@ -279,6 +639,18 @@
    "url": "https://www.detroitnews.com/picture-gallery/sports/nhl/red-wings/2026/12/09/devils-7-red-wings-1/93168792007/"
   },
   {
+   "title": "Brennan Ali (C, F) News, Rumors & Videos",
+   "google_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5bm9sNF9JSk9rd3VaaU04SHhtMHBPaENReGo0WnRtNXZ3TjFnN0c5a2xNdVRZcUFFYmFuOTZpNFVHVlRzVEtBNjdUVFJDTlY1YkQtckdrSWZsOURJ?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-10",
+   "lang": "en",
+   "players": [
+    8483421
+   ],
+   "url": "https://sports.yahoo.com/nhl/players/30939/news/"
+  },
+  {
    "title": "The Red Wings prospect no one is talking about",
    "google_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUnJOM0J1dmEtcXRtMUhJMFhjQlhrTjZaRTAyZHYwcFNhR3pYSXpvZDB2VVgyaEVrS1psa3VVMEFPWFhDcmdVQW9FQnlaV084VzVVeDhHQzZpcThqc3hpb25TYUZOMHVUT09aVGdOUWdNSEdIYVF2QTV6ZGhZLWVPQXlQemtvdHRvVXVyNkJrNA?oc=5",
    "source": "Octopus Thrower",
@@ -287,7 +659,8 @@
    "lang": "en",
    "players": [
     8484182,
-    8484223
+    8484223,
+    8484799
    ],
    "url": "https://octopusthrower.com/the-red-wings-prospect-no-one-is-talking-about-01m9b93wkjdd"
   },
@@ -327,18 +700,6 @@
     8485098
    ],
    "url": "https://www.corsicanadailysun.com/sports/national_sports/miami-oh-hockey/image_76a7b327-ba98-5142-ad97-9753447f6702.html"
-  },
-  {
-   "title": "Detroit Red Wings NHL Line Combinations",
-   "google_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02Wkx3ZWhYUUY4c3F0Y3FWc1cxN1JRODRtaWhoWnJKZkkwR1d1YXg2bDREOEVSTGtHVjlIUGlpWDNDTEg0RDNuNXh6VG1PaWlhWk53Qm5Kcng3c0ZjUFRNR05JZkdqclYtS3N4YVVDek5TU21QWWtGcExKQQ?oc=5",
-   "source": "Daily Faceoff",
-   "source_site": "https://www.dailyfaceoff.com",
-   "published": "2026-12-09",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations/"
   },
   {
    "title": "DIREKT: Infantinos rival om ödesbeslutet för Fifa",
@@ -387,18 +748,6 @@
     8484799
    ],
    "url": "https://sports.yahoo.com/nhl/articles/top-red-wings-prospects-hage-183037947.html"
-  },
-  {
-   "title": "Red Wings expect Michael Rasmussen to miss another week with lower-body injury",
-   "google_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjFKYVotcG9NUFkyMEJ5TW1XY0t0aXM1Y2ZDVWxnLWdON0lqc0I5NnJsM3NadFgwZEE3dGJ6QVI5YWxYTC1fYTFIQzVfU1pMbFVpZk1VZVQ1UEd3VEdNTjBFeFltYUZqUzZBV3BMTHRSMzhYMVBXeXViWjVOMWV0cC0zU2RWdjVCYnBKRDRFSDFydGFNVk1HS19DVElBODQ?oc=5",
-   "source": "Hockey.com",
-   "source_site": "https://www.hockey.com",
-   "published": "2026-12-08",
-   "lang": "en",
-   "players": [
-    8484160
-   ],
-   "url": "https://www.hockey.com/news/red-wings-recall-nate-danielson-place-mason-appleton-on-injured-p0cpw8"
   },
   {
    "title": "JP Hurlbert Stats & Career",
@@ -480,8 +829,7 @@
    "published": "2026-12-07",
    "lang": "en",
    "players": [
-    8486305,
-    8486324
+    8486305
    ],
    "url": "https://www.flohockey.tv/leagues/10826825-ontario-hockey-league-ohl/videos?playing=16547740"
   },
@@ -606,6 +954,18 @@
    "url": "https://www.flohockey.tv/video/16547740?nav_id=679"
   },
   {
+   "title": "Brennan Huyck Goal (4) | 2026 Erie Otters vs Oshawa Generals | Dec 6",
+   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdmtsbWdNOEJqQ3RJOXUzN1JKdGxoYUJiMVJyb1VzVmN0YzhKTDViWGhiT3ctLXVTd0FwM01CQkI0bjBISFNUMGlwOWlzalZXa0VSeGFDTkRrci1aZVZpclctdURobGI5anNsVEVBWUoxQS0xUXdrWnJMMm1RckFnUF9ONU11UGVaQmQ1Z1Bn?oc=5",
+   "source": "FloHockey",
+   "source_site": "https://www.flohockey.tv",
+   "published": "2026-12-07",
+   "lang": "en",
+   "players": [
+    8486305
+   ],
+   "url": "https://www.flohockey.tv/collections/6752010-continue-watching/video?playing=16547755"
+  },
+  {
    "title": "Breaking down Canada’s 2027 World Junior roster",
    "google_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY005Q3pEYzlwSi1taVhPb3ItcS1fM2swMDgwT09xVnV4OFhZUHA0aUlzZFc4S3dUV2YxX3hYeGMyYW11R2l1d3BtejNvQ040eEloMHRzenNZMVlZbjAzLUZrcDFQWk13MG5qT2NFcTktWER5VHZDZzkzYXJEY1djVlR0WUtuaWFReV91YXl2NEVublA0bUsxVFR5Y3VSMTBnQkMtVFdFeU80Tm5ZY0VVNHZmVkZiSl85MnV5dFRIQXNiQQ?oc=5",
    "source": "Daily Faceoff",
@@ -664,6 +1024,18 @@
     8485592
    ],
    "url": "https://www.flohockey.tv/teams/10316269-windsor-spitfires/videos?playing=16326125&nav_id=503"
+  },
+  {
+   "title": "Trey Augustine’s 10-game points streak snapped in Griffins’ loss",
+   "google_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWU9PZEJDeDdOWUxpTUFjOVBqQzFFY3VPeldkU3ZtdEt2UUFVUkNJQ2tXSkFxSnhsM0lDUnNvRDMtekFZdHFPV01DVDdjNW1mY0JnYjQzZW5QSFhobWdSa0diRGhUTDREWU5WclMzWEc5ZjhHNndsUTFZTU9YRkk4MFNwNTlIS1RUWTl6YjV1MEpKMV9vRjl1Q2oyV0lvWTRUS18tTXJqQ0xZdw?oc=5",
+   "source": "MLive.com",
+   "source_site": "https://www.mlive.com",
+   "published": "2026-12-06",
+   "lang": "en",
+   "players": [
+    8484141
+   ],
+   "url": "https://www.mlive.com/griffins/2026/12/trey-augustines-10-game-points-streak-snapped-in-griffins-loss.html"
   },
   {
    "title": "Three AHL Rookies Who Are Pushing For NHL Call-Ups",
@@ -751,7 +1123,7 @@
   },
   {
    "title": "MUST WATCH: Myles Brosnan Makes No-Look Pass Laying Down, Noah Survilas Scores",
-   "google_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDhEb3I3YTlDNWVYWmpwQThMUGt6TmFRTkZvdTlVaUpxNHJNdUduSXRRQjJBeEtoUW9XdFlCRVRUSzhHdkRzMTV4TXdEb3VTMlpxRGxiektCcC1TaThhSlE3SVF4M1ZsNEhaeG94LTdES1d4YWVPbEViRUZNcWp2X2Y2UklEZUJ0VjBTOVJvd2RnX2wyMUJ0ZHBmMUJVMzFla3VBd3dzYTNLbUhXSlU2aVhVRElkc3c?oc=5",
+   "google_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGkzQURXbjBTMmxIQ3RucFllZWdWY1E5QnZnY1E0WnJlUVdwcC11ZWVHdEtaOTZ4dDhqdWoxNXg0eTdkMlhublBjNkgtZC03SjI3ZVBiNUFVU0szVUNUOEhfU19HN2VTLVRuUEZQcURZVTlxVUI4VlFqd05UNjdwWS1EaU91WEt4WjFCdFV2TlNkd3Jab29HU1JRdzNKaGVMZVNSbHdTVjdJUXg4X1Y5WFRJSW12VHdLT2c?oc=5",
    "source": "FloHockey",
    "source_site": "https://www.flohockey.tv",
    "published": "2026-12-06",
@@ -759,7 +1131,7 @@
    "players": [
     8486324
    ],
-   "url": "https://www.flohockey.tv/video/16536522-must-watch-myles-brosnan-makes-no-look-pass-laying-down-noah-survilas-scores"
+   "url": "https://www.flohockey.tv/events/16026166-2026-gatineau-olympiques-vs-moncton-wildcats/videos?playing=16536522&limit=60"
   },
   {
    "title": "Iowa Wild Beat Grand Rapids Griffins 6-2",
@@ -793,7 +1165,6 @@
    "published": "2026-12-06",
    "lang": "en",
    "players": [
-    8485592,
     8486324
    ],
    "url": null
@@ -1112,16 +1483,16 @@
    "url": "https://www.cbssports.com/fantasy/hockey/news/red-wings-william-wallinder-considered-game-time-decision-for-saturday/"
   },
   {
-   "title": "Red Wings Standout Prospect Named Captain of Team Sweden for World Juniors",
-   "google_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2U0TXJ4cWtVUVl4WWR0VlBraWRYSkUzVEJFOF9PbHQ0V1BPN3FYWjB2Wjhwanp5U05LaFJITHNqeDE4S1c2cXpkOUp3VUt5Z015NmVXSGJrYThMdVQxZWhuRm54VXVOMFowY191XzBRYmlHYk5LMDV0YkZPbWpqOU42YTVXZ2NKMjVuNnJSWnJQc1BzS0p5a25JaXJlaWpfRkJkZldVZTJzQjhoR3p4OWlmSzgzeU9XcVBYb2E5SlNRS0thbHMyYUtYM0d1YVk?oc=5",
-   "source": "The Hockey News",
-   "source_site": "https://thehockeynews.com",
+   "title": "Red Wings expect Michael Rasmussen to miss another week with lower-body injury",
+   "google_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjFKYVotcG9NUFkyMEJ5TW1XY0t0aXM1Y2ZDVWxnLWdON0lqc0I5NnJsM3NadFgwZEE3dGJ6QVI5YWxYTC1fYTFIQzVfU1pMbFVpZk1VZVQ1UEd3VEdNTjBFeFltYUZqUzZBV3BMTHRSMzhYMVBXeXViWjVOMWV0cC0zU2RWdjVCYnBKRDRFSDFydGFNVk1HS19DVElBODQ?oc=5",
+   "source": "Hockey.com",
+   "source_site": "https://www.hockey.com",
    "published": "2026-12-04",
    "lang": "en",
    "players": [
-    8485394
+    8484160
    ],
-   "url": "https://thehockeynews.com/nhl/detroit-red-wings/latest-news/red-wings-standout-prospect-named-captain-of-team-sweden-for-world-juniors"
+   "url": "https://www.hockey.com/news/red-wings-recall-nate-danielson-place-mason-appleton-on-injured-p0cpw8"
   },
   {
    "title": "Red Wings Standout Prospect Named Captain of Team Sweden for World Juniors",
@@ -1134,6 +1505,18 @@
     8485394
    ],
    "url": "https://sports.yahoo.com/nhl/articles/red-wings-standout-prospect-named-174537872.html"
+  },
+  {
+   "title": "Red Wings Standout Prospect Named Captain of Team Sweden for World Juniors",
+   "google_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS2U0TXJ4cWtVUVl4WWR0VlBraWRYSkUzVEJFOF9PbHQ0V1BPN3FYWjB2Wjhwanp5U05LaFJITHNqeDE4S1c2cXpkOUp3VUt5Z015NmVXSGJrYThMdVQxZWhuRm54VXVOMFowY191XzBRYmlHYk5LMDV0YkZPbWpqOU42YTVXZ2NKMjVuNnJSWnJQc1BzS0p5a25JaXJlaWpfRkJkZldVZTJzQjhoR3p4OWlmSzgzeU9XcVBYb2E5SlNRS0thbHMyYUtYM0d1YVk?oc=5",
+   "source": "The Hockey News",
+   "source_site": "https://thehockeynews.com",
+   "published": "2026-12-04",
+   "lang": "en",
+   "players": [
+    8485394
+   ],
+   "url": "https://thehockeynews.com/nhl/detroit-red-wings/latest-news/red-wings-standout-prospect-named-captain-of-team-sweden-for-world-juniors"
   },
   {
    "title": "Návrat do Európy sa nekoná, Chromiak dostal možno poslednú šancu na NHL. Do zámoria mieri ďalší draftovaný Slovák",
@@ -1304,6 +1687,18 @@
    "url": "https://insidetherink.com/complete-guide-to-detroit-red-wings-prospect-j-p-hurlbert-scouting-report-stats-and-development/"
   },
   {
+   "title": "Brent Solomon Stats",
+   "google_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWN1lKNG5ZbHNGbWVLRklWN0lGRDNHUGVpdWtfLUlNamUybWhLYklUTE1Xd25XeWcxYjJGcXZmbGVUZ0c2RmZDaVUzNFpybVpVSHJUejFreHc2bDNYdW5KV1hrX2JSa1Jubl84X284aUk?oc=5",
+   "source": "NHL.com",
+   "source_site": "https://www.nhl.com",
+   "published": "2026-12-03",
+   "lang": "en",
+   "players": [
+    8485604
+   ],
+   "url": "https://www.nhl.com/redwings/player/brent-solomon-8485604/stats"
+  },
+  {
    "title": "\"A Dream Come True\": Axel Sandin-Pellikka Thrilled For Red Wings' Debut",
    "google_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmtoUjNFQmlXcmRKT3hpeVFxeXFZdzBfYnhLYmFRckFxNEZ0NVVNSU9KaUVTQ2hJTG9NZjlfak9oMzY4Ym5FZ2RRbndfdm9iY1pXVm1kRzRCMFh2RXBjb25oemt2TU5ael9mY1NMZ0lNOHJ2aWJuVTlETGNzMk9OTm9acHNxX2dHVG1EQTlHYw?oc=5",
    "source": "Yahoo Sports",
@@ -1414,6 +1809,18 @@
   },
   {
    "title": "Red Wings Down to One Prospect at the Spengler Cup",
+   "google_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVBNNFJ3YmF4V0M1cnJnTmJQNGhjMkNaeWl3QjdhNWRjcEI3NVJiMjMxOWtuWmtZcVNRLVV6QlBXb2s0ZnRUQkpMV0FiVGhlNzFLVi1CVG1XcEplRkU1Yi1URG4xUzIyR0Z5cEo4cFBDWWl5YXdzcHFhcTV1SnhhZ1g2RHBsSWVQaF82RGNqV1M1NkhkZEE?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-12-02",
+   "lang": "en",
+   "players": [
+    8484870
+   ],
+   "url": "https://sports.yahoo.com/college-sports/articles/red-wings-down-one-prospect-224601785.html"
+  },
+  {
+   "title": "Red Wings Down to One Prospect at the Spengler Cup",
    "google_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM1U2UkZoeXIyQzZ0SWFsTjFHbWdmbDR3dy1LRm5rTGlITnItaEtLcWFNRVNTT20yal9MdG4xdGNWMzVJeFVxVWNYSEpFUWtCRGlpSjhEVDZreXdnbjQ2MWl6MExzYlJBdFVtZDJWODhCNmxNMlVxbVNIaTFPdzI1TVZEOUo3M2M?oc=5",
    "source": "Detroit Hockey Now",
    "source_site": "https://detroithockeynow.com",
@@ -1425,18 +1832,6 @@
     8486049
    ],
    "url": "https://detroithockeynow.com/red-wings-down-to-one-prospect-at-the-spengler-cup/"
-  },
-  {
-   "title": "Red Wings Down to One Prospect at the Spengler Cup",
-   "google_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVBNNFJ3YmF4V0M1cnJnTmJQNGhjMkNaeWl3QjdhNWRjcEI3NVJiMjMxOWtuWmtZcVNRLVV6QlBXb2s0ZnRUQkpMV0FiVGhlNzFLVi1CVG1XcEplRkU1Yi1URG4xUzIyR0Z5cEo4cFBDWWl5YXdzcHFhcTV1SnhhZ1g2RHBsSWVQaF82RGNqV1M1NkhkZEE?oc=5",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "published": "2026-12-02",
-   "lang": "en",
-   "players": [
-    8484870
-   ],
-   "url": "https://sports.yahoo.com/college-sports/articles/red-wings-down-one-prospect-224601785.html"
   },
   {
    "title": "Prince Albert Raiders goalie Michal Orsulak named to Czechia's World Junior team",
@@ -1476,7 +1871,7 @@
   },
   {
    "title": "Orsulak Named to Team Czechia for 2027 World Juniors",
-   "google_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHJiWnBuN2JrazloLXVFWWI4TFBpZVd0ZFBEWUhSbF9OcmcydnhmYUpBTE1Na3FnbE1hQVV1QjllV2RpS0JzVW9yRWlES3Z3OFZjSllTSTF1S0QzZkpjZnVCTmhmbU1iVnNONTNybU1RbEt5T2gzVjdPODJEcWtNLVBfdTR5Q18yeE9aUGx6bExWQQ?oc=5",
+   "google_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWNZWWwwNzBjLWp1NkEzdVcxTlpVbG9lM25GRjFPSDVFYjNqN1BvcHNXRnVCM0pKQ1ZpZ0IxdlpTTWZuNkgyd1hyeWo1QWY1UERaWGNyNlk3dXB0YWVCbGFfbVJJUHJFWjh0R0pwQU5WQldldnpWVzJPMkdKc19MdkNxRQ?oc=5",
    "source": "Canadian Hockey League",
    "source_site": "https://chl.ca",
    "published": "2026-12-02",
@@ -1484,7 +1879,7 @@
    "players": [
     8486080
    ],
-   "url": "https://chl.ca/whl-raiders/article/orsulak-named-to-team-czechia-for-2027-world-juniors/"
+   "url": "https://chl.ca/whl-raiders/article/michal-orsulak-czechia-2027-world-juniors/"
   },
   {
    "title": "Ondrej Becher NHL Splits",
@@ -1521,6 +1916,18 @@
     8485666
    ],
    "url": "https://collegehockeyinc.com/players/career/60019"
+  },
+  {
+   "title": "Avalanche visit the Red Wings after Makar's 2-goal game",
+   "google_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMjJQMVZYelNqbV9DSWZ3QlpNOF9oT2E1Mlhobl9sWjlucEU1RWNCbkdRRHpYeGMxR2VtRkRnVkxmNS1zczB1Tmx6RjFHV3hvcHZqbFZ6WlAtYmFjVzN5UHJsUXdpQ05sUU1YWHp2NU9aRWNzVWVUcjBSWHY5YkdnaUtISkRzWVBONVJDNHN5R2E3bG5xUl9z?oc=5",
+   "source": "FOX Sports",
+   "source_site": "https://www.foxsports.com",
+   "published": "2026-12-02",
+   "lang": "en",
+   "players": [
+    8482171
+   ],
+   "url": "https://www.foxsports.com/articles/nhl/avalanche-visit-the-red-wings-after-makars-2goal-game"
   },
   {
    "title": "Almtunaspelarna som tystade alla leksingar",
@@ -3158,6 +3565,18 @@
    "url": "https://www.duluthnewstribune.com/sports/bulldogs-hockey/victor-plante-is-coming-off-his-best-weekend-as-a-bulldog"
   },
   {
+   "title": "Shawn Horcoff says new Detroit Red Wings prospect Hage projects as an NHL centre: ‘Clear as day’",
+   "google_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTndiUXlfU3l3eE9lVmdDTDhSVnVEcHF2U1cwdUltQ2c1VHVxSlg1OUlad1cyZU5NcjZtZU1wUGtDdTFSRUpHWXZPNVhMTkFZbXUzaG9Ec1VTc3J4NVdRSHA4NzYxdk9zaUJURTRmSGpDRWM5aUVSMGxZb3N1eThZWk4zNTZJa2JMOVNWYzkxcFVzVjRxX291MlZKaWFma3laN2R5M1BVRHdZQjhiLXc4aw?oc=5",
+   "source": "TSN",
+   "source_site": "https://www.tsn.ca",
+   "published": "2026-11-24",
+   "lang": "en",
+   "players": [
+    8484799
+   ],
+   "url": "https://www.tsn.ca/nhl/article/horcoff-says-new-red-wings-prospect-hage-projects-as-an-nhl-centre-clear-as-day/"
+  },
+  {
    "title": "Shawn Horcoff Gives Comments on Dylan Larkin Trade at Red Wings Press Conference",
    "google_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDU0TzhGWDZjLWxuQkQ2anRvSkxtSzhSUGFoeDdVVGFXb1NxM0VGTnVaZG5nT0NRSV9mSlQweW8xbVNHZUFJMkEyeXAyc196UlpfUnQtYkhlbmNmcjhORGpod0NLM21tUDFOLUtid0Jib1p4WnV5XzJHc2xRdUx5MHRva2pET3dheFFj?oc=5",
    "source": "Yahoo Sports",
@@ -3216,18 +3635,6 @@
     8484799
    ],
    "url": "https://sanjosehockeynow.com/san-jose-sharks-misa-edvinsson-trade-rumor/"
-  },
-  {
-   "title": "November 23, 2026 USCHO Top Ten Poll Breakdown",
-   "google_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlEwOGYxRmp5MmQxMjBrbjdHOUV3dWNjOVljZ1BMbnhSUFM5b25oeGJYVzljTTBXUHN2S1JraEwwZkZKUEpocWt0YVdtUVFvNjFfS0Fld01XTEUzcUpRLTB6S0QtZWtMSTd5UGNnNDUwb241bFhnQUItUFpqai0tVGRmaUxXUGNGbUtLVHhnMEtZZw?oc=5",
-   "source": "The Hockey News",
-   "source_site": "https://thehockeynews.com",
-   "published": "2026-11-24",
-   "lang": "en",
-   "players": [
-    8484426
-   ],
-   "url": "https://thehockeynews.com/ncaa/latest-news/november-23-2026-uscho-top-ten-poll-breakdown"
   },
   {
    "title": "Michael Hage sets his Red Wings contract timeline after Dylan Larkin trade",
@@ -3360,18 +3767,6 @@
     8484870
    ],
    "url": "https://www.duluthnewstribune.com/sports/bulldogs-hockey/how-to-watch-the-bulldogs-in-belfast-at-the-friendship-four"
-  },
-  {
-   "title": "Horcoff says new Red Wings prospect Hage projects as an NHL centre: ‘Clear as day’",
-   "google_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTndiUXlfU3l3eE9lVmdDTDhSVnVEcHF2U1cwdUltQ2c1VHVxSlg1OUlad1cyZU5NcjZtZU1wUGtDdTFSRUpHWXZPNVhMTkFZbXUzaG9Ec1VTc3J4NVdRSHA4NzYxdk9zaUJURTRmSGpDRWM5aUVSMGxZb3N1eThZWk4zNTZJa2JMOVNWYzkxcFVzVjRxX291MlZKaWFma3laN2R5M1BVRHdZQjhiLXc4aw?oc=5",
-   "source": "TSN",
-   "source_site": "https://www.tsn.ca",
-   "published": "2026-11-24",
-   "lang": "en",
-   "players": [
-    8484799
-   ],
-   "url": "https://www.tsn.ca/nhl/article/horcoff-says-new-red-wings-prospect-hage-projects-as-an-nhl-centre-clear-as-day/"
   },
   {
    "title": "Hage says he plans to sign with Red Wings after college season",
@@ -3828,6 +4223,18 @@
     8484799
    ],
    "url": "https://sports.yahoo.com/articles/pierre-lebrun-reveals-stunning-dylan-023350457.html"
+  },
+  {
+   "title": "November 23, 2026 USCHO Top Ten Poll Breakdown",
+   "google_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlEwOGYxRmp5MmQxMjBrbjdHOUV3dWNjOVljZ1BMbnhSUFM5b25oeGJYVzljTTBXUHN2S1JraEwwZkZKUEpocWt0YVdtUVFvNjFfS0Fld01XTEUzcUpRLTB6S0QtZWtMSTd5UGNnNDUwb241bFhnQUItUFpqai0tVGRmaUxXUGNGbUtLVHhnMEtZZw?oc=5",
+   "source": "The Hockey News",
+   "source_site": "https://thehockeynews.com",
+   "published": "2026-11-23",
+   "lang": "en",
+   "players": [
+    8484426
+   ],
+   "url": "https://thehockeynews.com/ncaa/latest-news/november-23-2026-uscho-top-ten-poll-breakdown"
   },
   {
    "title": "November 23, 2026 USCHO Top Ten Poll Breakdown",
@@ -5499,18 +5906,6 @@
   },
   {
    "title": "GRAND START: Carter Bear red hot as Griffins start season on torrid pace",
-   "google_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXltdTFkcEdacjhLZHpVS0s4ZGxxOVkxYzY4bUFQQmVwYUNrZ180LXptSE5RbEU0RERrOFh3b183WWRVUkhvTjBrWlVxV19YY1R5Z2c4ZUR3WHhhaWpHcExJZGhVb29qcmN1akhpUlZseUdKb255QkR4TlhHOElBMnZPaGRMMjNlcHZvWFdIX3dXRVdGNEh6dVpXQ3ZjOWlWQjVOUHE5OHBNNzl0bkd4T2lnX0ZZSFFWRVZoZG1DWlV5RzVSZ0h1VWhqNTR4ZjRoZ3QyZ3lsaV93aFJ5YlRNQWppa1UzOVFobHdiVGFfcU9RVEpLSFZLSlI2RGFtMU1QVHZxeXZvb2UtOXNpbWZfTg?oc=5",
-   "source": "WBIR",
-   "source_site": "https://www.wbir.com",
-   "published": "2026-11-18",
-   "lang": "en",
-   "players": [
-    8485362
-   ],
-   "url": null
-  },
-  {
-   "title": "GRAND START: Carter Bear red hot as Griffins start season on torrid pace",
    "google_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU0tiUHBvOXBXOTlyVVZsQ1BvRGJHNksteFBISTZxbXk1cVFFOGZERHFjanZ3U0tHbTlCX3AwenRGTGxmemRhOGhnUVV5WUFlNDJsRmR4WWJOc3M2Y3VhYTI1M2xhVjBkeHJwWGxGUW4tQmstSk1qaFVyUmN5eUZmeEctYWRyVTdIOGZETjAwTWRYb2VPcUtHVi1zX2NTVDlCZFJta1ZxdUY0a21kdUJCTk1RMEVqM214dGdWcjFiQ0xOd2lkRUFVRUNBRmdrblpoVFYwLXYtSzBmV2RJd001YmNUbFFBX2VEMXg5UTlwRkpNMVJhSXZNbV9YS01paFpaX1Bwd2RXNUl2MTNydDBvaW1R?oc=5",
    "source": "fox61.com",
    "source_site": "https://www.fox61.com",
@@ -5798,6 +6193,18 @@
    "url": "https://www.hockey.com/news/johansson-nears-return-as-red-wings-open-home-stretch-against-zwlin7"
   },
   {
+   "title": "GRAND START: Carter Bear red hot as Griffins start season on torrid pace",
+   "google_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXltdTFkcEdacjhLZHpVS0s4ZGxxOVkxYzY4bUFQQmVwYUNrZ180LXptSE5RbEU0RERrOFh3b183WWRVUkhvTjBrWlVxV19YY1R5Z2c4ZUR3WHhhaWpHcExJZGhVb29qcmN1akhpUlZseUdKb255QkR4TlhHOElBMnZPaGRMMjNlcHZvWFdIX3dXRVdGNEh6dVpXQ3ZjOWlWQjVOUHE5OHBNNzl0bkd4T2lnX0ZZSFFWRVZoZG1DWlV5RzVSZ0h1VWhqNTR4ZjRoZ3QyZ3lsaV93aFJ5YlRNQWppa1UzOVFobHdiVGFfcU9RVEpLSFZLSlI2RGFtMU1QVHZxeXZvb2UtOXNpbWZfTg?oc=5",
+   "source": "WBIR",
+   "source_site": "https://www.wbir.com",
+   "published": "2026-11-17",
+   "lang": "en",
+   "players": [
+    8485362
+   ],
+   "url": null
+  },
+  {
    "title": "Everything you need to know about Eddie Genborg",
    "google_link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnR1am10VUs0SUF0MDRKaEw0Q3EtNkxkcGx2UEdnOFdGdkVQQnZCWWNicVd5ZV92VlN0LWZXdTU5WHRmbWx4MGFpS3JZRnBnNGJ1VFhTRGNaNGYzSkNIaVpMeDNvdWlTdm9PQ0ZtbkpTcVFDVzZLZFA3MjNPOHB1bDhUSWVvRVhObzY0?oc=5",
    "source": "The Hockey Beast",
@@ -5925,7 +6332,6 @@
    "published": "2026-11-16",
    "lang": "en",
    "players": [
-    8485362,
     8486251
    ],
    "url": "https://sports.yahoo.com/articles/red-wings-recent-mid-round-220455064.html"
@@ -7495,6 +7901,19 @@
    "url": "https://sports.yahoo.com/video/2025-red-wings-draft-pick-021212057.html?format=embed"
   },
   {
+   "title": "Video - Nate Danielson And Michal Postava Among Players Assigned To Griffins By Red Wings",
+   "google_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTWFNM2Q2RG9jZTdvN09uTFdkREREOWxUbGdaNGRDbmtWN29ZYW9GNTVFMHdOTHZtV1VReFcwWkhIMzhuWmszeU9kNlNpbE1BcTBOcDFoRkdsaVhHMzBINXVfOXRXODA0RnI4RTBybXozRWluaHZ3eUZnTnNRWDIzNkRzbURpVGhEZ0d4QnhtckZBWVJXQVBxU2tPUDAwWEZOeFNaQmhpU0JnbXFzNUQ3NzhB?oc=5",
+   "source": "The Hockey News",
+   "source_site": "https://thehockeynews.com",
+   "published": "2026-11-08",
+   "lang": "en",
+   "players": [
+    8484160,
+    8485545
+   ],
+   "url": "https://thehockeynews.com/nhl/detroit-red-wings/video/red-wings-assign-nate-danielson-michal-postava-to-griffins"
+  },
+  {
    "title": "Unable to capitalize on opportunity with Wings, Danielson assigned to Grand Rapids",
    "google_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3d3S2VMd1R1ZkwxT0JyTGJyZlFJOEprc3RYOG9EM3d1Zng2WjRlRkxqcW1BaXJDUDE5M3BnVUpBSVlOcEtmWndBSWttQ0VjQWNLU20tWVlwQ1R2M1ZyX05QS2UtQVM0M3RseGlPdC1XVlo4YldRSXF6bFg5TnhrSFZhSVA5WVhRdnBha0JxQlY5eGRyUGJkYm1ZdU1mY0djLUV2STVHS0h2X0pkUFVpWHVxa253RlkxTFE?oc=5",
    "source": "The Detroit News",
@@ -8680,18 +9099,6 @@
    "url": "https://www.freep.com/story/sports/nhl/red-wings/2026/11/05/detroit-red-wings-michal-postava-john-gibson/92623326007/"
   },
   {
-   "title": "Red Wings recall Michal Postava from Grand Rapids under emergency conditions",
-   "google_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSS1QaVFlaVI2SFBSRVZaWFdQVG5IUkRQQkNpaTltT2pOeF9aNVhfWGN2WkJDZEtRdkN2cW1tamNhaG1rNkplTlhWNFR5RXFTaXVobC1Wb0lwMFV6TGpVSE1HZTJUQUJVWm1OYjMybXVvc2Vfbnp3RnQyUV9iczdzZFRTTThwWjA3U2JuRTBuVngyWHUxcjgyY1Zxd2dTdHM0dDFfaThtWG50Q1E?oc=5",
-   "source": "NHL.com",
-   "source_site": "https://www.nhl.com",
-   "published": "2026-11-05",
-   "lang": "en",
-   "players": [
-    8485545
-   ],
-   "url": "https://www.nhl.com/news/red-wings-recall-michal-postava-from-grand-rapids-under-emergency-conditions-x3793"
-  },
-  {
    "title": "Red Wings need to get Anton Johansson a proper partner",
    "google_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3VXTUswZVYxdkRoZWgydk9ONlk1bWNJQjJuVV9nU2ZybnN4NFpORWlwZk5Oa09lcERqS0xkdzM3Z3NCZ1B0cVhNaDhhejNkWlBOR0lhMFlHNGF4U1dISmlYMGpYakhVN3pxMFYzQWw0LXhpS1F0bFRDTklUWTJtR0lBNjE3SnU0UW9zTGZudjFvcnUxVm5EQnJ3?oc=5",
    "source": "Octopus Thrower",
@@ -9158,18 +9565,6 @@
     8485545
    ],
    "url": "https://octopusthrower.com/michal-postava-gets-another-shot-with-the-red-wings-01m6j98jcwsb"
-  },
-  {
-   "title": "Michal Postava Recalled by Detroit",
-   "google_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qRC13S2FIYWI4WUJFdEUzaXB1REFzNl9YelBUTjBIYWhZR1FQOVRsRmNObXBzQmVBTF9lWDdWWjg0NnQzSXo0YmRTc0IzTVdtSXJlOEhtbTZ3SXBMS3U5aU9MLW1PYzN5cXBKRXRCc3I5S0ZRcjRr?oc=5",
-   "source": "Grand Rapids Griffins",
-   "source_site": "https://griffinshockey.com",
-   "published": "2026-11-04",
-   "lang": "en",
-   "players": [
-    8485545
-   ],
-   "url": "https://griffinshockey.com/news/michal-postava-recalled-by-detroit-3"
   },
   {
    "title": "Michal Postava Called Back Up To Red Wings Following John Gibson Injury",
@@ -10020,7 +10415,6 @@
    "published": "2026-11-02",
    "lang": "en",
    "players": [
-    8482802,
     8484794
    ],
    "url": "https://www.nhl.com/redwings/video/meijer-postgame-comments-11-2-26-6407821074112"
@@ -10231,7 +10625,7 @@
   },
   {
    "title": "Svrček asistoval v OHL pri výhre Windsoru, gólom pomohol aj Straka",
-   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEgyTGlxS0tOZWFXNDdWMFNTanRjVHVUb2NXWU93TEFXLWlDd0pFbVhObGRaYUNJMkR2RGFxU0psVUMxU1FoNjdUZWU3UktfQVFBMG1VY1BvVWRXYlYtWFVMTGxjbTRrUEtsOXhhczc2Q2JROGJIOE5SbjNWMHU5a0xXLU9iYXlVUUJiVWR3?oc=5",
+   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnl4b2xud0lNMHNhcmhMc3R5bnBBdlZPUlhtTE1rZDQ2X2g5TXp4TTJMYm9IU1hPaXNHR2VOREwtT2MzSEVDTHV1VkFvVHhEMUxfNFNpQWhTbHBVV1ZiaEc0RVd0bmo4V1RZc3RjcVBrNV8zaTdiNXNFQW1FYlZPVHl3NHNBZC1ybmlnN3l3?oc=5",
    "source": "TERAZ.sk",
    "source_site": "https://www.teraz.sk",
    "published": "2026-11-01",
@@ -10239,7 +10633,7 @@
    "players": [
     8485592
    ],
-   "url": "https://www.teraz.sk/hokej/svrcek-asistoval-v-ohl-pri-vyhre-winds/1004268-clanok.html"
+   "url": "https://www.teraz.sk/sport/svrcek-asistoval-v-ohl-pri-vyhre-winds/1004268-clanok.html"
   },
   {
    "title": "Slováci žiarili v juniorských súťažiach. Viacero z nich bodovalo, presadili sa aj brankári",
@@ -10387,7 +10781,7 @@
    "url": "https://www.si.com/nhl/red-wings/onsi/news/michael-brandsegg-nygard-giving-red-wings-much-needed-physical-edge"
   },
   {
-   "title": "Efter petningarna – Axel Sandin Pellikka skickas ned",
+   "title": "Efter petningarna – Pellikka degraderas",
    "google_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnd1WEdob3hkR0M0YlBVTzBxcGlEUVpDeUN4TjVqN0RnVW9teVROeERXTmVqSXhHcEdIdV81VXVDZG02UlNYeEwwV2o0czNpRmNqalhkZWhfM1BYYVYzQVpFV1lqVXNXOENoRVlQRnhXcjQ0SS05RnNXVUVmb0I5b1RZLXVQaXFpS3Jrang5dHlfcTdyby1lWXowX19lYU1DaC10VQ?oc=5",
    "source": "Hockeysverige",
    "source_site": "https://hockeysverige.se",
@@ -10712,7 +11106,7 @@
   },
   {
    "title": "Detroit Red Wings Prospect Adam Levac Goal (5) | 2026 Brantford Bulldogs vs Peterborough Petes | Oct 29",
-   "google_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVS1DZm5menk0ZHd1N1RiZFRzYkY4LUdtaV9XQ01FS05IaHotY3pDb2FxSllicHRZbkdCV0ZPUkNHc2FWcFFJbk9MelBvQW5mOFRFV2VaV01aZGl6TjNoR2dSUlZzUmZ5VUQ2SUNON2UxdWJxOXNOWlJQNFFNX1Ayd3QwelpVV2o4STVLZmxUeS1mM1lYQlIzZ1FsaVlJaXplVEU4Z1I5V3ViMHIxeWRoQmpMY0Rjek14WWlnQmlfSGdoRFlWZFBfY1pnVFRxblZUa1BB?oc=5",
+   "google_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54QXlITEt3MldCX2FQN3lsczlyTXB6ekdtYkdGUm1RdklKaHJkNTBaUU95aUc5UjhOTldjOHRKOG54d2pfSXlGenBWQzd3dlBId3o3cndJLVZuYTZVVTVYWWFKOExsUjFKal83ZERqWQ?oc=5",
    "source": "FloHockey",
    "source_site": "https://www.flohockey.tv",
    "published": "2026-10-30",
@@ -10720,7 +11114,7 @@
    "players": [
     8486251
    ],
-   "url": "https://www.flohockey.tv/video/16326276-detroit-red-wings-prospect-adam-levac-goal-5-2026-brantford-bulldogs-vs-peterborough-petes-oct-29"
+   "url": "https://www.flohockey.tv/video/16326276?view=live-and-upcoming"
   },
   {
    "title": "Detroit Red Wings Make Surprising Roster Move Involving Axel Sandin-Pellikka",
@@ -11313,7 +11707,7 @@
   {
    "title": "Red Wings Rookie Michael Brandsegg-Nygård Making Early Calder Trophy Noise",
    "google_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOElNMldLTmhRTnNjV0ctRFRzU2kwRlZvQV9PTHpfUWFOZVc1RWEzNHJTeXo0UUh5TUlGdkJRa0N2d3VITGVFUHIwcUJvaE8zM2NwR2tRT3ZkU1NXSXpiTGdkcFMxMng2VkxWbk1TOVJaMXFEeW53T2pWZlMtSkt1VC03alQ4TWhEd0E?oc=5",
-   "source": "Yahoo Sports",
+   "source": "Yahoo",
    "source_site": "https://ca.sports.yahoo.com",
    "published": "2026-10-28",
    "lang": "en",
@@ -12017,6 +12411,18 @@
     8485545
    ],
    "url": "https://www.mlive.com/redwings/2026/10/michal-postavas-first-start-for-red-wings-amazing-and-crazy.html"
+  },
+  {
+   "title": "Michal Postava’s first start for Red Wings ‘amazing’ and ‘crazy’",
+   "google_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSGd2aEhhbHdQLVRha3dxaENQbFljd2NwUjdNbUNtUjZ1RlJMeW1CWDZNS3owVnRIY1RQa05HSmJpNXNXRzhYTEdlekZSajE0Z0d3Z2ZQRklqMlZud21PVkk3RGlsbWYzVmRnWjR3OVBFUEhYUk1Za3JzYkh6SlZ1Q1ZpNEtKQQ?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-10-27",
+   "lang": "en",
+   "players": [
+    8485545
+   ],
+   "url": "https://sports.yahoo.com/articles/michal-postava-first-start-red-160156871.html"
   },
   {
    "title": "Michal Postava vychytal první výhru v NHL. V nájezdech zastavil McDavida i Draisaitla",
@@ -13773,18 +14179,6 @@
   },
   {
    "title": "Red Wings' Injury Problems Are Giving Young Forwards an Early Opportunity",
-   "google_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3Y1MlpRSG95SC0tdnEyUE1sSmMwSTQzVlpRLUdKdXVqOEN5bU5yZHFZYVk3Q2NDWjRRTUREY3NEeWVFVV9nTDEzR29pdWRXTXdmZXd5c0ZPM3ROc0Z4a0hHQ2tRY1hkc3hiQ2VsWG9tZWVoZXNUcmZHck5ia1hOZy1wRTNTVHZ4RVBiYThyVWN2Wnp6R2dCYWEzSVRyNDJWcnZ3NWo1SEZpR1pLcDRLaWFR?oc=5",
-   "source": "Sports Illustrated",
-   "source_site": "https://www.si.com",
-   "published": "2026-10-22",
-   "lang": "en",
-   "players": [
-    8482802
-   ],
-   "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-injury-problems-are-giving-young-forwards-early-opportunity"
-  },
-  {
-   "title": "Red Wings' Injury Problems Are Giving Young Forwards an Early Opportunity",
    "google_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMEVONmx4NXFfa3plcmpGR0d1ci1ic3lXdkNuN1NFc28xYXJILU1rRmd5bFMtYkQ4MURnTlVNU052SW9lNHE3M2Z1Z3FyYS1ieG9RLW9xUXlZWTdSRnIzRC04STBvekhlLWU4QXBUSDJaWjRUX3FaUWhjaWFuTVhGV09FU25sMksy?oc=5",
    "source": "Yahoo Sports",
    "source_site": "https://sports.yahoo.com",
@@ -13794,6 +14188,18 @@
     8482802
    ],
    "url": "https://sports.yahoo.com/articles/red-wings-injury-problems-giving-180544592.html"
+  },
+  {
+   "title": "Red Wings' Injury Problems Are Giving Young Forwards an Early Opportunity",
+   "google_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3Y1MlpRSG95SC0tdnEyUE1sSmMwSTQzVlpRLUdKdXVqOEN5bU5yZHFZYVk3Q2NDWjRRTUREY3NEeWVFVV9nTDEzR29pdWRXTXdmZXd5c0ZPM3ROc0Z4a0hHQ2tRY1hkc3hiQ2VsWG9tZWVoZXNUcmZHck5ia1hOZy1wRTNTVHZ4RVBiYThyVWN2Wnp6R2dCYWEzSVRyNDJWcnZ3NWo1SEZpR1pLcDRLaWFR?oc=5",
+   "source": "Sports Illustrated",
+   "source_site": "https://www.si.com",
+   "published": "2026-10-22",
+   "lang": "en",
+   "players": [
+    8482802
+   ],
+   "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-injury-problems-are-giving-young-forwards-early-opportunity"
   },
   {
    "title": "Red Wings recall Michal Postava, send Sheldon Dries to Grand Rapids",
@@ -14205,18 +14611,6 @@
   },
   {
    "title": "Todd McLellan on what Detroit Red Wings need from Nate Danielson",
-   "google_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0laZGdyV2hVdXpUNGF5dDhncGdZb0wxZV9NdjZWeTYzZjFBX2FoUVZwWFdNS1RlVmV4MDZrcXIwOW93ZkxxTTZPVUhVd0JtRktTYzBjd1FqQWVjeWNpdFg0Z1ExUndQNGNuVDc1U2IwZGczY1VIYmw3SDB5WmpEcnlDNEsxQW15QjJPanVQaXBWWXVlYWlNTFNMZHBZTWJZWDR3RnlaMktHY3lDc09ocE9KeGZDOXprb2dCN1hOUS0?oc=5",
-   "source": "USA Today",
-   "source_site": "https://www.usatoday.com",
-   "published": "2026-10-21",
-   "lang": "en",
-   "players": [
-    8484160
-   ],
-   "url": "https://www.usatoday.com/videos/sports/nhl/red-wings/2026/10/21/todd-mclellan-detroit-red-wings-nate-danielson/92370680007/"
-  },
-  {
-   "title": "Todd McLellan on what Detroit Red Wings need from Nate Danielson",
    "google_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTEhYOFJtOW1leFlSXzc1OF9TQUoyRjhId1gxbzdIcVdKbmJJS09UT0c4M0VsUEVvdUNDQVQ1d3hwUmhBQ09ycS1GZDhWZ0NLRk00S1RWYW12c1UyVURybWtkWFJSUk9oVUs0RWVGcDR1WklDQVhGWVdXTEduQjljNkw2d1NjbF9zblBTU2UwUGNpVVMyaGRUekQxTkZnOGlYWGlibWxmT09hQXZvYURCUlcweEhQa0pBM2YyTw?oc=5",
    "source": "Detroit Free Press",
    "source_site": "https://www.freep.com",
@@ -14226,6 +14620,18 @@
     8484160
    ],
    "url": "https://www.freep.com/videos/sports/nhl/red-wings/2026/10/21/todd-mclellan-detroit-red-wings-nate-danielson/92370680007/"
+  },
+  {
+   "title": "Todd McLellan on what Detroit Red Wings need from Nate Danielson",
+   "google_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0laZGdyV2hVdXpUNGF5dDhncGdZb0wxZV9NdjZWeTYzZjFBX2FoUVZwWFdNS1RlVmV4MDZrcXIwOW93ZkxxTTZPVUhVd0JtRktTYzBjd1FqQWVjeWNpdFg0Z1ExUndQNGNuVDc1U2IwZGczY1VIYmw3SDB5WmpEcnlDNEsxQW15QjJPanVQaXBWWXVlYWlNTFNMZHBZTWJZWDR3RnlaMktHY3lDc09ocE9KeGZDOXprb2dCN1hOUS0?oc=5",
+   "source": "USA Today",
+   "source_site": "https://www.usatoday.com",
+   "published": "2026-10-21",
+   "lang": "en",
+   "players": [
+    8484160
+   ],
+   "url": "https://www.usatoday.com/videos/sports/nhl/red-wings/2026/10/21/todd-mclellan-detroit-red-wings-nate-danielson/92370680007/"
   },
   {
    "title": "The Hockey News Future Watch Show: Revisiting Michael Hage's Decision To Stay At Michigan",
@@ -14446,6 +14852,18 @@
   },
   {
    "title": "Red Wings Will Give Axel Sandin-Pellikka A Chance On Four-Game Road Trip",
+   "google_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNteE5zV1dMWDlNN2E3Q0dtZGFsMlU4YTNWSG04bkxYZE16dWZLTHRxRXZ0cGpudWpmOUljTUQyT2lUVWxCSUd4NlYwNDVkdG1GYmN1bXNlTEpOTEZfTlhOQ21IYXp2WUVQQlNlTDFlazd0OW5XZXhfWk5jUUdnZlRpRUJ1Zw?oc=5",
+   "source": "Yahoo Sports",
+   "source_site": "https://sports.yahoo.com",
+   "published": "2026-10-20",
+   "lang": "en",
+   "players": [
+    8484223
+   ],
+   "url": "https://sports.yahoo.com/articles/red-wings-axel-sandin-pellikka-192427216.html"
+  },
+  {
+   "title": "Red Wings Will Give Axel Sandin-Pellikka A Chance On Four-Game Road Trip",
    "google_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSjlXa2liOVN1MXExUFpyWnc2QVBWMWozTjQ4OU5LV2FyMDBJM1JkT2JMX0RmMjM5Mkc1SmhmQkFBS1JXVzhHSnUzc3JSOF9JLUxqbGtQOS1OZkdWS25VVk5ONVpmb1hDRTdJeGdSZ01HMmhPMGRxd1p5TmdDa21mamFfb1NCdGVBQllQb1llSnZLWE8zaExCZGt5bDdhNGI0dVdrOGxITG1CYXd5Zk10Rm5NekUxUnlyWlplWVBnWFhSREtDRHplRjB4WjY?oc=5",
    "source": "The Hockey News",
    "source_site": "https://thehockeynews.com",
@@ -14455,18 +14873,6 @@
     8484223
    ],
    "url": "https://thehockeynews.com/nhl/detroit-red-wings/latest-news/red-wings-will-give-axel-sandin-pellikka-a-chance-on-four-game-road-trip"
-  },
-  {
-   "title": "Red Wings Will Give Axel Sandin-Pellikka A Chance On Four-Game Road Trip",
-   "google_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVc0UWN2MEc3VFQ5N0ZVY18yR2JZXzVGVFhnWHlPV3hNQmtGWHNTc0JKbGJxSjhKUE9tX1hOOHJvb2Y3RmhlZk9heG9NT2l2c0Z3SGt2SjU1X2NkTjBYYm5Zd2VJVG5pT2hRT21SaVY3RmN6QjUyUmN6cXRwZmk3dTlMcw?oc=5",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "published": "2026-10-20",
-   "lang": "en",
-   "players": [
-    8484223
-   ],
-   "url": "https://sports.yahoo.com/videos/red-wings-axel-sandin-pellikka-192427356.html"
   },
   {
    "title": "Red Wings Battle Back For Key Point Against Kraken Despite Shootout Setback",
@@ -14659,6 +15065,18 @@
     8483679
    ],
    "url": "https://sportsnaut.com/video/2852735"
+  },
+  {
+   "title": "Trey Augustine earns first professional win with Griffins",
+   "google_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGpDQzZQOU9GNU00bDFFVk1yVUpnM3pDWWtlOEpwSlRYenhsUkxlb2FOUndzN2k1VmQzWHV0N3h5Y3lzRVRGbVl6RmR6Q3RkME5TUV9Zb0t2dThNWm5sZ0hyZnhYVlRGVzVkODFNT2ptVllIbHU0WHFaVzBoa3pLbFZFdnFhaWJoLVhPbHMyckhpWWtmMnZv?oc=5",
+   "source": "Hockey.com",
+   "source_site": "https://www.hockey.com",
+   "published": "2026-10-18",
+   "lang": "en",
+   "players": [
+    8484836
+   ],
+   "url": "https://www.hockey.com/news/trey-augustine-earns-first-professional-win-with-griffins-kew089"
   },
   {
    "title": "Trey Augustine earns first pro win as Griffins top Rockford",
@@ -16064,258 +16482,6 @@
     8484223
    ],
    "url": "https://detroithockeynow.com/tag/axel-sandin-pellikka/page/16/"
-  },
-  {
-   "title": "Red Wings’ Nate Danielson Has One Overlooked Improvement",
-   "google_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3lOTThxZFMzM0d1ZjFaYWFvODkyNmhIS295OHY3ZmZmWFp3ajlWUnZTVUxlYUUySF9jTC1PdmRnQWVvNGRYZDQtQkhkZmVzOGVGYmhzTkZZaUdNT0trcWhGek84aVZHRkNBVGlUcEZ1bExzbi0zLThrVE45ZHdLdEJtbU96ejZ4M3BTNm03Ml9jc003YUlZcHMxTQ?oc=5",
-   "source": "Heavy.com",
-   "source_site": "https://heavy.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484160
-   ],
-   "url": "https://heavy.com/sports/nhl/detroit-red-wings/red-wings-nate-danielson-overlooked-improvement/"
-  },
-  {
-   "title": "Red Wings' Michal Postava: Gets AHL weekly honor",
-   "google_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMHZuVm9qQjlNMmtzVnEzLWZuMVNrN2xGMkFQWFljdEVZcHFuRm4tcTRlVFZyZmxJcl9jNlctVUY2ZVY0S1FkeGhUWWZhU25McG1DdHc0ZURhVFE2M3RKTW9wTlctQm5WQUo2Nl9jajFqMmNuV3pqelN4dUtxUS1uZVFmbENRbllNZ1dWRVBBNGZtSTFkVURWUg?oc=5",
-   "source": "CBS Sports",
-   "source_site": "https://www.cbssports.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8485545
-   ],
-   "url": "https://www.cbssports.com/fantasy/hockey/news/red-wings-michal-postava-gets-ahl-weekly-honor/"
-  },
-  {
-   "title": "Red Wings still figuring out what to do with crowded blue line",
-   "google_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVJMHFUc2t1MDJWQnFmd2FrSXZZdG9jZkxucmRsUlF1VXFRNzloa2NyOHM3UF9zT2s5QkY2VWVPMkVKYkM3dV9zRDA5SFNldUZaS1NkNi1IdU1ZVUhUZmVjczFDRVNIWTJyQWtjRDJMc2NLb2ZMTzhNQzhrYkVHOHZpYkdWLUlydEdBekF0WGhJaTRhSHpLcWtKRVNDaXpibFhneEV2aXV4dw?oc=5",
-   "source": "MLive.com",
-   "source_site": "https://www.mlive.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484223
-   ],
-   "url": "https://www.mlive.com/redwings/2026/10/red-wings-still-figuring-out-what-to-do-with-crowded-blue-line.html"
-  },
-  {
-   "title": "Red Wings Rebound After Sleepy Start, But Fall 5-4 In OT To Devils",
-   "google_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWpPRzVrNDB6dXVza1UzdURLVzRVNFJfWHRMUGIxODRTQ3U1V2RlU0VMREVKUTNyVjNhZmtQUVlZSDM3TkhjNS1ScU9mMDdvbHA2UkgwYmlyUUhlajlCOUQzdnkwM0FBbVdkMV9tUklnQmhtSjNoVzlpb3JuVGlqekp6VWd5QV82bG9xNzNnalRnWEUwTlJfUENTUVhKMjc0clFkbS1iZDVuajAxRUFvQ3VaZXZISXdzcERMbjVR?oc=5",
-   "source": "The Hockey News",
-   "source_site": "https://thehockeynews.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://thehockeynews.com/nhl/detroit-red-wings/players/red-wings-rebound-after-sleepy-start-but-fall-5-4-in-ot-to-devils"
-  },
-  {
-   "title": "Red Wings Goaltending Prospect Named AHL Player of the Week",
-   "google_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPajdObF9PSTVPNE11UV9Ec1h6cDVRcGE0Zm9fT2FOZUhtSHg3QmlHVUxpbkcydTNXQkUyZDhjbVI0dUxqX1ZfV0pkVndQcUpXQlF5Q0JGTTJXN3dmNzdrc2dNOUI0dlA5TjdwaTJqTFdtQzMtY1NVOWRLYTJLczJFNXFwUTF3UFNEODEtRFlB?oc=5",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8485545
-   ],
-   "url": "https://sports.yahoo.com/articles/red-wings-goaltending-prospect-named-120007816.html"
-  },
-  {
-   "title": "Red Wings Goaltending Prospect Named AHL Player of the Week",
-   "google_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUVacl9ubkNMMVNNTW05cnhpT19mSUptTkRYZUgtbGN4WmZpdzZEYmt5U1VLZGlrTjIzVlJmQXJ0OUEyVG1OdkRnTU1yZUY3bWpzUW9mbmRGQTNrRG8xYlVPbV9RQnNzc0xRTGZzSF9jTzFlUkRuX21kLW5OVWV4U3gtS3JPRndqbTdQM3NFbk50T0FFX3htQjlsZEJKYnl1eU15cg?oc=5",
-   "source": "Sports Illustrated",
-   "source_site": "https://www.si.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8485545
-   ],
-   "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-goaltending-prospect-named-ahl-player-of-the-week"
-  },
-  {
-   "title": "RECAP: Second line stands out for Detroit in 5-4 overtime loss to New Jersey | Detroit Red Wings",
-   "google_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzY0cWk2NmtTZWIyMENjdDVXMEtXZGdMLW1aVzQ1YUh5VXJXMEoxUDFzS1NXeUNqS2xPZVAxamFsc3pzVUgyWkk5V3NYMlFkSkxqS2M1eldELUxodWt4N0pwUHROR3I2aUdJZXBteW1iYmxtaGJTcnJpQnNHRmJWYlZUVnZMZG9hSXZuRkFqdFdfQmFvNFZ4YjNFRVM1UXBSYVhXN2dXUVVKT3p3c0E?oc=5",
-   "source": "NHL.com",
-   "source_site": "https://www.nhl.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://www.nhl.com/redwings/news/recap-second-line-stands-out-for-detroit-in-5-4-overtime-loss-to-new-jersey"
-  },
-  {
-   "title": "NJD@DET: Brandsegg-Nygård scores goal against Jake Allen | Detroit Red Wings",
-   "google_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2pSUUZ4RUhiUjNlYi05NWpUaUxIYWltMkNSLXdhb21tNEtVZ2NXSW1YXzE3UjB0UUlPNVV1QURVcW1LcnZ3ZU42bzJnSTV4aXFtaVRMMGxtcFBDSjBSYVRjblVKV241TjV1dlR1cXB1ZWZMTzlicUN1SlRSMm4tcVdkZ0M4V2YzZW5PT2FaNk9Venc4WklTTXlORWk0RnpRQkpneDRrcw?oc=5",
-   "source": "NHL.com",
-   "source_site": "https://www.nhl.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://www.nhl.com/redwings/video/njd-det-brandsegg-nygard-scores-goal-against-jake-allen-6406796782112"
-  },
-  {
-   "title": "Michal Pradel NHL Splits",
-   "google_link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pM2IyWllDOUVhNTZ4blNacTlMOUsySHZDWWhiVEdzb3FpSENXLVYwOVEtTlFFcXFYOXRrMU0zSnFDSWhReW96b0hHVTNTdHROaEhHd1plMGpNSUhZSEttY0dGdkFQRXBHUF9RVkc2bXlIUQ?oc=5",
-   "source": "ESPN Philippines",
-   "source_site": "https://www.espn.ph",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8485568
-   ],
-   "url": "https://www.espn.ph/nhl/player/splits/_/id/5453125/michal-pradel"
-  },
-  {
-   "title": "Michael Brandsegg-Nygard Is Forcing Red Wings’ Hand",
-   "google_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVBaZnQ5RHZCOWxqbGw1d0VYZTVqRHZCeEhPSWZYdk9TRzlsUEJ1c0FydU1ZRm5ST0QzV1J0SkU2T3BuWmstUHFvM2M2QXBBaWF1TnF3Qmdua2ZVdHpESURkYXNNalVHMTRGdmJuWlhaalh4MHhhNEpWejBKX1NaSW9UUFV1ZWtoUEVmMXNjRG5ILVhh?oc=5",
-   "source": "Heavy.com",
-   "source_site": "https://heavy.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://heavy.com/sports/nhl/detroit-red-wings/michael-brandsegg-nygard-forcing-red-wings/"
-  },
-  {
-   "title": "Jack Hughes scores on a breakaway in OT, lifts Devils to a 5-4 win over Red Wings",
-   "google_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSmpoQ0tZRVVxeC13alZiNThQa0ZRRkRrSnZ3aEcyWEs5Ni1LRE80NXFWZU5DRjU2TXNwd1UwWGJ4d2xNOGN4MnVkWHFhN19xdERzZUpYRU5TVE1JLVJrQ01rc2QtUnBBcFp4WUl3ejlTeVo4NUtyRTJoT2l5VjQ3U1pXUnNONmU3cWxXR2pGYWJJcjRjZWU4VkpLekU1VWJLRXhOWXpmVXdfaHFSZnVVM1EwcUJpb3U2eWlHWTRmNjNKcFdXWHhPT2tuejkwd2dhSldwdU9ET0FFWjZ6OHU40gHkAUFVX3lxTE84T3pLS0pXTGZXS09IWGxXV1dKbzRIeFhURGE3c0t6ME9fSDF5Y2ZTV3IyQjZKVjJEVUNoX1pidjNzQ1o0VlcxckJHSGl4aHZKZlZvempUcTExbTVIallkZk5VMHlGUGZtYmlEV0hOU0YyR1lZN1EwNDZxbHQ4a0tOZko1Z1NwYlJyczRSR1haM2VPN2RJZl9lLUloQWlBM0xGRFE1VzlNU2tOcFVTMUc3YndrcllqZDFiRE9hMXh4OFFlT2FKRVZaczRDXzRlTFV5bXpXOVB2WE5UeXJrVDUtZDNlaw?oc=5",
-   "source": "myMotherLode.com",
-   "source_site": "https://mymotherlode.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://mymotherlode.com/sports/hockey-game-stories/11219627/jack-hughes-scores-on-a-breakaway-in-ot-lifts-devils-to-a-5-4-win-over-red-wings.html"
-  },
-  {
-   "title": "Inside Red Wings Pick J.P. Hurlbert’s Season Opening Goal for the Michigan Wolverines",
-   "google_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWnFNak5TUGF1QTZZQkVWNzJRQkExRGtEYWVwcU5idlFCRl95MzE1Si12QWhrRWxJZ040ZXVYVGxyU0NvS2RTNTViYUhkbVZMVHA2eFhUMXVoeXR1ekczajNLMkxOTmoyOXNlT200SHM3SndqRzgxYzExMGRzeE5mRE91YmVfRW82Y1JaakRMS3JvQjM2Z25DZXo5T0hCUlo1NGdXZl9xb0tTandBWUhFeENqbFJVWVhQVVBmVw?oc=5",
-   "source": "Sports Illustrated",
-   "source_site": "https://www.si.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8486049
-   ],
-   "url": "https://www.si.com/nhl/red-wings/onsi/news/inside-red-wings-pick-jp-hurlbert-season-opening-goal-for-michigan-wolverines"
-  },
-  {
-   "title": "Inside Red Wings Pick J.P. Hurlbert's Season Opening Goal for the Michigan Wolverines",
-   "google_link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02OW4xWlRrUnUzUlBwQXJRU0RTRUJPOXlWbDYyQkE2THBTZjRNbVhxR1RTd0lxRVdJZGdiT3JVLWV0bk9XT0FBeG11bEV4NkxsYUFjdGVwX2JCSDd1NXp2WlRaRTkwM3BEaDJiUmNHWWRLeEVkTWp2b29mMlg?oc=5",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8486049
-   ],
-   "url": "https://sports.yahoo.com/articles/inside-red-wings-pick-j-183001987.html"
-  },
-  {
-   "title": "Finnie Experiment Working; But It’s Not Enough",
-   "google_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CeDRRRGtELWZlV00ybFowS2hrQVhlRkpVekV0MkpHLUM1NjVzWUZGbXdTXzlJak9ra2ZLVDJSeFhsZE02eGNfNTFnSUNQSlg1SDBfS2lmeEFHMWxEWjR3V3M2RFMxelo3bWdnelpGak42Z3h3WHNmdEQ2YjlpcVE?oc=5",
-   "source": "Yahoo Sports",
-   "source_site": "https://sports.yahoo.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://sports.yahoo.com/articles/four-goals-not-enough-red-004404458.html"
-  },
-  {
-   "title": "Finnie Experiment Working; But It’s Not Enough",
-   "google_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdm0yVnZqRTUya2VZdVNuaU9DNDFVMGVaWjBEY2gwQnd5OWtsZ1FDVnNvaExwSFI0VTZnVGtGN1lGX1JXa0d4QlV6Q1lhb193Q01TbmVYZGJYSDk0Q1o3UTNRYzJJMHRiNnNjOFA5d003bVJqWTloNGZMNUxJMmpmVzFmWS1TUQ?oc=5",
-   "source": "Detroit Hockey Now",
-   "source_site": "https://detroithockeynow.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://detroithockeynow.com/red-wings-score-four-still-lose-new-jersey-devils/"
-  },
-  {
-   "title": "Devils at Red Wings projected lineups",
-   "google_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTXRIdXpjc2FGOThCa3g1R0g5VkhwOWZQdzQyMUkzZ1BJZnNGRG9maVp0dlhwNFhXeTFZMmtfMVFoWmpMRWMtMW0xVFc5am4yX1dZTmdaR0F0VG5IVXl5ZmxScFlCQkgzVkhBWjhIQmhVdGtjQmd3ZUQxcHA5cVpjcG52RWNZV0NvcGQ3QVNjdmZNVkU?oc=5",
-   "source": "NHL.com",
-   "source_site": "https://www.nhl.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484794
-   ],
-   "url": "https://www.nhl.com/news/new-jersey-devils-detroit-red-wings-game-preview-october-13-2026"
-  },
-  {
-   "title": "Detroit Red Wings prospect Jesse Kiiskinen records hat trick for Grand Rapids Griffins",
-   "google_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSFpLc0lDYUhWLTVKc2FOQUJUaXh0MnJrWjlKY2tFMHl3RUowblQ5OXQxVUxFek90alpLaXE1WUNodi1BM0ZPWHNWZHA3d21KOVlCWWxYNWpzV0xVYzdVWEtaMXdOS1MtZmdKZFhMT1h4S1dfZTkzOTFKdl9sMG9DSzY2d1kzRzRyZkE0dVpTWGFiay1SQ0F3SjQxczVIdEE3ZjRSVjJNWnFSc19zb053dF9zem55azFkeUNqeWFpWFJVTkRK?oc=5",
-   "source": "Octopus Thrower",
-   "source_site": "https://octopusthrower.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484183
-   ],
-   "url": "https://octopusthrower.com/detroit-red-wings-prospect-jesse-kiiskinen-records-hat-trick-for-grand-rapids-griffins-01m4r22xtmqh"
-  },
-  {
-   "title": "Counting the days until Eddie Genborg dons the Winged Wheel",
-   "google_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNkY0ZldOSFFLWTZyRU1JNzJMeDZZaU9FbzJOOHlaV1F2MXZWUkVuNm1vcDRvZE8taXJPY0xPRVBIaVRUQ00tbXJSb0lCUmhxRjBrRTJJc0c4MW1RYjNNdmRyOHdnNXNTcXpVT050ZHJZeC1paUFsRGJxTXdMZnFHaEN2b3M2bFBoVERvRVh0LXcwQjJfYkRqd3Uzb1laZ1hn?oc=5",
-   "source": "Octopus Thrower",
-   "source_site": "https://octopusthrower.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8485394
-   ],
-   "url": "https://octopusthrower.com/counting-the-days-until-eddie-genborg-dons-the-winged-wheel-01m4nsnbnawq"
-  },
-  {
-   "title": "Axel Sandin-Pellikka Home",
-   "google_link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45REs4LTRyTWVtVGswaUszRmdnNXhIZ29nUHVjVkxZdGNQQVl3SXZWNDRlZUpoTFNsaE92bThfdUNNZkdBX0NnZ0VqV3ZkMERzZXFuTk9KV2dmNGp1NVl3cE1jcExNSkw0cWk4VjkwSGs5VG9DV24wRw?oc=5",
-   "source": "NHL.com",
-   "source_site": "https://www.nhl.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484223
-   ],
-   "url": "https://www.nhl.com/redwings/player/axel-sandin-pellikka-8484223/home"
-  },
-  {
-   "title": "Anton Johansson (Detroit Red Wings) - Bio, stats and news",
-   "google_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OeThMMFhCSlJicHJfV29kSUdUdDhlV2FFT0xqd28xc1JFTnZkOEI3SDdmcmFmU1hlWE4tOEx1QzljUmRCVUpuV28wRHBFWENXdWFBTXN0VHhMZDYzYkhwUl9GR093RXdBUXVOYUlkdmVXZkdGSEE4?oc=5",
-   "source": "365Scores",
-   "source_site": "https://www.365scores.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8483679
-   ],
-   "url": "https://www.365scores.com/en-us/hockey/player/anton-johansson-250234"
-  },
-  {
-   "title": "\"It's Going To Happen\": Todd McLellan Confident Goals Will Come For Lucas Raymond",
-   "google_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHpJcUN5X0xpZnlCWl9OTE5fdGtfZHQ0M0Q4X2pOLVlWQkk4QU82ck1fWkN0X3J2WmRnUUFRMlk1Vm4taG9vOVlDMUhqT0NRNFNib044V3k5UnBtX1lsMXBiY1BuTHl2VkxZODRtR1UzcHNnWk1wYUdvdTctMlJyV3NjUnh6R1NFU3FwVS1BeXlQblBKRThHd0liMUJWcjBpY0RjRzlGN1NRRWY5a21JOTViNWhLT3hRdjRPbk1yYzNkcEJqS3p6dnJWa1pLTVJOZUdZ?oc=5",
-   "source": "The Hockey News",
-   "source_site": "https://thehockeynews.com",
-   "published": "2026-10-13",
-   "lang": "en",
-   "players": [
-    8484223
-   ],
-   "url": "https://thehockeynews.com/nhl/detroit-red-wings/latest-news/its-going-to-happen-todd-mclellan-confident-goals-will-come-for-lucas-raymond"
   }
  ]
 }
