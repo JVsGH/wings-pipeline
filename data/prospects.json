@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "season": 20262027,
  "players": [
   {
@@ -1825,12 +1825,12 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Windsor Spitfires",
-     "gp": 31,
+     "gp": 32,
      "g": 9,
      "a": 11,
      "pts": 20,
      "pim": 10,
-     "pm": -1
+     "pm": -2
     }
    ],
    "previous": [
@@ -1950,12 +1950,12 @@
      "season": 20262027,
      "league": "MHL",
      "team": "MHK Spartak Moskva",
-     "gp": 11,
+     "gp": 12,
      "g": 0,
-     "a": 6,
-     "pts": 6,
-     "pim": 6,
-     "pm": -2
+     "a": 7,
+     "pts": 7,
+     "pim": 10,
+     "pm": 1
     },
     {
      "season": 20262027,
@@ -2086,10 +2086,10 @@
      "season": 20262027,
      "league": "NCAA",
      "team": "Dartmouth College",
-     "gp": 10,
-     "g": 2,
+     "gp": 11,
+     "g": 3,
      "a": 1,
-     "pts": 3,
+     "pts": 4,
      "pim": 0,
      "pm": 3
     }
@@ -2399,12 +2399,12 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 27,
-     "g": 13,
+     "gp": 28,
+     "g": 14,
      "a": 20,
-     "pts": 33,
+     "pts": 34,
      "pim": 28,
-     "pm": 8
+     "pm": 9
     }
    ],
    "previous": [
@@ -2445,11 +2445,11 @@
      "season": 20262027,
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 26,
+     "gp": 27,
      "g": 10,
      "a": 5,
      "pts": 15,
-     "pim": 4,
+     "pim": 6,
      "pm": -8
     }
    ],
@@ -2513,12 +2513,12 @@
      "season": 20262027,
      "league": "QMJHL",
      "team": "Moncton Wildcats",
-     "gp": 30,
+     "gp": 31,
      "g": 5,
-     "a": 12,
-     "pts": 17,
+     "a": 13,
+     "pts": 18,
      "pim": 16,
-     "pm": -11
+     "pm": -10
     }
    ],
    "previous": [

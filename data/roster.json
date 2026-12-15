@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.891,
-   "shots_against": 28651,
-   "goals_against": 3123
+   "save_pct": 0.89081,
+   "shots_against": 29040,
+   "goals_against": 3171
   }
  },
  "players": [
@@ -32,11 +32,11 @@
      "team": "Peterborough Petes",
      "stats": {
       "assists": 20,
-      "gamesPlayed": 27,
-      "goals": 13,
+      "gamesPlayed": 28,
+      "goals": 14,
       "pim": 28,
-      "plusMinus": 8,
-      "points": 33
+      "plusMinus": 9,
+      "points": 34
      }
     }
    ],
@@ -970,11 +970,11 @@
      "team": "Dartmouth College",
      "stats": {
       "assists": 1,
-      "gamesPlayed": 10,
-      "goals": 2,
+      "gamesPlayed": 11,
+      "goals": 3,
       "pim": 0,
       "plusMinus": 3,
-      "points": 3
+      "points": 4
      }
     }
    ],
@@ -1597,9 +1597,9 @@
      "team": "Erie Otters",
      "stats": {
       "assists": 5,
-      "gamesPlayed": 26,
+      "gamesPlayed": 27,
       "goals": 10,
-      "pim": 4,
+      "pim": 6,
       "plusMinus": -8,
       "points": 15
      }
@@ -1984,10 +1984,10 @@
      "team": "Windsor Spitfires",
      "stats": {
       "assists": 11,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "goals": 9,
       "pim": 10,
-      "plusMinus": -1,
+      "plusMinus": -2,
       "points": 20
      }
     }
@@ -2057,12 +2057,12 @@
      "league": "QMJHL",
      "team": "Moncton Wildcats",
      "stats": {
-      "assists": 12,
-      "gamesPlayed": 30,
+      "assists": 13,
+      "gamesPlayed": 31,
       "goals": 5,
       "pim": 16,
-      "plusMinus": -11,
-      "points": 17
+      "plusMinus": -10,
+      "points": 18
      }
     }
    ],
@@ -2143,12 +2143,12 @@
      "league": "MHL",
      "team": "MHK Spartak Moskva",
      "stats": {
-      "assists": 6,
-      "gamesPlayed": 11,
+      "assists": 7,
+      "gamesPlayed": 12,
       "goals": 0,
-      "pim": 6,
-      "plusMinus": -2,
-      "points": 6
+      "pim": 10,
+      "plusMinus": 1,
+      "points": 7
      }
     },
     {
