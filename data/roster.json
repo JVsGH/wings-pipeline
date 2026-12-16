@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "season": 20262027,
  "team": "DET",
  "league_averages": {
   "NHL": {
-   "save_pct": 0.89081,
-   "shots_against": 29040,
-   "goals_against": 3171
+   "save_pct": 0.89086,
+   "shots_against": 29559,
+   "goals_against": 3226
   }
  },
  "players": [
@@ -64,10 +64,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 5,
-      "avgToi": "17:05",
+      "avgToi": "17:09",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 21,
+      "gamesPlayed": 22,
       "goals": 0,
       "otGoals": 0,
       "pim": 4,
@@ -78,7 +78,7 @@
       "shootingPctg": 0.0,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 27
+      "shots": 28
      }
     }
    ],
@@ -105,22 +105,22 @@
      "league": "NHL",
      "team": "Detroit Red Wings",
      "stats": {
-      "assists": 11,
-      "avgToi": "19:40",
-      "faceoffWinningPctg": 0.4,
+      "assists": 13,
+      "avgToi": "19:34",
+      "faceoffWinningPctg": 0.375,
       "gameWinningGoals": 0,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 11,
       "otGoals": 0,
       "pim": 17,
-      "plusMinus": 3,
-      "points": 22,
+      "plusMinus": 4,
+      "points": 24,
       "powerPlayGoals": 3,
-      "powerPlayPoints": 7,
-      "shootingPctg": 0.094828,
+      "powerPlayPoints": 8,
+      "shootingPctg": 0.092437,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 116
+      "shots": 119
      }
     }
    ],
@@ -180,21 +180,21 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 8,
-      "avgToi": "19:01",
-      "faceoffWinningPctg": 0.511765,
+      "avgToi": "18:58",
+      "faceoffWinningPctg": 0.520677,
       "gameWinningGoals": 1,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 7,
       "otGoals": 0,
       "pim": 8,
-      "plusMinus": -3,
+      "plusMinus": -2,
       "points": 15,
       "powerPlayGoals": 1,
       "powerPlayPoints": 4,
-      "shootingPctg": 0.134615,
+      "shootingPctg": 0.132075,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 52
+      "shots": 53
      }
     }
    ],
@@ -382,10 +382,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 4,
-      "avgToi": "20:21",
+      "avgToi": "20:16",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 1,
       "otGoals": 0,
       "pim": 36,
@@ -393,10 +393,10 @@
       "points": 5,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
-      "shootingPctg": 0.029412,
+      "shootingPctg": 0.027778,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 34
+      "shots": 36
      }
     }
    ],
@@ -618,7 +618,7 @@
       "avgToi": "9:39",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 20,
+      "gamesPlayed": 21,
       "goals": 2,
       "otGoals": 0,
       "pim": 4,
@@ -626,10 +626,10 @@
       "points": 6,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
-      "shootingPctg": 0.117647,
+      "shootingPctg": 0.105263,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 17
+      "shots": 19
      }
     }
    ],
@@ -896,21 +896,21 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 7,
-      "avgToi": "18:19",
-      "faceoffWinningPctg": 0.481865,
+      "avgToi": "18:20",
+      "faceoffWinningPctg": 0.469136,
       "gameWinningGoals": 1,
-      "gamesPlayed": 32,
-      "goals": 11,
+      "gamesPlayed": 33,
+      "goals": 12,
       "otGoals": 0,
       "pim": 12,
-      "plusMinus": 2,
-      "points": 18,
+      "plusMinus": 3,
+      "points": 19,
       "powerPlayGoals": 2,
       "powerPlayPoints": 4,
-      "shootingPctg": 0.177419,
+      "shootingPctg": 0.190476,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 62
+      "shots": 63
      }
     }
    ],
@@ -1002,10 +1002,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 5,
-      "avgToi": "15:27",
-      "faceoffWinningPctg": 0.461538,
+      "avgToi": "15:29",
+      "faceoffWinningPctg": 0.458647,
       "gameWinningGoals": 1,
-      "gamesPlayed": 25,
+      "gamesPlayed": 26,
       "goals": 6,
       "otGoals": 0,
       "pim": 11,
@@ -1013,10 +1013,10 @@
       "points": 11,
       "powerPlayGoals": 1,
       "powerPlayPoints": 1,
-      "shootingPctg": 0.176471,
+      "shootingPctg": 0.171429,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 34
+      "shots": 35
      }
     }
    ],
@@ -1352,21 +1352,21 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 7,
-      "avgToi": "21:09",
+      "avgToi": "21:11",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 1,
-      "gamesPlayed": 32,
-      "goals": 4,
+      "gamesPlayed": 33,
+      "goals": 5,
       "otGoals": 0,
       "pim": 14,
-      "plusMinus": -3,
-      "points": 11,
+      "plusMinus": -1,
+      "points": 12,
       "powerPlayGoals": 2,
       "powerPlayPoints": 4,
-      "shootingPctg": 0.08,
+      "shootingPctg": 0.092593,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 50
+      "shots": 54
      }
     }
    ],
@@ -1394,21 +1394,21 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 1,
-      "avgToi": "10:27",
+      "avgToi": "10:32",
       "faceoffWinningPctg": 1.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 2,
       "otGoals": 0,
-      "pim": 22,
+      "pim": 24,
       "plusMinus": -8,
       "points": 3,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
-      "shootingPctg": 0.133333,
+      "shootingPctg": 0.125,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 15
+      "shots": 16
      }
     }
    ],
@@ -1481,10 +1481,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 0,
-      "avgToi": "13:23",
-      "faceoffWinningPctg": 0.40678,
+      "avgToi": "13:20",
+      "faceoffWinningPctg": 0.411765,
       "gameWinningGoals": 0,
-      "gamesPlayed": 9,
+      "gamesPlayed": 10,
       "goals": 0,
       "otGoals": 0,
       "pim": 2,
@@ -1495,7 +1495,7 @@
       "shootingPctg": 0.0,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 3
+      "shots": 4
      }
     }
    ],
@@ -1554,18 +1554,18 @@
      "league": "NHL",
      "team": "Detroit Red Wings",
      "stats": {
-      "assists": 18,
-      "avgToi": "19:52",
+      "assists": 20,
+      "avgToi": "19:48",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 3,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 12,
       "otGoals": 0,
       "pim": 10,
-      "plusMinus": 2,
-      "points": 30,
+      "plusMinus": 3,
+      "points": 32,
       "powerPlayGoals": 4,
-      "powerPlayPoints": 11,
+      "powerPlayPoints": 12,
       "shootingPctg": 0.144578,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
@@ -1629,10 +1629,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 5,
-      "avgToi": "14:15",
-      "faceoffWinningPctg": 0.589286,
+      "avgToi": "14:17",
+      "faceoffWinningPctg": 0.559322,
       "gameWinningGoals": 0,
-      "gamesPlayed": 15,
+      "gamesPlayed": 16,
       "goals": 1,
       "otGoals": 0,
       "pim": 5,
@@ -1640,10 +1640,10 @@
       "points": 6,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
-      "shootingPctg": 0.033333,
+      "shootingPctg": 0.032258,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 30
+      "shots": 31
      }
     }
    ],
@@ -1745,21 +1745,21 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 9,
-      "avgToi": "15:06",
+      "avgToi": "15:01",
       "faceoffWinningPctg": 0.454545,
       "gameWinningGoals": 1,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 5,
       "otGoals": 0,
       "pim": 18,
-      "plusMinus": 10,
+      "plusMinus": 11,
       "points": 14,
       "powerPlayGoals": 0,
       "powerPlayPoints": 1,
-      "shootingPctg": 0.09434,
+      "shootingPctg": 0.087719,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 53
+      "shots": 57
      }
     }
    ],
@@ -1892,19 +1892,19 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 0,
-      "gamesPlayed": 3,
-      "gamesStarted": 1,
+      "gamesPlayed": 4,
+      "gamesStarted": 2,
       "goals": 0,
       "goalsAgainst": 4,
-      "goalsAgainstAvg": 2.330097,
+      "goalsAgainstAvg": 1.472393,
       "losses": 0,
       "otLosses": 1,
       "pim": 0,
-      "savePctg": 0.897436,
-      "shotsAgainst": 39,
-      "shutouts": 0,
-      "timeOnIce": "103:00",
-      "wins": 1
+      "savePctg": 0.942029,
+      "shotsAgainst": 69,
+      "shutouts": 1,
+      "timeOnIce": "163:00",
+      "wins": 2
      }
     },
     {
@@ -2016,10 +2016,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 19,
-      "avgToi": "25:55",
+      "avgToi": "25:52",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "goals": 1,
       "otGoals": 0,
       "pim": 19,
@@ -2027,10 +2027,10 @@
       "points": 20,
       "powerPlayGoals": 0,
       "powerPlayPoints": 6,
-      "shootingPctg": 0.014493,
+      "shootingPctg": 0.014286,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 69
+      "shots": 70
      }
     }
    ],
@@ -2090,13 +2090,13 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 2,
-      "avgToi": "11:16",
-      "faceoffWinningPctg": 0.478261,
+      "avgToi": "11:20",
+      "faceoffWinningPctg": 0.48,
       "gameWinningGoals": 0,
-      "gamesPlayed": 17,
+      "gamesPlayed": 18,
       "goals": 0,
       "otGoals": 0,
-      "pim": 4,
+      "pim": 6,
       "plusMinus": -9,
       "points": 2,
       "powerPlayGoals": 0,
@@ -2104,7 +2104,7 @@
       "shootingPctg": 0.0,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 7
+      "shots": 9
      }
     },
     {
@@ -2455,22 +2455,22 @@
      "league": "NHL",
      "team": "Detroit Red Wings",
      "stats": {
-      "assists": 0,
-      "avgToi": "21:00",
+      "assists": 1,
+      "avgToi": "21:07",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 2,
+      "gamesPlayed": 3,
       "goals": 0,
       "otGoals": 0,
-      "pim": 0,
-      "plusMinus": -1,
-      "points": 0,
+      "pim": 2,
+      "plusMinus": 1,
+      "points": 1,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
       "shootingPctg": 0.0,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 4
+      "shots": 5
      }
     }
    ],
@@ -2624,22 +2624,22 @@
      "league": "NHL",
      "team": "Detroit Red Wings",
      "stats": {
-      "assists": 13,
-      "avgToi": "17:55",
-      "faceoffWinningPctg": 0.333333,
-      "gameWinningGoals": 0,
-      "gamesPlayed": 32,
-      "goals": 9,
+      "assists": 14,
+      "avgToi": "17:49",
+      "faceoffWinningPctg": 0.291667,
+      "gameWinningGoals": 1,
+      "gamesPlayed": 33,
+      "goals": 10,
       "otGoals": 0,
       "pim": 6,
-      "plusMinus": -7,
-      "points": 22,
-      "powerPlayGoals": 4,
-      "powerPlayPoints": 9,
-      "shootingPctg": 0.105882,
+      "plusMinus": -6,
+      "points": 24,
+      "powerPlayGoals": 5,
+      "powerPlayPoints": 10,
+      "shootingPctg": 0.114943,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 85
+      "shots": 87
      }
     }
    ],
@@ -2731,10 +2731,10 @@
      "team": "Detroit Red Wings",
      "stats": {
       "assists": 5,
-      "avgToi": "15:57",
+      "avgToi": "15:49",
       "faceoffWinningPctg": 0.0,
       "gameWinningGoals": 0,
-      "gamesPlayed": 19,
+      "gamesPlayed": 20,
       "goals": 2,
       "otGoals": 0,
       "pim": 2,
@@ -2742,10 +2742,10 @@
       "points": 7,
       "powerPlayGoals": 0,
       "powerPlayPoints": 0,
-      "shootingPctg": 0.1,
+      "shootingPctg": 0.095238,
       "shorthandedGoals": 0,
       "shorthandedPoints": 0,
-      "shots": 20
+      "shots": 21
      }
     }
    ],
